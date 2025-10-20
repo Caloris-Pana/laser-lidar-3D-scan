@@ -1,0 +1,102 @@
+[0.149s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_costmap_2d': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_costmap_2d -- -j8 -l8
+[0.366s] [  2%] Built target gtest_main
+[0.402s] [  4%] Built target gtest
+[0.505s] [ 21%] Built target nav2_costmap_2d_core
+[0.642s] [ 24%] Built target nav2_costmap_2d_cloud
+[0.693s] [ 26%] Built target costmap_convesion_test
+[0.705s] [ 31%] Built target nav2_costmap_2d_client
+[0.710s] [ 34%] Built target array_parser_test
+[0.719s] [ 36%] Built target nav2_costmap_2d_markers
+[0.724s] [ 39%] Built target collision_footprint_test
+[0.738s] [ 43%] Built target filters
+[0.764s] [ 53%] Built target layers
+[0.775s] [ 56%] Built target declare_parameter_test
+[0.857s] [ 58%] Built target costmap_bresenham_2d
+[0.868s] [ 60%] Built target costmap_filter_test
+[0.872s] [ 63%] Built target order_layer
+[0.892s] [ 65%] Built target costmap_filter_service_test
+[0.909s] [ 68%] Built target copy_window_test
+[0.918s] [ 70%] Built target dyn_params_tests
+[0.926s] [ 73%] Built target nav2_costmap_2d
+[0.942s] [ 75%] Built target plugin_api_order
+[0.962s] [ 78%] Built target keepout_filter_test
+[1.071s] [ 80%] Built target binary_filter_test
+[1.073s] [ 82%] Built target speed_filter_test
+[1.075s] [ 87%] Built target denoise_layer_test
+[1.083s] [ 90%] Built target footprint_tests_exec
+[1.086s] [ 92%] Built target obstacle_tests_exec
+[1.107s] [ 95%] Built target test_collision_checker_exec
+[1.114s] [ 97%] Built target inflation_tests_exec
+[1.128s] [100%] Built target range_tests_exec
+[1.155s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_costmap_2d' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_costmap_2d -- -j8 -l8
+[1.160s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_costmap_2d': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_costmap_2d
+[1.173s] -- Install configuration: "Release"
+[1.173s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/liblayers.so
+[1.173s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/libfilters.so
+[1.173s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/libnav2_costmap_2d_core.so
+[1.174s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/libnav2_costmap_2d_client.so
+[1.175s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/nav2_costmap_2d/nav2_costmap_2d_markers
+[1.177s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/nav2_costmap_2d/nav2_costmap_2d_cloud
+[1.180s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/nav2_costmap_2d/nav2_costmap_2d
+[1.182s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/costmap_plugins.xml
+[1.183s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d
+[1.183s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d
+[1.184s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_math.hpp
+[1.184s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/cost_values.hpp
+[1.184s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/array_parser.hpp
+[1.184s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/denoise
+[1.184s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/denoise/image_processing.hpp
+[1.184s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/denoise/image.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/range_sensor_layer.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/footprint_collision_checker.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/footprint_subscriber.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/inflation_layer.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/exceptions.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/observation.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_layer.hpp
+[1.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/layer.hpp
+[1.186s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/voxel_layer.hpp
+[1.186s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/denoise_layer.hpp
+[1.187s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/static_layer.hpp
+[1.188s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_2d_publisher.hpp
+[1.189s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_2d.hpp
+[1.189s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/observation_buffer.hpp
+[1.190s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/footprint.hpp
+[1.190s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_filters
+[1.190s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_filters/speed_filter.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_filters/keepout_filter.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_filters/costmap_filter.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_filters/binary_filter.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_filters/filter_values.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/layered_costmap.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_subscriber.hpp
+[1.191s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/clear_costmap_service.hpp
+[1.192s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/obstacle_layer.hpp
+[1.192s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_2d_ros.hpp
+[1.192s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/include/nav2_costmap_2d/nav2_costmap_2d/costmap_topic_collision_checker.hpp
+[1.192s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/test/regression/order_layer.xml
+[1.192s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/environment/library_path.sh
+[1.193s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/environment/library_path.dsv
+[1.193s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/costmap_plugins.xml
+[1.193s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/ament_index/resource_index/package_run_dependencies/nav2_costmap_2d
+[1.193s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/ament_index/resource_index/parent_prefix_path/nav2_costmap_2d
+[1.194s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/environment/ament_prefix_path.sh
+[1.194s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/environment/ament_prefix_path.dsv
+[1.194s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/environment/path.sh
+[1.194s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/environment/path.dsv
+[1.195s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/local_setup.bash
+[1.195s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/local_setup.sh
+[1.195s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/local_setup.zsh
+[1.195s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/local_setup.dsv
+[1.195s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/package.dsv
+[1.195s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/ament_index/resource_index/packages/nav2_costmap_2d
+[1.195s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/ament_index/resource_index/nav2_costmap_2d__pluginlib__plugin/nav2_costmap_2d
+[1.196s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake/export_nav2_costmap_2dExport.cmake
+[1.196s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake/export_nav2_costmap_2dExport-release.cmake
+[1.196s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake/ament_cmake_export_targets-extras.cmake
+[1.196s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.198s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake/nav2_costmap_2dConfig.cmake
+[1.198s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake/nav2_costmap_2dConfig-version.cmake
+[1.198s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/package.xml
+[1.198s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib/liborder_layer.so
+[1.210s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_costmap_2d' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_costmap_2d

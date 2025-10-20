@@ -1,0 +1,260 @@
+[0.125s] Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/home/psdcd/work/learn_ws/install/nav2_simple_commander:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[0.480s] [  0%] [34m[1mBuilding documentation.[0m
+[0.511s] [  1%] Built target gtest
+[0.679s] [  1%] Built target cartographer_detect_changes
+[0.789s] [  2%] Built target gmock
+[0.965s] [  2%] Built target gmock_main
+[1.633s] [ 55%] Built target cartographer
+[1.832s] [ 55%] Built target cartographer_print_configuration
+[1.848s] [ 55%] Built target cartographer_compute_relations_metrics
+[1.866s] [ 56%] Built target cartographer_pbstream
+[1.893s] [ 57%] Built target cartographer_autogenerate_ground_truth
+[1.911s] [ 58%] Built target cartographer_test_library
+[2.113s] [ 59%] Built target cartographer.common.fixed_ratio_sampler_test
+[2.114s] [ 59%] Built target cartographer.common.configuration_files_test
+[2.152s] [ 59%] Built target cartographer.common.internal.blocking_queue_test
+[2.157s] [ 60%] Built target cartographer.common.internal.rate_timer_test
+[2.182s] [ 60%] Built target cartographer.common.lua_parameter_dictionary_test
+[2.277s] [01mRunning Sphinx v4.3.2[39;49;00m
+[2.319s] [ 61%] Built target cartographer.common.thread_pool_test
+[2.382s] [ 61%] Built target cartographer.common.task_test
+[2.419s] [ 62%] Built target cartographer.common.math_test
+[2.421s] [ 62%] Built target cartographer.io.fake_file_writer_test
+[2.436s] [ 62%] Built target cartographer.io.points_processor_pipeline_builder_test
+[2.740s] [ 62%] Built target cartographer.io.proto_stream_deserializer_test
+[2.742s] [ 63%] Built target cartographer.io.probability_grid_points_processor_test
+[2.781s] [ 63%] Built target cartographer.io.serialization_format_migration_test
+[2.798s] [ 64%] Built target cartographer.mapping.2d.map_limits_test
+[2.801s] [ 65%] Built target cartographer.io.proto_stream_test
+[2.835s] [ 65%] Built target cartographer.mapping.2d.probability_grid_test
+[2.849s] [ 66%] Built target cartographer.io.internal.in_memory_proto_stream_test
+[2.850s] [ 67%] Built target cartographer.mapping.2d.range_data_inserter_2d_test
+[2.852s] [ 68%] Built target cartographer.mapping.3d.range_data_inserter_3d_test
+[2.891s] [01mloading pickled environment... [39;49;00mdone
+[2.899s] [ 68%] Built target cartographer.mapping.2d.submap_2d_test
+[2.914s] [01mbuilding [mo]: [39;49;00mtargets for 0 po files that are out of date
+[2.914s] [01mbuilding [html]: [39;49;00mtargets for 0 source files that are out of date
+[2.916s] [01mupdating environment: [39;49;00m0 added, 0 changed, 0 removed
+[2.916s] [01mlooking for now-outdated files... [39;49;00mnone found
+[2.916s] [01mno targets are out of date.[39;49;00m
+[2.917s] [01mbuild succeeded.[39;49;00m
+[2.917s] 
+[2.917s] The HTML pages are in html.
+[2.925s] [ 68%] Built target cartographer.mapping.3d.hybrid_grid_test
+[2.945s] [ 69%] Built target cartographer.mapping.2d.xy_index_test
+[3.035s] [ 69%] Built target cartographer.mapping.3d.submap_3d_test
+[3.079s] [ 70%] Built target cartographer.mapping.id_test
+[3.136s] [ 70%] Built target cartographer.mapping.imu_tracker_test
+[3.140s] [ 70%] Built target cartographer.mapping.internal.2d.overlapping_submaps_trimmer_2d_test
+[3.150s] [ 71%] Built target cartographer.mapping.internal.2d.pose_graph_2d_test
+[3.185s] [ 72%] Built target cartographer.mapping.internal.2d.normal_estimation_2d_test
+[3.206s] [ 72%] Built target build_doc
+[3.221s] [ 72%] Built target cartographer.mapping.internal.2d.ray_to_pixel_mask_test
+[3.309s] [ 72%] Built target cartographer.mapping.internal.2d.scan_matching.correlative_scan_matcher_test
+[3.315s] [ 73%] Built target cartographer.mapping.internal.2d.scan_matching.interpolated_tsdf_2d_test
+[3.331s] [ 74%] Built target cartographer.mapping.internal.2d.scan_matching.ceres_scan_matcher_2d_test
+[3.365s] [ 74%] Built target cartographer.mapping.internal.2d.scan_matching.occupied_space_cost_function_2d_test
+[3.368s] [ 75%] Built target cartographer.mapping.internal.2d.scan_matching.fast_correlative_scan_matcher_2d_test
+[3.424s] [ 76%] Built target cartographer.mapping.internal.2d.scan_matching.real_time_correlative_scan_matcher_2d_test
+[3.433s] [ 76%] Built target cartographer.mapping.internal.2d.scan_matching.tsdf_match_cost_function_2d_test
+[3.506s] [ 77%] Built target cartographer.mapping.internal.2d.tsd_value_converter_test
+[3.510s] [ 77%] Built target cartographer.mapping.internal.3d.rotation_parameterization_test
+[3.511s] [ 77%] Built target cartographer.mapping.internal.2d.tsdf_2d_test
+[3.564s] [ 77%] Built target cartographer.mapping.internal.3d.local_trajectory_builder_3d_test
+[3.594s] [ 78%] Built target cartographer.mapping.internal.3d.pose_graph_3d_test
+[3.612s] [ 79%] Built target cartographer.mapping.internal.2d.tsdf_range_data_inserter_2d_test
+[3.646s] [ 79%] Built target cartographer.mapping.internal.3d.scan_matching.fast_correlative_scan_matcher_3d_test
+[3.673s] [ 80%] Built target cartographer.mapping.internal.3d.scan_matching.ceres_scan_matcher_3d_test
+[3.765s] [ 81%] Built target cartographer.mapping.internal.3d.scan_matching.intensity_cost_function_3d_test
+[3.767s] [ 83%] Built target cartographer.mapping.internal.3d.scan_matching.rotation_delta_cost_functor_3d_test
+[3.768s] [ 82%] Built target cartographer.mapping.internal.3d.scan_matching.precomputation_grid_3d_test
+[3.769s] [ 82%] Built target cartographer.mapping.internal.3d.scan_matching.interpolated_grid_test
+[3.847s] [ 84%] Built target cartographer.mapping.internal.connected_components_test
+[3.862s] [ 84%] Built target cartographer.mapping.internal.3d.scan_matching.real_time_correlative_scan_matcher_3d_test
+[3.871s] [ 84%] Built target cartographer.mapping.internal.3d.scan_matching.rotational_scan_matcher_test
+[3.951s] [ 84%] Built target cartographer.mapping.internal.constraints.constraint_builder_2d_test
+[4.033s] [ 84%] Built target cartographer.mapping.internal.motion_filter_test
+[4.043s] [ 84%] Built target cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_3d_test
+[4.060s] [ 84%] Built target cartographer.mapping.internal.optimization.optimization_problem_3d_test
+[4.065s] [ 85%] Built target cartographer.mapping.internal.constraints.constraint_builder_3d_test
+[4.074s] [ 86%] Built target cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_2d_test
+[4.095s] [ 87%] Built target cartographer.mapping.internal.optimization.cost_functions.spa_cost_function_2d_test
+[4.131s] [ 88%] Built target cartographer.mapping.internal.range_data_collator_test
+[4.205s] [ 88%] Built target cartographer.mapping.internal.trajectory_connectivity_state_test
+[4.234s] [ 89%] Built target cartographer.mapping.map_builder_test
+[4.310s] [ 90%] Built target cartographer.mapping.pose_graph_test
+[4.346s] [ 91%] Built target cartographer.mapping.probability_values_test
+[4.349s] [ 91%] Built target cartographer.mapping.submaps_test
+[4.354s] [ 91%] Built target cartographer.mapping.pose_graph_trimmer_test
+[4.366s] [ 91%] Built target cartographer.mapping.pose_extrapolator_test
+[4.406s] [ 92%] Built target cartographer.mapping.trajectory_node_test
+[4.460s] [ 92%] Built target cartographer.mapping.value_conversion_tables_test
+[4.520s] [ 92%] Built target cartographer.sensor.internal.collator_test
+[4.556s] [ 93%] Built target cartographer.sensor.compressed_point_cloud_test
+[4.607s] [ 93%] Built target cartographer.sensor.internal.voxel_filter_test
+[4.623s] [ 93%] Built target cartographer.sensor.map_by_time_test
+[4.671s] [ 94%] Built target cartographer.sensor.internal.ordered_multi_queue_test
+[4.680s] [ 95%] Built target cartographer.sensor.landmark_data_test
+[4.684s] [ 96%] Built target cartographer.sensor.internal.trajectory_collator_test
+[4.708s] [ 97%] Built target cartographer.sensor.point_cloud_test
+[4.793s] [ 97%] Built target cartographer.sensor.range_data_test
+[4.796s] [ 98%] Built target cartographer.transform.rigid_transform_test
+[4.850s] [ 98%] Built target cartographer.transform.timestamped_transform_test
+[4.895s] [100%] Built target cartographer.transform.transform_interpolation_buffer_test
+[4.920s] [100%] Built target cartographer.transform.transform_test
+[4.988s] Invoked command in '/home/psdcd/work/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/home/psdcd/work/learn_ws/install/nav2_simple_commander:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[5.001s] Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/home/psdcd/work/learn_ws/install/nav2_simple_commander:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer
+[5.046s] -- Install configuration: "Release"
+[5.046s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.xml
+[5.047s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files
+[5.047s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/map_builder.lua
+[5.047s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/pose_graph.lua
+[5.047s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/trajectory_builder_3d.lua
+[5.048s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/trajectory_builder.lua
+[5.048s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/map_builder_server.lua
+[5.049s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/trajectory_builder_2d.lua
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindLuaGoogle.cmake
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindEigen3.cmake
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindSphinx.cmake
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindGMock.cmake
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/functions.cmake
+[5.055s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_autogenerate_ground_truth
+[5.056s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_compute_relations_metrics
+[5.063s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_pbstream
+[5.063s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_print_configuration
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/lib/libcartographer.a
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/configuration_file_resolver.h
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/fixed_ratio_sampler.h
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/histogram.h
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/lua.h
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/lua_parameter_dictionary.h
+[5.064s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/math.h
+[5.065s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/port.h
+[5.065s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/task.h
+[5.067s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/thread_pool.h
+[5.067s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/time.h
+[5.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/ground_truth/autogenerate_ground_truth.h
+[5.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/ground_truth/relations_text_file.h
+[5.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/color.h
+[5.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/coloring_points_processor.h
+[5.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/counting_points_processor.h
+[5.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/draw_trajectories.h
+[5.071s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/file_writer.h
+[5.075s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/fixed_ratio_sampling_points_processor.h
+[5.075s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/frame_id_filtering_points_processor.h
+[5.075s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/hybrid_grid_points_processor.h
+[5.075s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/image.h
+[5.076s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/intensity_to_color_points_processor.h
+[5.076s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/min_max_range_filtering_points_processor.h
+[5.076s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/null_points_processor.h
+[5.077s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/outlier_removing_points_processor.h
+[5.077s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/pcd_writing_points_processor.h
+[5.077s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/ply_writing_points_processor.h
+[5.078s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/points_batch.h
+[5.085s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/points_processor.h
+[5.085s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/points_processor_pipeline_builder.h
+[5.085s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/probability_grid_points_processor.h
+[5.085s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/proto_stream.h
+[5.085s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/proto_stream_deserializer.h
+[5.086s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/proto_stream_interface.h
+[5.086s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/serialization_format_migration.h
+[5.086s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/submap_painter.h
+[5.086s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/vertical_range_filtering_points_processor.h
+[5.086s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/xray_points_processor.h
+[5.086s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/xyz_writing_points_processor.h
+[5.087s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/grid_2d.h
+[5.087s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/map_limits.h
+[5.087s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/probability_grid.h
+[5.087s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/probability_grid_range_data_inserter_2d.h
+[5.087s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/submap_2d.h
+[5.088s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/xy_index.h
+[5.095s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/3d/hybrid_grid.h
+[5.096s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/3d/range_data_inserter_3d.h
+[5.096s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/3d/submap_3d.h
+[5.096s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/detect_floors.h
+[5.096s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/grid_interface.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/id.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/imu_tracker.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/map_builder.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/map_builder_interface.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_extrapolator.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_extrapolator_interface.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_graph.h
+[5.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_graph_interface.h
+[5.098s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_graph_trimmer.h
+[5.098s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/probability_values.h
+[5.098s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/range_data_inserter_interface.h
+[5.098s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/submaps.h
+[5.098s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/trajectory_builder_interface.h
+[5.099s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/trajectory_node.h
+[5.099s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/value_conversion_tables.h
+[5.109s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/counter.h
+[5.109s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/family_factory.h
+[5.109s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/gauge.h
+[5.109s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/histogram.h
+[5.109s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/register.h
+[5.109s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/collator_interface.h
+[5.110s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/compressed_point_cloud.h
+[5.110s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/data.h
+[5.110s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/fixed_frame_pose_data.h
+[5.110s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/imu_data.h
+[5.110s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/landmark_data.h
+[5.110s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/map_by_time.h
+[5.111s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/odometry_data.h
+[5.111s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/point_cloud.h
+[5.111s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/range_data.h
+[5.111s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/rangefinder_point.h
+[5.112s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/timed_point_cloud_data.h
+[5.120s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/rigid_transform.h
+[5.120s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/timestamped_transform.h
+[5.120s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/transform.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/transform_interpolation_buffer.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/fake_file_writer.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/rigid_transform_test_helpers.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/proto/ceres_solver_options.pb.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/ground_truth/proto/relations.pb.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/cell_limits_2d.pb.h
+[5.121s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/connected_components.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/grid_2d.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/grid_2d_options.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/hybrid_grid.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/local_trajectory_builder_options_2d.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/local_trajectory_builder_options_3d.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/map_builder_options.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/map_limits.pb.h
+[5.122s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/motion_filter_options.pb.h
+[5.123s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/normal_estimation_options_2d.pb.h
+[5.123s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_extrapolator_options.pb.h
+[5.123s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph.pb.h
+[5.123s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph/constraint_builder_options.pb.h
+[5.123s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph/optimization_problem_options.pb.h
+[5.123s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph_options.pb.h
+[5.124s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/probability_grid.pb.h
+[5.128s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/probability_grid_range_data_inserter_options_2d.pb.h
+[5.128s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/range_data_inserter_options.pb.h
+[5.128s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/range_data_inserter_options_3d.pb.h
+[5.129s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/ceres_scan_matcher_options_2d.pb.h
+[5.129s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/ceres_scan_matcher_options_3d.pb.h
+[5.129s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/fast_correlative_scan_matcher_options_2d.pb.h
+[5.129s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/fast_correlative_scan_matcher_options_3d.pb.h
+[5.131s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/real_time_correlative_scan_matcher_options.pb.h
+[5.131s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/serialization.pb.h
+[5.131s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submap.pb.h
+[5.131s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submap_visualization.pb.h
+[5.132s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submaps_options_2d.pb.h
+[5.133s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submaps_options_3d.pb.h
+[5.134s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/trajectory.pb.h
+[5.137s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/trajectory_builder_options.pb.h
+[5.138s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/trajectory_node_data.pb.h
+[5.140s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/tsdf_2d.pb.h
+[5.140s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/tsdf_range_data_inserter_options_2d.pb.h
+[5.140s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/proto/adaptive_voxel_filter_options.pb.h
+[5.140s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/proto/sensor.pb.h
+[5.142s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/proto/timestamped_transform.pb.h
+[5.142s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/proto/transform.pb.h
+[5.142s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/cmake/CartographerTargets.cmake
+[5.143s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/cmake/CartographerTargets-release.cmake
+[5.143s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/cartographer-config.cmake
+[5.149s] Invoked command in '/home/psdcd/work/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/home/psdcd/work/learn_ws/install/nav2_simple_commander:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer

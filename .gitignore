@@ -1,0 +1,13 @@
+# ROS2 依赖包
+src/cartographer/
+src/cartographer_ros/
+src/navigation2/
+
+# 构建文件
+build/
+install/
+log/
+
+# 其他忽略文件
+*.pyc
+__pycache__

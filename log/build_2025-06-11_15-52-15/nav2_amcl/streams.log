@@ -1,0 +1,66 @@
+[0.147s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_amcl': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_amcl -- -j8 -l8
+[0.393s] [35m[1mConsolidate compiler generated dependencies of target map_lib[0m
+[0.401s] [35m[1mConsolidate compiler generated dependencies of target pf_lib[0m
+[0.469s] [ 20%] Built target map_lib
+[0.476s] [ 50%] Built target pf_lib
+[0.579s] [35m[1mConsolidate compiler generated dependencies of target sensors_lib[0m
+[0.603s] [35m[1mConsolidate compiler generated dependencies of target motions_lib[0m
+[0.664s] [ 70%] Built target sensors_lib
+[0.683s] [ 83%] Built target motions_lib
+[0.716s] [35m[1mConsolidate compiler generated dependencies of target amcl_core[0m
+[0.797s] [ 91%] Built target amcl_core
+[0.842s] [35m[1mConsolidate compiler generated dependencies of target amcl[0m
+[0.951s] [100%] Built target amcl
+[1.114s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_amcl' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_amcl -- -j8 -l8
+[1.114s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_amcl': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_amcl
+[1.142s] -- Install configuration: "Release"
+[1.143s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/lib/libamcl_core.so
+[1.144s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/lib/nav2_amcl/amcl
+[1.144s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include/
+[1.144s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl
+[1.144s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/amcl_node.hpp
+[1.145s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/pf
+[1.147s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/pf/pf_pdf.hpp
+[1.148s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/pf/eig3.hpp
+[1.148s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/pf/pf_kdtree.hpp
+[1.148s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/pf/pf.hpp
+[1.148s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/pf/pf_vector.hpp
+[1.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/sensors
+[1.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/sensors/laser
+[1.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/sensors/laser/laser.hpp
+[1.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/angleutils.hpp
+[1.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/portable_utils.hpp
+[1.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/map
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/map/map.hpp
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/motion_model
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/motion_model/differential_motion_model.hpp
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/motion_model/motion_model.hpp
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/include//nav2_amcl/motion_model/omni_motion_model.hpp
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/environment/library_path.sh
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/environment/library_path.dsv
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/plugins.xml
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/ament_index/resource_index/package_run_dependencies/nav2_amcl
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/ament_index/resource_index/parent_prefix_path/nav2_amcl
+[1.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/environment/ament_prefix_path.sh
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/environment/ament_prefix_path.dsv
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/environment/path.sh
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/environment/path.dsv
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/local_setup.bash
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/local_setup.sh
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/local_setup.zsh
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/local_setup.dsv
+[1.161s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/package.dsv
+[1.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/ament_index/resource_index/packages/nav2_amcl
+[1.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/ament_index/resource_index/nav2_amcl__pluginlib__plugin/nav2_amcl
+[1.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/ament_index/resource_index/rclcpp_components/nav2_amcl
+[1.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/cmake/ament_cmake_export_libraries-extras.cmake
+[1.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.168s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/cmake/nav2_amclConfig.cmake
+[1.168s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/cmake/nav2_amclConfig-version.cmake
+[1.168s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/share/nav2_amcl/package.xml
+[1.168s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/lib/libpf_lib.so
+[1.168s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/lib/libmap_lib.so
+[1.168s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/lib/libmotions_lib.so
+[1.169s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_amcl/lib/libsensors_lib.so
+[1.236s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_amcl' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_amcl

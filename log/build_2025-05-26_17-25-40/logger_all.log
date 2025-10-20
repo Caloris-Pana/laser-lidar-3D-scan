@@ -1,0 +1,422 @@
+[0.097s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.097s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x775817042500>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77581713f940>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77581713f940>>)
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.245s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.246s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/psdcd/work/learn_ws'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extensions ['ignore', 'ignore_ament_install']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extension 'ignore'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extension 'ignore_ament_install'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extensions ['colcon_pkg']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extension 'colcon_pkg'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extensions ['colcon_meta']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extension 'colcon_meta'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extensions ['ros']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer) by extension 'ros'
+[0.264s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer' with type 'ros.cmake' and name 'cartographer'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extensions ['ignore', 'ignore_ament_install']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extension 'ignore'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extension 'ignore_ament_install'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extensions ['colcon_pkg']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extension 'colcon_pkg'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extensions ['colcon_meta']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extension 'colcon_meta'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extensions ['ros']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_learn) by extension 'ros'
+[0.265s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_learn' with type 'ros.ament_cmake' and name 'cartographer_learn'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'ignore'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'ignore_ament_install'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['colcon_pkg']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'colcon_pkg'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['colcon_meta']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'colcon_meta'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['ros']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'ros'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['cmake', 'python']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'cmake'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'python'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extensions ['python_setup_py']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros) by extension 'python_setup_py'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'ignore'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'ignore_ament_install'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['colcon_pkg']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'colcon_pkg'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['colcon_meta']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'colcon_meta'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extensions ['ros']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros) by extension 'ros'
+[0.269s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_ros/cartographer_ros' with type 'ros.ament_cmake' and name 'cartographer_ros'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'ignore'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'ignore_ament_install'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['colcon_pkg']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'colcon_pkg'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['colcon_meta']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'colcon_meta'
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extensions ['ros']
+[0.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_ros_msgs) by extension 'ros'
+[0.270s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_ros/cartographer_ros_msgs' with type 'ros.ament_cmake' and name 'cartographer_ros_msgs'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['ignore', 'ignore_ament_install']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'ignore'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'ignore_ament_install'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['colcon_pkg']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'colcon_pkg'
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['colcon_meta']
+[0.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'colcon_meta'
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extensions ['ros']
+[0.271s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/cartographer_rviz) by extension 'ros'
+[0.272s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cartographer_ros/cartographer_rviz' with type 'ros.ament_cmake' and name 'cartographer_rviz'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/docs) by extension 'ignore'
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/docs) ignored
+[0.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'colcon_pkg'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['colcon_meta']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'colcon_meta'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['ros']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'ros'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['cmake', 'python']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'cmake'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'python'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extensions ['python_setup_py']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/cartographer_ros/scripts) by extension 'python_setup_py'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.275s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_python' and name 'robot_description'
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.275s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.299s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/psdcd/work/learn_ws/install
+[0.301s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 287 installed packages in /opt/ros/humble
+[0.312s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'cmake_args' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'cmake_target' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'cmake_clean_cache' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'cmake_clean_first' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'cmake_force_configure' from command line to 'False'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'ament_cmake_args' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'catkin_cmake_args' from command line to 'None'
+[0.363s] Level 5:colcon.colcon_core.verb:set package 'cartographer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.364s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/psdcd/work/learn_ws/build/cartographer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/psdcd/work/learn_ws/install/cartographer', 'merge_install': False, 'path': '/home/psdcd/work/learn_ws/src/cartographer', 'symlink_install': False, 'test_result_base': None}
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'cmake_target' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'cmake_clean_cache' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'cmake_clean_first' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'cmake_force_configure' from command line to 'False'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'ament_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'catkin_cmake_args' from command line to 'None'
+[0.364s] Level 5:colcon.colcon_core.verb:set package 'cartographer_learn' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.364s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_learn' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/psdcd/work/learn_ws/build/cartographer_learn', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/psdcd/work/learn_ws/install/cartographer_learn', 'merge_install': False, 'path': '/home/psdcd/work/learn_ws/src/cartographer_learn', 'symlink_install': False, 'test_result_base': None}
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_target' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.365s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.365s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_ros_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/psdcd/work/learn_ws/build/cartographer_ros_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs', 'merge_install': False, 'path': '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.366s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.366s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/psdcd/work/learn_ws/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/psdcd/work/learn_ws/install/robot_description', 'merge_install': False, 'path': '/home/psdcd/work/learn_ws/src/robot_description', 'symlink_install': False, 'test_result_base': None}
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_args' from command line to 'None'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_target' from command line to 'None'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.367s] Level 5:colcon.colcon_core.verb:set package 'cartographer_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.367s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/psdcd/work/learn_ws/build/cartographer_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/psdcd/work/learn_ws/install/cartographer_ros', 'merge_install': False, 'path': '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros', 'symlink_install': False, 'test_result_base': None}
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_target' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_clean_first' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'cmake_force_configure' from command line to 'False'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'ament_cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.368s] Level 5:colcon.colcon_core.verb:set package 'cartographer_rviz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.368s] DEBUG:colcon.colcon_core.verb:Building package 'cartographer_rviz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/psdcd/work/learn_ws/build/cartographer_rviz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/psdcd/work/learn_ws/install/cartographer_rviz', 'merge_install': False, 'path': '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_rviz', 'symlink_install': False, 'test_result_base': None}
+[0.369s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.370s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.370s] INFO:colcon.colcon_ros.task.cmake.build:Building ROS package in '/home/psdcd/work/learn_ws/src/cartographer' with build type 'cmake'
+[0.370s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/psdcd/work/learn_ws/src/cartographer'
+[0.373s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.373s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.373s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.377s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros_msgs' with build type 'ament_cmake'
+[0.377s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros_msgs'
+[0.378s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.378s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.383s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/psdcd/work/learn_ws/src/cartographer_learn' with build type 'ament_cmake'
+[0.383s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/psdcd/work/learn_ws/src/cartographer_learn'
+[0.384s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.384s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.388s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/psdcd/work/learn_ws/src/robot_description' with build type 'ament_python'
+[0.389s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'ament_prefix_path')
+[0.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/hook/ament_prefix_path.ps1'
+[0.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/hook/ament_prefix_path.dsv'
+[0.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/hook/ament_prefix_path.sh'
+[0.391s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.391s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.407s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[0.412s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_ros_msgs -- -j8 -l8
+[0.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer_learn': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_learn -- -j8 -l8
+[0.806s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/psdcd/work/learn_ws/src/robot_description'
+[0.806s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.806s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.823s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer_learn' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_learn -- -j8 -l8
+[0.839s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer_learn': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer_learn
+[0.857s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_learn)
+[0.858s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer_learn' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer_learn
+[0.861s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn' for CMake module files
+[0.861s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn' for CMake config files
+[0.863s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_learn', 'cmake_prefix_path')
+[0.863s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/hook/cmake_prefix_path.ps1'
+[0.864s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/hook/cmake_prefix_path.dsv'
+[0.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/hook/cmake_prefix_path.sh'
+[0.868s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/lib'
+[0.868s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/bin'
+[0.869s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/lib/pkgconfig/cartographer_learn.pc'
+[0.869s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/lib/python3.10/site-packages'
+[0.869s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/bin'
+[0.870s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.ps1'
+[0.871s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.dsv'
+[0.873s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.sh'
+[0.875s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.bash'
+[0.877s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.zsh'
+[0.878s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/cartographer_learn/share/colcon-core/packages/cartographer_learn)
+[0.879s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_learn)
+[0.879s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn' for CMake module files
+[0.880s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn' for CMake config files
+[0.880s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_learn', 'cmake_prefix_path')
+[0.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/hook/cmake_prefix_path.ps1'
+[0.881s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/hook/cmake_prefix_path.dsv'
+[0.882s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/hook/cmake_prefix_path.sh'
+[0.883s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/lib'
+[0.883s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/bin'
+[0.883s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/lib/pkgconfig/cartographer_learn.pc'
+[0.883s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/lib/python3.10/site-packages'
+[0.884s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_learn/bin'
+[0.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.ps1'
+[0.885s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.dsv'
+[0.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.sh'
+[0.888s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.bash'
+[0.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.zsh'
+[0.890s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/cartographer_learn/share/colcon-core/packages/cartographer_learn)
+[1.148s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_ros_msgs -- -j8 -l8
+[1.149s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer_ros_msgs
+[1.440s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros_msgs)
+[1.441s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs' for CMake module files
+[1.442s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs' for CMake config files
+[1.443s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'cmake_prefix_path')
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.ps1'
+[1.446s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer_ros_msgs
+[1.447s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.dsv'
+[1.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.sh'
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib'
+[1.449s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'ld_library_path_lib')
+[1.449s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.ps1'
+[1.454s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.dsv'
+[1.455s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.sh'
+[1.456s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/bin'
+[1.456s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib/pkgconfig/cartographer_ros_msgs.pc'
+[1.459s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib/python3.10/site-packages'
+[1.462s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/bin'
+[1.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.ps1'
+[1.464s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.dsv'
+[1.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.sh'
+[1.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.bash'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.zsh'
+[1.469s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/colcon-core/packages/cartographer_ros_msgs)
+[1.470s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros_msgs)
+[1.470s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs' for CMake module files
+[1.472s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs' for CMake config files
+[1.473s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'cmake_prefix_path')
+[1.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.ps1'
+[1.474s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.dsv'
+[1.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/cmake_prefix_path.sh'
+[1.477s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib'
+[1.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros_msgs', 'ld_library_path_lib')
+[1.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.ps1'
+[1.479s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.dsv'
+[1.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/hook/ld_library_path_lib.sh'
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/bin'
+[1.480s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib/pkgconfig/cartographer_ros_msgs.pc'
+[1.481s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib/python3.10/site-packages'
+[1.481s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/bin'
+[1.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.ps1'
+[1.483s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.dsv'
+[1.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.sh'
+[1.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.bash'
+[1.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/cartographer_ros_msgs/package.zsh'
+[1.487s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/share/colcon-core/packages/cartographer_ros_msgs)
+[1.895s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/src/robot_description': PYTHONPATH=/home/psdcd/work/learn_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/psdcd/work/learn_ws/build/robot_description/build install --record /home/psdcd/work/learn_ws/build/robot_description/install.log --single-version-externally-managed install_data
+[2.345s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[2.348s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer
+[2.380s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer', 'pkg_config_path')
+[2.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pkg_config_path.ps1'
+[2.381s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pkg_config_path.dsv'
+[2.382s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pkg_config_path.sh'
+[2.387s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer', 'pkg_config_path_multiarch')
+[2.388s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pkg_config_path_multiarch.ps1'
+[2.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer
+[2.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pkg_config_path_multiarch.dsv'
+[2.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pkg_config_path_multiarch.sh'
+[2.392s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer)
+[2.392s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer' for CMake module files
+[2.393s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer' for CMake config files
+[2.393s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer', 'cmake_prefix_path')
+[2.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/cmake_prefix_path.ps1'
+[2.395s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/cmake_prefix_path.dsv'
+[2.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/cmake_prefix_path.sh'
+[2.397s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer/lib'
+[2.397s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer/bin'
+[2.397s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer', 'path')
+[2.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/path.ps1'
+[2.398s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/path.dsv'
+[2.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/path.sh'
+[2.399s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer/lib/pkgconfig/cartographer.pc'
+[2.399s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer/lib/python3.10/site-packages'
+[2.399s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer/bin'
+[2.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer', 'pythonscriptspath')
+[2.399s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pythonscriptspath.ps1'
+[2.400s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pythonscriptspath.dsv'
+[2.400s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/hook/pythonscriptspath.sh'
+[2.401s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.ps1'
+[2.402s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.dsv'
+[2.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.sh'
+[2.404s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.bash'
+[2.405s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.zsh'
+[2.405s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/cartographer/share/colcon-core/packages/cartographer)
+[2.406s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros' with build type 'ament_cmake'
+[2.406s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros'
+[2.407s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.408s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.431s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/psdcd/work/learn_ws/build/cartographer_ros': CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs:/home/psdcd/work/learn_ws/install/cartographer:/home/psdcd/work/learn_ws/install/cartographer_rviz:/home/psdcd/work/learn_ws/install/cartographer_ros:/home/psdcd/work/learn_ws/install/cartographer_learn:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib:/home/psdcd/work/learn_ws/install/cartographer_rviz/lib:/home/psdcd/work/learn_ws/install/cartographer_ros/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_ros -- -j8 -l8
+[2.504s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description' for CMake module files
+[2.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/src/robot_description' returned '0': PYTHONPATH=/home/psdcd/work/learn_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/psdcd/work/learn_ws/build/robot_description/build install --record /home/psdcd/work/learn_ws/build/robot_description/install.log --single-version-externally-managed install_data
+[2.505s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description' for CMake config files
+[2.506s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description/lib'
+[2.506s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description/bin'
+[2.507s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[2.507s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages'
+[2.507s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'pythonpath')
+[2.507s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/hook/pythonpath.ps1'
+[2.508s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/hook/pythonpath.dsv'
+[2.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/hook/pythonpath.sh'
+[2.510s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/robot_description/bin'
+[2.510s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[2.510s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/package.ps1'
+[2.512s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/package.dsv'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/package.sh'
+[2.515s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/package.bash'
+[2.515s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/robot_description/share/robot_description/package.zsh'
+[2.516s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[45.366s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[45.366s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[45.515s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/psdcd/work/learn_ws/build/cartographer_ros' returned '-2': CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs:/home/psdcd/work/learn_ws/install/cartographer:/home/psdcd/work/learn_ws/install/cartographer_rviz:/home/psdcd/work/learn_ws/install/cartographer_ros:/home/psdcd/work/learn_ws/install/cartographer_learn:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib:/home/psdcd/work/learn_ws/install/cartographer_rviz/lib:/home/psdcd/work/learn_ws/install/cartographer_ros/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_ros -- -j8 -l8
+[45.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cartographer_ros)
+[45.516s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros' for CMake module files
+[45.516s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros' for CMake config files
+[45.517s] Level 1:colcon.colcon_core.shell:create_environment_hook('cartographer_ros', 'cmake_prefix_path')
+[45.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.ps1'
+[45.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.dsv'
+[45.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/hook/cmake_prefix_path.sh'
+[45.518s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros/lib'
+[45.518s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros/bin'
+[45.518s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros/lib/pkgconfig/cartographer_ros.pc'
+[45.519s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros/lib/python3.10/site-packages'
+[45.519s] Level 1:colcon.colcon_core.environment:checking '/home/psdcd/work/learn_ws/install/cartographer_ros/bin'
+[45.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.ps1'
+[45.520s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.dsv'
+[45.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.sh'
+[45.521s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.bash'
+[45.521s] INFO:colcon.colcon_core.shell:Creating package script '/home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.zsh'
+[45.522s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/psdcd/work/learn_ws/install/cartographer_ros/share/colcon-core/packages/cartographer_ros)
+[45.532s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[45.532s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[45.533s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[45.533s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[45.539s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[45.539s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[45.540s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[45.555s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[45.555s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/psdcd/work/learn_ws/install/local_setup.ps1'
+[45.556s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/psdcd/work/learn_ws/install/_local_setup_util_ps1.py'
+[45.558s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/psdcd/work/learn_ws/install/setup.ps1'
+[45.559s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/psdcd/work/learn_ws/install/local_setup.sh'
+[45.560s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/psdcd/work/learn_ws/install/_local_setup_util_sh.py'
+[45.561s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/psdcd/work/learn_ws/install/setup.sh'
+[45.564s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/psdcd/work/learn_ws/install/local_setup.bash'
+[45.564s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/psdcd/work/learn_ws/install/setup.bash'
+[45.567s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/psdcd/work/learn_ws/install/local_setup.zsh'
+[45.568s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/psdcd/work/learn_ws/install/setup.zsh'

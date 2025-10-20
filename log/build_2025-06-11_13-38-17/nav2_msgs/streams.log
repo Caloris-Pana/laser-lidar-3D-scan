@@ -1,0 +1,1182 @@
+[0.021s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_msgs': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/psdcd/work/learn_ws/src/navigation2/nav2_msgs -DCMAKE_INSTALL_PREFIX=/home/psdcd/work/learn_ws/install/nav2_msgs
+[0.096s] -- The C compiler identification is GNU 11.4.0
+[0.166s] -- The CXX compiler identification is GNU 11.4.0
+[0.188s] -- Detecting C compiler ABI info
+[0.293s] -- Detecting C compiler ABI info - done
+[0.296s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.297s] -- Detecting C compile features
+[0.297s] -- Detecting C compile features - done
+[0.301s] -- Detecting CXX compiler ABI info
+[0.388s] -- Detecting CXX compiler ABI info - done
+[0.396s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.396s] -- Detecting CXX compile features
+[0.397s] -- Detecting CXX compile features - done
+[0.400s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.568s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.684s] -- Found nav2_common: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_common/share/nav2_common/cmake)
+[0.687s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.739s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.752s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.767s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.781s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.799s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.835s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.897s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.909s] -- Found action_msgs: 1.2.1 (/opt/ros/humble/share/action_msgs/cmake)
+[0.932s] -- Setting build type to Release as none was specified.
+[1.586s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.409s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.935s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.017s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.028s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.116s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.116s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.120s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.125s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.204s] -- Found PythonExtra: .so  
+[3.400s] -- Configuring done
+[3.634s] -- Generating done
+[3.707s] -- Build files have been written to: /home/psdcd/work/learn_ws/build/nav2_msgs
+[3.747s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_msgs' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/psdcd/work/learn_ws/src/navigation2/nav2_msgs -DCMAKE_INSTALL_PREFIX=/home/psdcd/work/learn_ws/install/nav2_msgs
+[3.755s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_msgs': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_msgs -- -j8 -l8
+[3.925s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.960s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.980s] [  1%] Built target ament_cmake_python_copy_nav2_msgs
+[4.537s] running egg_info
+[4.538s] creating nav2_msgs.egg-info
+[4.538s] writing nav2_msgs.egg-info/PKG-INFO
+[4.539s] writing dependency_links to nav2_msgs.egg-info/dependency_links.txt
+[4.539s] writing top-level names to nav2_msgs.egg-info/top_level.txt
+[4.539s] writing manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[4.545s] reading manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[4.545s] writing manifest file 'nav2_msgs.egg-info/SOURCES.txt'
+[4.613s] [  1%] Built target ament_cmake_python_build_nav2_msgs_egg
+[11.107s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap_meta_data__functions.c.o[0m
+[11.109s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap__functions.c.o[0m
+[11.109s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/speed_limit__functions.c.o[0m
+[11.112s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/collision_monitor_state__functions.c.o[0m
+[11.123s] [  2%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/costmap_filter_info__functions.c.o[0m
+[11.142s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/voxel_grid__functions.c.o[0m
+[11.143s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/behavior_tree_status_change__functions.c.o[0m
+[11.490s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/behavior_tree_log__functions.c.o[0m
+[11.511s] [  3%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/particle_cloud__functions.c.o[0m
+[11.518s] [  4%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/msg/detail/particle__functions.c.o[0m
+[11.529s] [  5%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/get_costmap__functions.c.o[0m
+[11.571s] [  5%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/is_path_valid__functions.c.o[0m
+[11.573s] [  5%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_costmap_except_region__functions.c.o[0m
+[11.590s] [  6%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.c.o[0m
+[11.721s] [  6%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/clear_entire_costmap__functions.c.o[0m
+[11.786s] [  6%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.c.o[0m
+[11.853s] [  7%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/load_map__functions.c.o[0m
+[11.964s] [  7%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/save_map__functions.c.o[0m
+[12.056s] [  7%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/srv/detail/set_initial_pose__functions.c.o[0m
+[12.109s] [  8%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/assisted_teleop__functions.c.o[0m
+[12.109s] [  8%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/back_up__functions.c.o[0m
+[12.209s] [  8%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/compute_path_to_pose__functions.c.o[0m
+[12.297s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/compute_path_through_poses__functions.c.o[0m
+[12.332s] [  9%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/drive_on_heading__functions.c.o[0m
+[12.389s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/smooth_path__functions.c.o[0m
+[12.471s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/follow_path__functions.c.o[0m
+[13.153s] [ 10%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/navigate_to_pose__functions.c.o[0m
+[13.249s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/navigate_through_poses__functions.c.o[0m
+[13.265s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/wait__functions.c.o[0m
+[13.439s] [ 11%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/spin__functions.c.o[0m
+[13.452s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/dummy_behavior__functions.c.o[0m
+[13.526s] [ 12%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav2_msgs/action/detail/follow_waypoints__functions.c.o[0m
+[14.225s] [ 12%] Built target nav2_msgs__cpp
+[14.269s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[14.291s] [ 13%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[14.527s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[14.953s] [ 14%] [32m[1mLinking C shared library libnav2_msgs__rosidl_generator_c.so[0m
+[15.127s] [ 14%] Built target nav2_msgs__rosidl_generator_c
+[15.167s] [ 15%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[15.172s] [ 16%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[15.179s] [ 17%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[22.679s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/collision_monitor_state__type_support.cpp.o[0m
+[22.687s] [ 18%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap__type_support.cpp.o[0m
+[22.693s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap_meta_data__type_support.cpp.o[0m
+[22.946s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/collision_monitor_state__type_support.cpp.o[0m
+[23.014s] [ 19%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap__type_support.cpp.o[0m
+[23.123s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap_meta_data__type_support.cpp.o[0m
+[23.146s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/costmap_filter_info__type_support.cpp.o[0m
+[23.200s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/speed_limit__type_support.cpp.o[0m
+[23.252s] [ 20%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/costmap_filter_info__type_support.cpp.o[0m
+[23.266s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/voxel_grid__type_support.cpp.o[0m
+[23.318s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/speed_limit__type_support.cpp.o[0m
+[23.352s] [ 21%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/behavior_tree_status_change__type_support.cpp.o[0m
+[23.410s] [ 22%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/voxel_grid__type_support.cpp.o[0m
+[23.451s] [ 22%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/behavior_tree_log__type_support.cpp.o[0m
+[23.553s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/particle__type_support.cpp.o[0m
+[23.662s] [ 23%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/msg/particle_cloud__type_support.cpp.o[0m
+[23.766s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/get_costmap__type_support.cpp.o[0m
+[23.864s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/is_path_valid__type_support.cpp.o[0m
+[23.939s] [ 24%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_costmap_except_region__type_support.cpp.o[0m
+[23.940s] [ 25%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_costmap_around_robot__type_support.cpp.o[0m
+[23.987s] [ 25%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/clear_entire_costmap__type_support.cpp.o[0m
+[24.038s] [ 25%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/behavior_tree_status_change__type_support.cpp.o[0m
+[24.046s] [ 25%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/manage_lifecycle_nodes__type_support.cpp.o[0m
+[24.088s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/load_map__type_support.cpp.o[0m
+[24.156s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/save_map__type_support.cpp.o[0m
+[24.175s] [ 26%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/srv/set_initial_pose__type_support.cpp.o[0m
+[24.205s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/assisted_teleop__type_support.cpp.o[0m
+[24.263s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/behavior_tree_log__type_support.cpp.o[0m
+[24.280s] [ 27%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/back_up__type_support.cpp.o[0m
+[24.380s] [ 28%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/particle__type_support.cpp.o[0m
+[24.486s] [ 28%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/compute_path_to_pose__type_support.cpp.o[0m
+[24.632s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/compute_path_through_poses__type_support.cpp.o[0m
+[24.649s] [ 29%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/drive_on_heading__type_support.cpp.o[0m
+[24.855s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/smooth_path__type_support.cpp.o[0m
+[24.895s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/msg/particle_cloud__type_support.cpp.o[0m
+[25.065s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/follow_path__type_support.cpp.o[0m
+[25.124s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/get_costmap__type_support.cpp.o[0m
+[25.177s] [ 30%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/navigate_to_pose__type_support.cpp.o[0m
+[25.208s] [ 31%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/is_path_valid__type_support.cpp.o[0m
+[25.274s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/navigate_through_poses__type_support.cpp.o[0m
+[25.396s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/wait__type_support.cpp.o[0m
+[25.496s] [ 32%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/spin__type_support.cpp.o[0m
+[25.680s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/dummy_behavior__type_support.cpp.o[0m
+[25.707s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/collision_monitor_state__type_support.cpp.o[0m
+[25.741s] [ 33%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap__type_support.cpp.o[0m
+[25.745s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap_meta_data__type_support.cpp.o[0m
+[25.748s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_costmap_except_region__type_support.cpp.o[0m
+[25.837s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav2_msgs/action/follow_waypoints__type_support.cpp.o[0m
+[26.025s] [ 34%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_c.so[0m
+[26.108s] [ 34%] Built target nav2_msgs__rosidl_typesupport_c
+[26.123s] [ 34%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/costmap_filter_info__type_support.cpp.o[0m
+[26.237s] [ 35%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_costmap_around_robot__type_support.cpp.o[0m
+[26.293s] [ 35%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/collision_monitor_state__type_support.c.o[0m
+[26.355s] [ 35%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap__type_support.c.o[0m
+[26.392s] [ 36%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap_meta_data__type_support.c.o[0m
+[26.435s] [ 36%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/clear_entire_costmap__type_support.cpp.o[0m
+[26.457s] [ 36%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/costmap_filter_info__type_support.c.o[0m
+[26.526s] [ 37%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/speed_limit__type_support.c.o[0m
+[26.536s] [ 37%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/manage_lifecycle_nodes__type_support.cpp.o[0m
+[26.567s] [ 37%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/voxel_grid__type_support.c.o[0m
+[26.593s] [ 38%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/load_map__type_support.cpp.o[0m
+[26.653s] [ 38%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.c.o[0m
+[26.718s] [ 39%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/behavior_tree_log__type_support.c.o[0m
+[26.722s] [ 39%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/speed_limit__type_support.cpp.o[0m
+[26.794s] [ 39%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/particle__type_support.c.o[0m
+[26.838s] [ 40%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/voxel_grid__type_support.cpp.o[0m
+[26.864s] [ 40%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/msg/detail/particle_cloud__type_support.c.o[0m
+[26.890s] [ 41%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/get_costmap__type_support.c.o[0m
+[26.938s] [ 41%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/save_map__type_support.cpp.o[0m
+[26.965s] [ 41%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/is_path_valid__type_support.c.o[0m
+[27.026s] [ 41%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.cpp.o[0m
+[27.052s] [ 41%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.c.o[0m
+[27.066s] [ 41%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/collision_monitor_state__type_support.cpp.o[0m
+[27.121s] [ 42%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.c.o[0m
+[27.129s] [ 42%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap__type_support.cpp.o[0m
+[27.199s] [ 42%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/clear_entire_costmap__type_support.c.o[0m
+[27.281s] [ 43%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.c.o[0m
+[27.358s] [ 43%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/load_map__type_support.c.o[0m
+[27.415s] [ 43%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/srv/set_initial_pose__type_support.cpp.o[0m
+[27.416s] [ 44%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap_meta_data__type_support.cpp.o[0m
+[27.439s] [ 44%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/save_map__type_support.c.o[0m
+[27.520s] [ 45%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/srv/detail/set_initial_pose__type_support.c.o[0m
+[27.586s] [ 46%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/assisted_teleop__type_support.cpp.o[0m
+[27.600s] [ 46%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/assisted_teleop__type_support.c.o[0m
+[27.701s] [ 47%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/behavior_tree_log__type_support.cpp.o[0m
+[27.725s] [ 47%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/back_up__type_support.c.o[0m
+[27.822s] [ 47%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/particle__type_support.cpp.o[0m
+[27.846s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/compute_path_to_pose__type_support.c.o[0m
+[27.882s] [ 48%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/collision_monitor_state__type_support_c.cpp.o[0m
+[27.906s] [ 48%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/msg/detail/particle_cloud__type_support.cpp.o[0m
+[27.927s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/compute_path_through_poses__type_support.c.o[0m
+[27.973s] [ 48%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap__type_support_c.cpp.o[0m
+[28.061s] [ 48%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/drive_on_heading__type_support.c.o[0m
+[28.159s] [ 48%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/costmap_filter_info__type_support.cpp.o[0m
+[28.180s] [ 49%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/smooth_path__type_support.c.o[0m
+[28.300s] [ 49%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/follow_path__type_support.c.o[0m
+[28.377s] [ 49%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/back_up__type_support.cpp.o[0m
+[28.423s] [ 49%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/navigate_to_pose__type_support.c.o[0m
+[28.500s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap_meta_data__type_support_c.cpp.o[0m
+[28.515s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/speed_limit__type_support.cpp.o[0m
+[28.526s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/compute_path_to_pose__type_support.cpp.o[0m
+[28.547s] [ 51%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/navigate_through_poses__type_support.c.o[0m
+[28.587s] [ 52%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/voxel_grid__type_support.cpp.o[0m
+[28.686s] [ 53%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/wait__type_support.c.o[0m
+[28.687s] [ 53%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/get_costmap__type_support.cpp.o[0m
+[28.810s] [ 54%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/spin__type_support.c.o[0m
+[28.886s] [ 54%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/dummy_behavior__type_support.c.o[0m
+[28.943s] [ 54%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/behavior_tree_status_change__type_support.cpp.o[0m
+[29.004s] [ 54%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav2_msgs/action/detail/follow_waypoints__type_support.c.o[0m
+[29.146s] [ 55%] [32m[1mLinking C shared library libnav2_msgs__rosidl_typesupport_introspection_c.so[0m
+[29.161s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/costmap_filter_info__type_support_c.cpp.o[0m
+[29.183s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/behavior_tree_log__type_support.cpp.o[0m
+[29.220s] [ 55%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/is_path_valid__type_support.cpp.o[0m
+[29.227s] [ 55%] Built target nav2_msgs__rosidl_typesupport_introspection_c
+[29.241s] [ 56%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/compute_path_through_poses__type_support.cpp.o[0m
+[29.319s] [ 56%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/speed_limit__type_support_c.cpp.o[0m
+[29.383s] [ 56%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/drive_on_heading__type_support.cpp.o[0m
+[29.418s] [ 57%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/particle__type_support.cpp.o[0m
+[29.704s] [ 57%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.cpp.o[0m
+[29.843s] [ 57%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/smooth_path__type_support.cpp.o[0m
+[29.920s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/voxel_grid__type_support_c.cpp.o[0m
+[29.984s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/msg/detail/dds_fastrtps/particle_cloud__type_support.cpp.o[0m
+[30.007s] [ 58%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/behavior_tree_status_change__type_support_c.cpp.o[0m
+[30.032s] [ 59%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/behavior_tree_log__type_support_c.cpp.o[0m
+[30.115s] [ 59%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/particle__type_support_c.cpp.o[0m
+[30.173s] [ 60%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/get_costmap__type_support.cpp.o[0m
+[30.378s] [ 61%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.cpp.o[0m
+[30.545s] [ 61%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/is_path_valid__type_support.cpp.o[0m
+[30.639s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/follow_path__type_support.cpp.o[0m
+[30.678s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp.o[0m
+[30.699s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_costmap_except_region__type_support.cpp.o[0m
+[30.712s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/msg/detail/particle_cloud__type_support_c.cpp.o[0m
+[30.749s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/navigate_to_pose__type_support.cpp.o[0m
+[30.908s] [ 62%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.cpp.o[0m
+[31.058s] [ 63%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_costmap_around_robot__type_support.cpp.o[0m
+[31.315s] [ 64%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/get_costmap__type_support_c.cpp.o[0m
+[31.359s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/load_map__type_support.cpp.o[0m
+[31.372s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/clear_entire_costmap__type_support.cpp.o[0m
+[31.424s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/save_map__type_support.cpp.o[0m
+[31.436s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/set_initial_pose__type_support.cpp.o[0m
+[31.543s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/navigate_through_poses__type_support.cpp.o[0m
+[31.568s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/manage_lifecycle_nodes__type_support.cpp.o[0m
+[31.787s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/is_path_valid__type_support_c.cpp.o[0m
+[31.953s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/wait__type_support.cpp.o[0m
+[32.083s] [ 66%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/spin__type_support.cpp.o[0m
+[32.120s] [ 67%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/load_map__type_support.cpp.o[0m
+[32.121s] [ 67%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/save_map__type_support.cpp.o[0m
+[32.129s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/assisted_teleop__type_support.cpp.o[0m
+[32.288s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_costmap_except_region__type_support_c.cpp.o[0m
+[32.345s] [ 68%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/set_initial_pose__type_support.cpp.o[0m
+[32.432s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/dummy_behavior__type_support.cpp.o[0m
+[32.767s] [ 69%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/back_up__type_support.cpp.o[0m
+[32.869s] [ 70%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/assisted_teleop__type_support.cpp.o[0m
+[32.901s] [ 70%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/follow_waypoints__type_support.cpp.o[0m
+[32.925s] [ 71%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support_c.cpp.o[0m
+[32.935s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/compute_path_to_pose__type_support.cpp.o[0m
+[33.096s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/compute_path_through_poses__type_support.cpp.o[0m
+[33.175s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/clear_entire_costmap__type_support_c.cpp.o[0m
+[33.232s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support_c.cpp.o[0m
+[33.557s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/back_up__type_support.cpp.o[0m
+[33.699s] [ 72%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_cpp.so[0m
+[33.787s] [ 72%] Built target nav2_msgs__rosidl_typesupport_cpp
+[33.797s] [ 72%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/drive_on_heading__type_support.cpp.o[0m
+[33.800s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/smooth_path__type_support.cpp.o[0m
+[33.840s] [ 73%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/compute_path_to_pose__type_support.cpp.o[0m
+[33.870s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/load_map__type_support_c.cpp.o[0m
+[33.942s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/save_map__type_support_c.cpp.o[0m
+[34.079s] [ 74%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/set_initial_pose__type_support_c.cpp.o[0m
+[34.362s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/compute_path_through_poses__type_support.cpp.o[0m
+[34.555s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/drive_on_heading__type_support.cpp.o[0m
+[34.635s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/follow_path__type_support.cpp.o[0m
+[34.723s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/navigate_to_pose__type_support.cpp.o[0m
+[34.726s] [ 76%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/assisted_teleop__type_support_c.cpp.o[0m
+[34.836s] [ 76%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/back_up__type_support_c.cpp.o[0m
+[34.945s] [ 77%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/smooth_path__type_support.cpp.o[0m
+[34.959s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/compute_path_to_pose__type_support_c.cpp.o[0m
+[35.516s] [ 78%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/follow_path__type_support.cpp.o[0m
+[35.628s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/navigate_through_poses__type_support.cpp.o[0m
+[35.628s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/wait__type_support.cpp.o[0m
+[35.637s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/spin__type_support.cpp.o[0m
+[35.733s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/navigate_to_pose__type_support.cpp.o[0m
+[35.820s] [ 79%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/compute_path_through_poses__type_support_c.cpp.o[0m
+[35.825s] [ 80%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/navigate_through_poses__type_support.cpp.o[0m
+[36.078s] [ 80%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/drive_on_heading__type_support_c.cpp.o[0m
+[36.664s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/smooth_path__type_support_c.cpp.o[0m
+[36.670s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/follow_path__type_support_c.cpp.o[0m
+[36.671s] [ 81%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/wait__type_support.cpp.o[0m
+[36.709s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/dummy_behavior__type_support.cpp.o[0m
+[36.850s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/action/detail/follow_waypoints__type_support.cpp.o[0m
+[36.866s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/navigate_to_pose__type_support_c.cpp.o[0m
+[36.896s] [ 82%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/spin__type_support.cpp.o[0m
+[37.055s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/navigate_through_poses__type_support_c.cpp.o[0m
+[37.545s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/wait__type_support_c.cpp.o[0m
+[37.585s] [ 83%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/spin__type_support_c.cpp.o[0m
+[37.725s] [ 84%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/dummy_behavior__type_support_c.cpp.o[0m
+[37.757s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/dummy_behavior__type_support.cpp.o[0m
+[37.763s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/action/detail/dds_fastrtps/follow_waypoints__type_support.cpp.o[0m
+[37.941s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/action/detail/follow_waypoints__type_support_c.cpp.o[0m
+[38.068s] [ 86%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[38.234s] [ 86%] Built target nav2_msgs__rosidl_typesupport_introspection_cpp
+[38.605s] [ 87%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[38.712s] [ 87%] Built target nav2_msgs__rosidl_typesupport_fastrtps_c
+[38.746s] [ 87%] [32m[1mLinking CXX shared library libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[38.837s] [ 87%] Built target nav2_msgs__rosidl_typesupport_fastrtps_cpp
+[38.857s] [ 87%] Built target nav2_msgs
+[38.880s] [ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[48.322s] [ 87%] Built target nav2_msgs__py
+[48.349s] [ 87%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_s.c.o[0m
+[48.349s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_meta_data_s.c.o[0m
+[48.349s] [ 88%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_collision_monitor_state_s.c.o[0m
+[48.349s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_costmap_filter_info_s.c.o[0m
+[48.349s] [ 89%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_speed_limit_s.c.o[0m
+[48.349s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_voxel_grid_s.c.o[0m
+[48.349s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_behavior_tree_status_change_s.c.o[0m
+[48.350s] [ 90%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_behavior_tree_log_s.c.o[0m
+[48.559s] [ 91%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_particle_s.c.o[0m
+[48.562s] [ 91%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/msg/_particle_cloud_s.c.o[0m
+[48.574s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_get_costmap_s.c.o[0m
+[48.574s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_is_path_valid_s.c.o[0m
+[48.580s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_costmap_except_region_s.c.o[0m
+[48.581s] [ 92%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_costmap_around_robot_s.c.o[0m
+[48.617s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_clear_entire_costmap_s.c.o[0m
+[48.622s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_manage_lifecycle_nodes_s.c.o[0m
+[48.772s] [ 93%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_load_map_s.c.o[0m
+[48.795s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_save_map_s.c.o[0m
+[48.810s] [ 94%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/srv/_set_initial_pose_s.c.o[0m
+[48.814s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_assisted_teleop_s.c.o[0m
+[48.818s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_back_up_s.c.o[0m
+[48.849s] [ 95%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_compute_path_to_pose_s.c.o[0m
+[48.851s] [ 96%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_compute_path_through_poses_s.c.o[0m
+[48.861s] [ 96%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_drive_on_heading_s.c.o[0m
+[49.017s] [ 96%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_smooth_path_s.c.o[0m
+[49.038s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_follow_path_s.c.o[0m
+[49.055s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_navigate_to_pose_s.c.o[0m
+[49.213s] [ 97%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_navigate_through_poses_s.c.o[0m
+[49.230s] [ 98%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_wait_s.c.o[0m
+[49.255s] [ 98%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_spin_s.c.o[0m
+[49.280s] [ 99%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_dummy_behavior_s.c.o[0m
+[49.282s] [ 99%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav2_msgs/action/_follow_waypoints_s.c.o[0m
+[49.658s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/libnav2_msgs__rosidl_generator_py.so[0m
+[49.719s] [ 99%] Built target nav2_msgs__rosidl_generator_py
+[49.740s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[49.740s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[49.740s] [100%] [32mBuilding C object CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[51.359s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[51.359s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[51.359s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[51.421s] [100%] Built target nav2_msgs__rosidl_typesupport_fastrtps_c__pyext
+[51.422s] [100%] Built target nav2_msgs__rosidl_typesupport_c__pyext
+[51.422s] [100%] Built target nav2_msgs__rosidl_typesupport_introspection_c__pyext
+[51.434s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_msgs' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_msgs -- -j8 -l8
+[51.436s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_msgs': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_msgs
+[51.444s] -- Install configuration: "Release"
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/ament_index/resource_index/rosidl_interfaces/nav2_msgs
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/voxel_grid.h
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/speed_limit.h
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_filter_info.h
+[51.444s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/collision_monitor_state.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_meta_data.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle_cloud.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_log.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__struct.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__functions.c
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.h
+[51.445s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__functions.h
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__functions.h
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__functions.c
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__functions.h
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__struct.h
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__functions.c
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__functions.h
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__functions.c
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__struct.h
+[51.446s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__struct.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__type_support.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__functions.c
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__functions.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__struct.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__struct.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.h
+[51.447s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__functions.c
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__functions.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__functions.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__functions.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.h
+[51.448s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__struct.h
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__functions.h
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__struct.h
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__functions.c
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__functions.c
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.h
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__functions.c
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__struct.h
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__functions.c
+[51.449s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__functions.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__struct.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_status_change.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_c__visibility_control.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/drive_on_heading.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.h
+[51.450s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_path.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_waypoints.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/smooth_path.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_through_poses.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__functions.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.h
+[51.451s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__functions.h
+[51.452s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__functions.h
+[51.452s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.h
+[51.452s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__functions.h
+[51.452s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.h
+[51.452s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__functions.c
+[51.452s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__struct.h
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__functions.h
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.h
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__functions.h
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__functions.c
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__functions.c
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.h
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.h
+[51.453s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__functions.h
+[51.454s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__functions.c
+[51.454s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__struct.h
+[51.454s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__functions.c
+[51.454s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__functions.c
+[51.454s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__functions.h
+[51.454s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.h
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__functions.h
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.h
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__functions.c
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.h
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__functions.c
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__functions.h
+[51.455s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.h
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__functions.c
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__functions.h
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__functions.h
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__functions.c
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__struct.h
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__struct.h
+[51.456s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__struct.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__functions.c
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__struct.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__struct.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__struct.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__struct.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__struct.h
+[51.457s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__struct.h
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__struct.h
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__functions.h
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.h
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__functions.c
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__struct.h
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__functions.c
+[51.458s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/dummy_behavior.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/wait.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_to_pose.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/assisted_teleop.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_through_poses.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/spin.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/back_up.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.h
+[51.459s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__functions.h
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__functions.h
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__functions.c
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__struct.h
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__functions.c
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.h
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__struct.h
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__struct.h
+[51.460s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__functions.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__functions.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.c
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__struct.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__functions.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__struct.h
+[51.461s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__functions.c
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.h
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__functions.c
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__struct.h
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.c
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__functions.h
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.h
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.h
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.h
+[51.462s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__struct.h
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__functions.c
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__functions.c
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__functions.h
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__functions.h
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__functions.h
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__struct.h
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__struct.h
+[51.463s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__type_support.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__functions.c
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/is_path_valid.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/manage_lifecycle_nodes.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/load_map.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_entire_costmap.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_around_robot.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/get_costmap.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_except_region.h
+[51.464s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/save_map.h
+[51.465s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/set_initial_pose.h
+[51.465s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/library_path.sh
+[51.465s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/library_path.dsv
+[51.465s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_c.so
+[51.466s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_c.so" to ""
+[51.466s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[51.467s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[51.467s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_fastrtps_c.h
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_fastrtps_c.h
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_fastrtps_c.h
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_fastrtps_c.h
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_fastrtps_c.h
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_fastrtps_c.h
+[51.467s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[51.468s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[51.468s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_fastrtps_c.h
+[51.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_fastrtps_c.h
+[51.469s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[51.470s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__rosidl_typesupport_fastrtps_c.h
+[51.470s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_fastrtps_c.h
+[51.471s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_fastrtps_c.h
+[51.471s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_c.so
+[51.472s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[51.472s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[51.472s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[51.472s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/speed_limit.hpp
+[51.472s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle.hpp
+[51.472s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_filter_info.hpp
+[51.472s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[51.472s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/particle_cloud.hpp
+[51.472s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__builder.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__builder.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__builder.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__struct.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__builder.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.hpp
+[51.473s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__struct.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__traits.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__builder.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__struct.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__traits.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__traits.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__builder.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__traits.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__traits.hpp
+[51.474s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__struct.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__traits.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__type_support.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__struct.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__builder.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__traits.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__builder.hpp
+[51.475s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__traits.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__builder.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__struct.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__traits.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__struct.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.hpp
+[51.476s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__struct.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__struct.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__builder.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__struct.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__traits.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/collision_monitor_state.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_log.hpp
+[51.477s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/voxel_grid.hpp
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap_meta_data.hpp
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/costmap.hpp
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/behavior_tree_status_change.hpp
+[51.478s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_path.hpp
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_through_poses.hpp
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/wait.hpp
+[51.478s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[51.478s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__traits.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__struct.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__builder.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__struct.hpp
+[51.479s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__struct.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__struct.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__traits.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__traits.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__traits.hpp
+[51.480s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__traits.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__struct.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__builder.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__struct.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__traits.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__struct.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__traits.hpp
+[51.481s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__builder.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__builder.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__builder.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__builder.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__traits.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.hpp
+[51.482s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__builder.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__traits.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__builder.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__struct.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__builder.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.hpp
+[51.483s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__struct.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__builder.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__traits.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__struct.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__builder.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.hpp
+[51.484s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__builder.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__struct.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__traits.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__traits.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__struct.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__struct.hpp
+[51.485s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__traits.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__builder.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/drive_on_heading.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/spin.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/dummy_behavior.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/smooth_path.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_through_poses.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/compute_path_to_pose.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/navigate_to_pose.hpp
+[51.486s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/follow_waypoints.hpp
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/assisted_teleop.hpp
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/back_up.hpp
+[51.487s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_around_robot.hpp
+[51.487s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.hpp
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__traits.hpp
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__builder.hpp
+[51.487s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__traits.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__struct.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__builder.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__struct.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__builder.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__traits.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__builder.hpp
+[51.488s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__traits.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__struct.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__type_support.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__builder.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__struct.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__builder.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__traits.hpp
+[51.489s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__builder.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__struct.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__struct.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__builder.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__struct.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__traits.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__traits.hpp
+[51.490s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__builder.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__struct.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__traits.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__struct.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__traits.hpp
+[51.491s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_entire_costmap.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/clear_costmap_except_region.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/set_initial_pose.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/is_path_valid.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/manage_lifecycle_nodes.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/load_map.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/get_costmap.hpp
+[51.492s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/save_map.hpp
+[51.492s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[51.492s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[51.493s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_fastrtps_cpp.hpp
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_fastrtps_cpp.hpp
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_fastrtps_cpp.hpp
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_fastrtps_cpp.hpp
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/dds_fastrtps
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_fastrtps_cpp.hpp
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_fastrtps_cpp.hpp
+[51.493s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_fastrtps_cpp.hpp
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_fastrtps_cpp.hpp
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[51.494s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[51.494s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_fastrtps_cpp.hpp
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_fastrtps_cpp.hpp
+[51.494s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_fastrtps_cpp.hpp
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_fastrtps_cpp.hpp
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_fastrtps_cpp.hpp
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_fastrtps_cpp.hpp
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dds_fastrtps
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[51.495s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[51.496s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_fastrtps_cpp.hpp
+[51.496s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_fastrtps_cpp.hpp
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/dds_fastrtps
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_cpp.hpp
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_fastrtps_cpp.hpp
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_fastrtps_cpp.hpp
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[51.497s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_fastrtps_cpp.hpp
+[51.498s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so
+[51.499s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[51.499s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[51.499s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[51.499s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[51.499s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[51.499s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_introspection_c.h
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.c
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_introspection_c.h
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__type_support.c
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.c
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_introspection_c.h
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_introspection_c.h
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.c
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_introspection_c.h
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.c
+[51.500s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_introspection_c.h
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_introspection_c.h
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.c
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_introspection_c.h
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.c
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__rosidl_typesupport_introspection_c.h
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_introspection_c.h
+[51.501s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.c
+[51.502s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.c
+[51.502s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.c
+[51.502s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[51.502s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[51.502s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.c
+[51.502s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_introspection_c.h
+[51.502s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.c
+[51.502s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_introspection_c.h
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_introspection_c.h
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.c
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_introspection_c.h
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.c
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.c
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_introspection_c.h
+[51.503s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.c
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.c
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.c
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_introspection_c.h
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.c
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_introspection_c.h
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_introspection_c.h
+[51.504s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_introspection_c.h
+[51.505s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.c
+[51.505s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_introspection_c.h
+[51.505s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_introspection_c.h
+[51.505s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.c
+[51.505s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.c
+[51.505s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.c
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_introspection_c.h
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_introspection_c.h
+[51.506s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[51.506s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_introspection_c.h
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__rosidl_typesupport_introspection_c.h
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_introspection_c.h
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_introspection_c.h
+[51.506s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.c
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_introspection_c.h
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.c
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__type_support.c
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_introspection_c.h
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_introspection_c.h
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_introspection_c.h
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.c
+[51.507s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.c
+[51.508s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_introspection_c.h
+[51.508s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.c
+[51.508s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.c
+[51.508s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.c
+[51.508s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.c
+[51.508s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_c.so
+[51.509s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_c.so" to ""
+[51.509s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_c.so
+[51.510s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_c.so" to ""
+[51.510s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs
+[51.510s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg
+[51.510s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail
+[51.510s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__type_support.cpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__type_support.cpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__rosidl_typesupport_introspection_cpp.hpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__type_support.cpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/voxel_grid__type_support.cpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__type_support.cpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_log__rosidl_typesupport_introspection_cpp.hpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__rosidl_typesupport_introspection_cpp.hpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__rosidl_typesupport_introspection_cpp.hpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap__type_support.cpp
+[51.511s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__rosidl_typesupport_introspection_cpp.hpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle_cloud__type_support.cpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_meta_data__type_support.cpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__rosidl_typesupport_introspection_cpp.hpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/behavior_tree_status_change__rosidl_typesupport_introspection_cpp.hpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/particle__type_support.cpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/costmap_filter_info__rosidl_typesupport_introspection_cpp.hpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/speed_limit__rosidl_typesupport_introspection_cpp.hpp
+[51.512s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__type_support.cpp
+[51.513s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/msg/detail/collision_monitor_state__rosidl_typesupport_introspection_cpp.hpp
+[51.513s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action
+[51.513s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail
+[51.513s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__rosidl_typesupport_introspection_cpp.hpp
+[51.513s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__rosidl_typesupport_introspection_cpp.hpp
+[51.513s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__type_support.cpp
+[51.513s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__rosidl_typesupport_introspection_cpp.hpp
+[51.513s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/wait__type_support.cpp
+[51.514s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__type_support.cpp
+[51.514s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[51.514s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__rosidl_typesupport_introspection_cpp.hpp
+[51.514s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__rosidl_typesupport_introspection_cpp.hpp
+[51.514s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__type_support.cpp
+[51.514s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/compute_path_through_poses__type_support.cpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/drive_on_heading__type_support.cpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__rosidl_typesupport_introspection_cpp.hpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_waypoints__type_support.cpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_through_poses__rosidl_typesupport_introspection_cpp.hpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/follow_path__type_support.cpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__rosidl_typesupport_introspection_cpp.hpp
+[51.515s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__rosidl_typesupport_introspection_cpp.hpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/smooth_path__type_support.cpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/assisted_teleop__rosidl_typesupport_introspection_cpp.hpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__type_support.cpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__type_support.cpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/navigate_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/back_up__type_support.cpp
+[51.516s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/dummy_behavior__rosidl_typesupport_introspection_cpp.hpp
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/action/detail/spin__type_support.cpp
+[51.517s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv
+[51.517s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__rosidl_typesupport_introspection_cpp.hpp
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__rosidl_typesupport_introspection_cpp.hpp
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__rosidl_typesupport_introspection_cpp.hpp
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__type_support.cpp
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__type_support.cpp
+[51.517s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__type_support.cpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/set_initial_pose__rosidl_typesupport_introspection_cpp.hpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_except_region__type_support.cpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_costmap_around_robot__type_support.cpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__type_support.cpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/is_path_valid__type_support.cpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__rosidl_typesupport_introspection_cpp.hpp
+[51.518s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/get_costmap__type_support.cpp
+[51.519s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/save_map__rosidl_typesupport_introspection_cpp.hpp
+[51.519s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/clear_entire_costmap__rosidl_typesupport_introspection_cpp.hpp
+[51.519s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/load_map__rosidl_typesupport_introspection_cpp.hpp
+[51.519s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/include/nav2_msgs/nav2_msgs/srv/detail/manage_lifecycle_nodes__rosidl_typesupport_introspection_cpp.hpp
+[51.519s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_cpp.so
+[51.520s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[51.520s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_cpp.so
+[51.521s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_typesupport_cpp.so" to ""
+[51.521s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/pythonpath.sh
+[51.521s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/pythonpath.dsv
+[51.521s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.18-py3.10.egg-info
+[51.522s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.18-py3.10.egg-info/SOURCES.txt
+[51.522s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.18-py3.10.egg-info/dependency_links.txt
+[51.522s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.18-py3.10.egg-info/PKG-INFO
+[51.522s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs-1.1.18-py3.10.egg-info/top_level.txt
+[51.522s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs
+[51.522s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_c.c
+[51.523s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[51.524s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/libnav2_msgs__rosidl_generator_py.so
+[51.524s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg
+[51.524s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_s.c
+[51.524s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change.py
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit_s.c
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log_s.c
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info_s.c
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_s.c
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_collision_monitor_state.py
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid_s.c
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info.py
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud_s.c
+[51.525s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data_s.c
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change_s.c
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/__init__.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap.py
+[51.526s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log.py
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_collision_monitor_state_s.c
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose.py
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses.py
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path.py
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop_s.c
+[51.527s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait.py
+[51.528s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose_s.c
+[51.528s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up.py
+[51.528s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses.py
+[51.528s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses_s.c
+[51.528s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose_s.c
+[51.528s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait_s.c
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior_s.c
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses_s.c
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin_s.c
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path.py
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior.py
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin.py
+[51.529s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading_s.c
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path_s.c
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/__init__.py
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose.py
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints.py
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path_s.c
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up_s.c
+[51.530s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop.py
+[51.531s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints_s.c
+[51.531s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading.py
+[51.531s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[51.531s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[51.532s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/_nav2_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/__init__.py
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map.py
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_set_initial_pose_s.c
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid.py
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap.py
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap_s.c
+[51.533s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region_s.c
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region.py
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes_s.c
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap_s.c
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_set_initial_pose.py
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot_s.c
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map.py
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap.py
+[51.534s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/__init__.py
+[51.535s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes.py
+[51.535s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map_s.c
+[51.535s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid_s.c
+[51.535s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map_s.c
+[51.535s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot.py
+[51.535s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[51.656s] Listing '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/__init__.py'...
+[51.656s] Listing '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/__init__.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_assisted_teleop.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_back_up.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_through_poses.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_compute_path_to_pose.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_drive_on_heading.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_dummy_behavior.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_path.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_follow_waypoints.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_through_poses.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_navigate_to_pose.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_smooth_path.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_spin.py'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/action/_wait.py'...
+[51.656s] Listing '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg'...
+[51.656s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/__init__.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_log.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_behavior_tree_status_change.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_collision_monitor_state.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_filter_info.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_costmap_meta_data.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_particle_cloud.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_speed_limit.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/msg/_voxel_grid.py'...
+[51.657s] Listing '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/__init__.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_around_robot.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_costmap_except_region.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_clear_entire_costmap.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_get_costmap.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_is_path_valid.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_load_map.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_manage_lifecycle_nodes.py'...
+[51.657s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_save_map.py'...
+[51.658s] Compiling '/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/srv/_set_initial_pose.py'...
+[51.660s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[51.661s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[51.661s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[51.662s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[51.662s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[51.663s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages/nav2_msgs/nav2_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[51.663s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_py.so
+[51.664s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_msgs/lib/libnav2_msgs__rosidl_generator_py.so" to ""
+[51.664s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/CollisionMonitorState.idl
+[51.664s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/Costmap.idl
+[51.665s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/CostmapMetaData.idl
+[51.665s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/CostmapFilterInfo.idl
+[51.665s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/SpeedLimit.idl
+[51.665s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/VoxelGrid.idl
+[51.665s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeStatusChange.idl
+[51.665s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeLog.idl
+[51.666s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/Particle.idl
+[51.666s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/ParticleCloud.idl
+[51.666s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap.idl
+[51.666s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid.idl
+[51.666s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion.idl
+[51.666s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot.idl
+[51.667s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap.idl
+[51.667s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes.idl
+[51.667s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/LoadMap.idl
+[51.667s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SaveMap.idl
+[51.667s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SetInitialPose.idl
+[51.668s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/AssistedTeleop.idl
+[51.668s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/BackUp.idl
+[51.668s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/ComputePathToPose.idl
+[51.668s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/ComputePathThroughPoses.idl
+[51.668s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/DriveOnHeading.idl
+[51.669s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/SmoothPath.idl
+[51.669s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/FollowPath.idl
+[51.669s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/NavigateToPose.idl
+[51.669s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/NavigateThroughPoses.idl
+[51.669s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/Wait.idl
+[51.669s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/Spin.idl
+[51.670s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/DummyBehavior.idl
+[51.670s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/FollowWaypoints.idl
+[51.670s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/CollisionMonitorState.msg
+[51.670s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/Costmap.msg
+[51.670s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/CostmapMetaData.msg
+[51.671s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/CostmapFilterInfo.msg
+[51.671s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/SpeedLimit.msg
+[51.671s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/VoxelGrid.msg
+[51.671s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeStatusChange.msg
+[51.671s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/BehaviorTreeLog.msg
+[51.671s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/Particle.msg
+[51.672s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/msg/ParticleCloud.msg
+[51.672s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap.srv
+[51.672s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap_Request.msg
+[51.672s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/GetCostmap_Response.msg
+[51.672s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid.srv
+[51.672s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid_Request.msg
+[51.673s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/IsPathValid_Response.msg
+[51.673s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion.srv
+[51.673s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion_Request.msg
+[51.673s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapExceptRegion_Response.msg
+[51.673s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot.srv
+[51.674s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot_Request.msg
+[51.674s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearCostmapAroundRobot_Response.msg
+[51.674s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap.srv
+[51.674s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap_Request.msg
+[51.674s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ClearEntireCostmap_Response.msg
+[51.675s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes.srv
+[51.675s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes_Request.msg
+[51.675s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/ManageLifecycleNodes_Response.msg
+[51.675s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/LoadMap.srv
+[51.675s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/LoadMap_Request.msg
+[51.675s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/LoadMap_Response.msg
+[51.676s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SaveMap.srv
+[51.676s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SaveMap_Request.msg
+[51.676s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SaveMap_Response.msg
+[51.676s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SetInitialPose.srv
+[51.676s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SetInitialPose_Request.msg
+[51.676s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/srv/SetInitialPose_Response.msg
+[51.677s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/AssistedTeleop.action
+[51.677s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/BackUp.action
+[51.677s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/ComputePathToPose.action
+[51.677s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/ComputePathThroughPoses.action
+[51.678s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/DriveOnHeading.action
+[51.678s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/SmoothPath.action
+[51.678s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/FollowPath.action
+[51.678s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/NavigateToPose.action
+[51.678s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/NavigateThroughPoses.action
+[51.678s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/Wait.action
+[51.679s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/Spin.action
+[51.679s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/DummyBehavior.action
+[51.679s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/action/FollowWaypoints.action
+[51.679s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/ament_index/resource_index/package_run_dependencies/nav2_msgs
+[51.679s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/ament_index/resource_index/parent_prefix_path/nav2_msgs
+[51.680s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/ament_prefix_path.sh
+[51.680s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/ament_prefix_path.dsv
+[51.680s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/path.sh
+[51.680s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/environment/path.dsv
+[51.680s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/local_setup.bash
+[51.680s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/local_setup.sh
+[51.681s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/local_setup.zsh
+[51.681s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/local_setup.dsv
+[51.681s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/package.dsv
+[51.681s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/ament_index/resource_index/packages/nav2_msgs
+[51.682s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cExport.cmake
+[51.682s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cExport-release.cmake
+[51.682s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[51.682s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[51.682s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_cppExport.cmake
+[51.683s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[51.683s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[51.683s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cExport.cmake
+[51.683s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[51.683s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cExport.cmake
+[51.684s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cExport-release.cmake
+[51.684s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[51.684s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[51.684s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cppExport.cmake
+[51.684s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgs__rosidl_typesupport_cppExport-release.cmake
+[51.685s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_pyExport.cmake
+[51.685s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/export_nav2_msgs__rosidl_generator_pyExport-release.cmake
+[51.685s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake-extras.cmake
+[51.685s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[51.685s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[51.686s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[51.686s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[51.686s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[51.686s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[51.686s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgsConfig.cmake
+[51.686s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/cmake/nav2_msgsConfig-version.cmake
+[51.687s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_msgs/share/nav2_msgs/package.xml
+[51.690s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_msgs' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_msgs

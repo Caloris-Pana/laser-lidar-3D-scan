@@ -1,0 +1,108 @@
+[0.067s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_planner': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/psdcd/work/learn_ws/src/navigation2/nav2_planner -DCMAKE_INSTALL_PREFIX=/home/psdcd/work/learn_ws/install/nav2_planner
+[11.032s] -- The C compiler identification is GNU 11.4.0
+[11.032s] -- The CXX compiler identification is GNU 11.4.0
+[11.032s] -- Detecting C compiler ABI info
+[11.032s] -- Detecting C compiler ABI info - done
+[11.032s] -- Check for working C compiler: /usr/bin/cc - skipped
+[11.032s] -- Detecting C compile features
+[11.033s] -- Detecting C compile features - done
+[11.033s] -- Detecting CXX compiler ABI info
+[11.033s] -- Detecting CXX compiler ABI info - done
+[11.033s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[11.033s] -- Detecting CXX compile features
+[11.033s] -- Detecting CXX compile features - done
+[11.033s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[11.033s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[11.033s] -- Found nav2_common: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_common/share/nav2_common/cmake)
+[11.034s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[11.034s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[11.034s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[11.034s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[11.034s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[11.034s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[11.036s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[11.036s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[11.036s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[11.036s] -- Found FastRTPS: /opt/ros/humble/include  
+[11.036s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[11.036s] -- Looking for pthread.h
+[11.036s] -- Looking for pthread.h - found
+[11.037s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.037s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.037s] -- Found Threads: TRUE  
+[11.037s] -- Found rclcpp_action: 16.0.12 (/opt/ros/humble/share/rclcpp_action/cmake)
+[11.037s] -- Found rclcpp_lifecycle: 16.0.12 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[11.037s] -- Found rclcpp_components: 16.0.12 (/opt/ros/humble/share/rclcpp_components/cmake)
+[11.037s] -- Found visualization_msgs: 4.8.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[11.038s] -- Found nav2_util: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/cmake)
+[11.038s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[11.038s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[11.038s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[11.038s] -- Found nav2_costmap_2d: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake)
+[11.039s] -- Found nav2_core: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_core/share/nav2_core/cmake)
+[11.039s] -- Setting build type to Release as none was specified.
+[11.039s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[11.039s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[11.040s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[11.040s] -- Added test 'copyright' to check source files copyright and LICENSE
+[11.040s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[11.040s] -- Configured cppcheck include dirs: /home/psdcd/work/learn_ws/src/navigation2/nav2_planner/include
+[11.040s] -- Configured cppcheck exclude dirs and/or files: 
+[11.040s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[11.040s] -- Configured cpplint exclude dirs and/or files: 
+[11.040s] -- Added test 'lint_cmake' to check CMake code style
+[11.040s] -- Added test 'uncrustify' to check C / C++ code style
+[11.041s] -- Configured uncrustify additional arguments: 
+[11.041s] -- Added test 'xmllint' to check XML markup files
+[11.041s] -- Configuring done
+[11.041s] -- Generating done
+[11.041s] -- Build files have been written to: /home/psdcd/work/learn_ws/build/nav2_planner
+[11.051s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_planner' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/psdcd/work/learn_ws/src/navigation2/nav2_planner -DCMAKE_INSTALL_PREFIX=/home/psdcd/work/learn_ws/install/nav2_planner
+[11.052s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_planner': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_planner -- -j8 -l8
+[11.162s] [ 10%] [32mBuilding CXX object CMakeFiles/planner_server_core.dir/src/planner_server.cpp.o[0m
+[47.137s] [ 20%] [32m[1mLinking CXX shared library libplanner_server_core.so[0m
+[48.036s] [ 20%] Built target planner_server_core
+[48.079s] [ 30%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[60.775s] [ 40%] [32m[1mLinking CXX static library libgtest.a[0m
+[60.883s] [ 40%] Built target gtest
+[60.922s] [ 50%] [32mBuilding CXX object CMakeFiles/planner_server.dir/src/main.cpp.o[0m
+[70.545s] [ 60%] [32m[1mLinking CXX executable planner_server[0m
+[71.035s] [ 60%] Built target planner_server
+[71.076s] [ 70%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[72.772s] [ 80%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[72.875s] [ 80%] Built target gtest_main
+[72.915s] [ 90%] [32mBuilding CXX object test/CMakeFiles/test_dynamic_parameters.dir/test_dynamic_parameters.cpp.o[0m
+[85.141s] [100%] [32m[1mLinking CXX executable test_dynamic_parameters[0m
+[85.912s] [100%] Built target test_dynamic_parameters
+[85.932s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_planner' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_planner -- -j8 -l8
+[85.932s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_planner': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_planner
+[112.129s] -- Install configuration: "Release"
+[112.129s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/lib/libplanner_server_core.so
+[112.129s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_planner/lib/libplanner_server_core.so" to ""
+[112.129s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/lib/nav2_planner/planner_server
+[112.129s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_planner/lib/nav2_planner/planner_server" to ""
+[112.129s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/include/
+[112.129s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/include//nav2_planner
+[112.130s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/include//nav2_planner/planner_server.hpp
+[112.130s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/environment/library_path.sh
+[112.130s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/environment/library_path.dsv
+[112.130s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/ament_index/resource_index/package_run_dependencies/nav2_planner
+[112.147s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/ament_index/resource_index/parent_prefix_path/nav2_planner
+[112.147s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/environment/ament_prefix_path.sh
+[112.147s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/environment/ament_prefix_path.dsv
+[112.147s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/environment/path.sh
+[112.147s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/environment/path.dsv
+[112.147s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/local_setup.bash
+[112.148s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/local_setup.sh
+[112.148s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/local_setup.zsh
+[112.148s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/local_setup.dsv
+[112.148s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/package.dsv
+[112.148s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/ament_index/resource_index/packages/nav2_planner
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/ament_index/resource_index/rclcpp_components/nav2_planner
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/cmake/ament_cmake_export_include_directories-extras.cmake
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/cmake/ament_cmake_export_libraries-extras.cmake
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/cmake/ament_cmake_export_dependencies-extras.cmake
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/cmake/nav2_plannerConfig.cmake
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/cmake/nav2_plannerConfig-version.cmake
+[112.149s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_planner/share/nav2_planner/package.xml
+[112.151s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_planner' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_planner

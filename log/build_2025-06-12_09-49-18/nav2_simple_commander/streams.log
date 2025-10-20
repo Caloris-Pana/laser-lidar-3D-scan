@@ -1,0 +1,29 @@
+[1.464s] Invoking command in '/home/psdcd/work/learn_ws/src/navigation2/nav2_simple_commander': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/build/nav2_simple_commander/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/nav2_simple_commander build --build-base /home/psdcd/work/learn_ws/build/nav2_simple_commander/build install --record /home/psdcd/work/learn_ws/build/nav2_simple_commander/install.log --single-version-externally-managed install_data
+[1.920s] running egg_info
+[1.921s] writing ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/PKG-INFO
+[1.921s] writing dependency_links to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/dependency_links.txt
+[1.921s] writing entry points to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/entry_points.txt
+[1.921s] writing requirements to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/requires.txt
+[1.921s] writing top-level names to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/top_level.txt
+[1.926s] reading manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.927s] writing manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[1.927s] running build
+[1.927s] running build_py
+[1.931s] running install
+[1.931s] running install_lib
+[1.933s] running install_data
+[1.933s] running install_egg_info
+[1.936s] removing '/home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info' (and everything under it)
+[1.937s] Copying ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info
+[1.944s] running install_scripts
+[1.974s] Installing demo_inspection script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.974s] Installing demo_picking script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.974s] Installing demo_recoveries script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.975s] Installing demo_security script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.975s] Installing example_assisted_teleop script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.975s] Installing example_follow_path script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.975s] Installing example_nav_through_poses script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.975s] Installing example_nav_to_pose script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.977s] Installing example_waypoint_follower script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.977s] writing list of installed files to '/home/psdcd/work/learn_ws/build/nav2_simple_commander/install.log'
+[2.031s] Invoked command in '/home/psdcd/work/learn_ws/src/navigation2/nav2_simple_commander' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/build/nav2_simple_commander/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/nav2_simple_commander build --build-base /home/psdcd/work/learn_ws/build/nav2_simple_commander/build install --record /home/psdcd/work/learn_ws/build/nav2_simple_commander/install.log --single-version-externally-managed install_data

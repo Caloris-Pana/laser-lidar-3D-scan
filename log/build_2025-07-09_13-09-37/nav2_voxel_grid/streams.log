@@ -1,0 +1,11 @@
+[0.257s] Invoking command in '/home/psdcd/ros2/learn_ws/build/nav2_voxel_grid': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid -- -j8 -l8
+[0.271s] [0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/nav2_voxel_grid where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[1.465s] [ 10%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[1.625s] [ 20%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[2.000s] [ 30%] [32mBuilding CXX object CMakeFiles/voxel_grid.dir/src/voxel_grid.cpp.o[0m
+[7.613s] [ 40%] Built target gtest_main
+[23.010s] [ 50%] [32m[1mLinking CXX shared library libvoxel_grid.so[0m
+[23.762s] [ 50%] Built target voxel_grid
+[26.143s] gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:76: gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o] 中断
+[26.143s] gmake[1]: *** [CMakeFiles/Makefile2:256: gtest/CMakeFiles/gtest.dir/all] 中断
+[26.143s] gmake: *** [Makefile:146: all] 中断

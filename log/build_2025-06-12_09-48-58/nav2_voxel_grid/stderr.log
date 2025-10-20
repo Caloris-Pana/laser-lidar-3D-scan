@@ -1,0 +1,2 @@
+gmake[1]: *** [CMakeFiles/Makefile2:173: CMakeFiles/voxel_grid.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

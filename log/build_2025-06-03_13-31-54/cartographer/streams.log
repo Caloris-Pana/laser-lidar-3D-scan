@@ -1,0 +1,606 @@
+[0.093s] Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=/home/psdcd/work/chapt4_ws/install/example_parameters_rclpy:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[1.123s] [  0%] [34m[1mBuilding documentation.[0m
+[1.297s] [  0%] Built target cartographer_detect_changes
+[1.778s] [01mRunning Sphinx v4.3.2[39;49;00m
+[1.815s] [  1%] [32mBuilding CXX object googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[5.950s] [  1%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/fixed_ratio_sampler.cc.o[0m
+[5.950s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/configuration_file_resolver.cc.o[0m
+[6.130s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/histogram.cc.o[0m
+[6.325s] [01mloading pickled environment... [39;49;00mdone
+[6.461s] [01mbuilding [mo]: [39;49;00mtargets for 0 po files that are out of date
+[6.511s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/internal/ceres_solver_options.cc.o[0m
+[6.559s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/internal/testing/thread_pool_for_testing.cc.o[0m
+[6.559s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/lua_parameter_dictionary.cc.o[0m
+[6.692s] [01mbuilding [html]: [39;49;00mtargets for 0 source files that are out of date
+[6.692s] [01mupdating environment: [39;49;00m0 added, 0 changed, 0 removed
+[6.693s] [01mlooking for now-outdated files... [39;49;00mnone found
+[6.693s] [01mno targets are out of date.[39;49;00m
+[6.693s] [01mbuild succeeded.[39;49;00m
+[6.693s] 
+[6.693s] The HTML pages are in html.
+[6.795s] [  3%] Built target build_doc
+[6.810s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/task.cc.o[0m
+[11.802s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/thread_pool.cc.o[0m
+[14.059s] [  4%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/time.cc.o[0m
+[14.555s] [  4%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/ground_truth/autogenerate_ground_truth.cc.o[0m
+[14.906s] [  4%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/ground_truth/relations_text_file.cc.o[0m
+[16.157s] [  4%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/color.cc.o[0m
+[16.972s] [  5%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/coloring_points_processor.cc.o[0m
+[17.948s] [  5%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/counting_points_processor.cc.o[0m
+[18.068s] [  5%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/draw_trajectories.cc.o[0m
+[18.619s] [  5%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/file_writer.cc.o[0m
+[21.536s] [  6%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/fixed_ratio_sampling_points_processor.cc.o[0m
+[21.566s] [  6%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/frame_id_filtering_points_processor.cc.o[0m
+[21.764s] [  6%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/hybrid_grid_points_processor.cc.o[0m
+[22.596s] [  6%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/image.cc.o[0m
+[23.381s] [  7%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/intensity_to_color_points_processor.cc.o[0m
+[23.900s] [  7%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/internal/in_memory_proto_stream.cc.o[0m
+[24.193s] [  7%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/internal/mapping_state_serialization.cc.o[0m
+[26.773s] [  7%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/internal/pbstream_info.cc.o[0m
+[26.917s] [  8%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/internal/pbstream_migrate.cc.o[0m
+[26.969s] [  8%] [32m[1mLinking CXX static library ../lib/libgtest.a[0m
+[27.398s] [  8%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/min_max_range_filtering_points_processor.cc.o[0m
+[27.860s] [  8%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/outlier_removing_points_processor.cc.o[0m
+[27.913s] [  8%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/pcd_writing_points_processor.cc.o[0m
+[27.914s] [  8%] Built target gtest
+[27.928s] [  9%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/ply_writing_points_processor.cc.o[0m
+[28.597s] [ 10%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[30.279s] [ 10%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/points_batch.cc.o[0m
+[31.146s] [ 10%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/points_processor_pipeline_builder.cc.o[0m
+[31.274s] [ 10%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/probability_grid_points_processor.cc.o[0m
+[32.892s] [ 11%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/proto_stream.cc.o[0m
+[33.293s] [ 11%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/proto_stream_deserializer.cc.o[0m
+[33.465s] [ 11%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/serialization_format_migration.cc.o[0m
+[33.633s] [ 11%] [32m[1mLinking CXX static library ../lib/libgmock.a[0m
+[33.724s] [ 11%] Built target gmock
+[33.742s] [ 12%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/submap_painter.cc.o[0m
+[34.672s] [ 12%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[35.556s] [ 12%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/vertical_range_filtering_points_processor.cc.o[0m
+[36.587s] [ 12%] [32m[1mLinking CXX static library ../lib/libgmock_main.a[0m
+[36.691s] [ 12%] Built target gmock_main
+[36.706s] [ 12%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/xray_points_processor.cc.o[0m
+[38.086s] [ 12%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/xyz_writing_points_processor.cc.o[0m
+[38.090s] [ 13%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/2d/grid_2d.cc.o[0m
+[39.104s] [ 13%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/2d/probability_grid.cc.o[0m
+[39.731s] [ 13%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/2d/probability_grid_range_data_inserter_2d.cc.o[0m
+[41.208s] [ 13%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/2d/submap_2d.cc.o[0m
+[43.462s] [ 14%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/3d/range_data_inserter_3d.cc.o[0m
+[43.817s] [ 14%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/3d/submap_3d.cc.o[0m
+[44.304s] [ 14%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/detect_floors.cc.o[0m
+[44.590s] [ 14%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/imu_tracker.cc.o[0m
+[45.192s] [ 15%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/local_slam_result_2d.cc.o[0m
+[45.365s] [ 15%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/local_trajectory_builder_2d.cc.o[0m
+[47.337s] [ 15%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/local_trajectory_builder_options_2d.cc.o[0m
+[47.770s] [ 15%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/normal_estimation_2d.cc.o[0m
+[49.384s] [ 16%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/overlapping_submaps_trimmer_2d.cc.o[0m
+[49.885s] [ 16%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/pose_graph_2d.cc.o[0m
+[50.702s] [ 16%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/ray_to_pixel_mask.cc.o[0m
+[52.881s] [ 16%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/scan_matching/ceres_scan_matcher_2d.cc.o[0m
+[53.001s] [ 17%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/scan_matching/correlative_scan_matcher_2d.cc.o[0m
+[53.639s] [ 17%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/scan_matching/fast_correlative_scan_matcher_2d.cc.o[0m
+[54.720s] [ 17%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/scan_matching/occupied_space_cost_function_2d.cc.o[0m
+[54.731s] [ 17%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/scan_matching/real_time_correlative_scan_matcher_2d.cc.o[0m
+[55.927s] [ 18%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/scan_matching/tsdf_match_cost_function_2d.cc.o[0m
+[57.656s] [ 18%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/tsd_value_converter.cc.o[0m
+[58.609s] [ 18%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/tsdf_2d.cc.o[0m
+[59.253s] [ 18%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/2d/tsdf_range_data_inserter_2d.cc.o[0m
+[60.340s] [ 19%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/local_slam_result_3d.cc.o[0m
+[60.905s] [ 19%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/local_trajectory_builder_3d.cc.o[0m
+[61.350s] [ 19%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/local_trajectory_builder_options_3d.cc.o[0m
+[63.306s] [ 19%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/pose_graph_3d.cc.o[0m
+[63.463s] [ 20%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/ceres_scan_matcher_3d.cc.o[0m
+[65.926s] [ 20%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/fast_correlative_scan_matcher_3d.cc.o[0m
+[66.804s] [ 20%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/intensity_cost_function_3d.cc.o[0m
+[66.992s] [ 20%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/low_resolution_matcher.cc.o[0m
+[67.432s] [ 21%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/precomputation_grid_3d.cc.o[0m
+[68.816s] [ 21%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/real_time_correlative_scan_matcher_3d.cc.o[0m
+[71.710s] [ 21%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/3d/scan_matching/rotational_scan_matcher.cc.o[0m
+[72.643s] [ 22%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/collated_trajectory_builder.cc.o[0m
+[73.259s] [ 22%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/connected_components.cc.o[0m
+[74.021s] [ 22%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/constraints/constraint_builder.cc.o[0m
+[75.134s] [ 22%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/constraints/constraint_builder_2d.cc.o[0m
+[75.310s] [ 23%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/constraints/constraint_builder_3d.cc.o[0m
+[75.428s] [ 23%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/eigen_quaterniond_from_two_vectors.cc.o[0m
+[78.200s] [ 23%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/global_trajectory_builder.cc.o[0m
+[80.042s] [ 23%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/imu_based_pose_extrapolator.cc.o[0m
+[80.143s] [ 24%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/motion_filter.cc.o[0m
+[80.274s] [ 24%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/optimization/ceres_pose.cc.o[0m
+[80.491s] [ 24%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/optimization/cost_functions/spa_cost_function_2d.cc.o[0m
+[84.514s] [ 24%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/optimization/optimization_problem_2d.cc.o[0m
+[84.664s] [ 25%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/optimization/optimization_problem_3d.cc.o[0m
+[85.430s] [ 25%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/optimization/optimization_problem_options.cc.o[0m
+[85.552s] [ 25%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/range_data_collator.cc.o[0m
+[86.520s] [ 25%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/scan_matching/real_time_correlative_scan_matcher.cc.o[0m
+[87.102s] [ 26%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/submap_controller.cc.o[0m
+[88.393s] [ 26%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/internal/trajectory_connectivity_state.cc.o[0m
+[89.343s] [ 26%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/map_builder.cc.o[0m
+[89.842s] [ 26%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/map_builder_interface.cc.o[0m
+[92.279s] [ 27%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/pose_extrapolator.cc.o[0m
+[93.660s] [ 27%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/pose_extrapolator_interface.cc.o[0m
+[95.003s] [ 27%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/pose_graph.cc.o[0m
+[95.963s] [ 27%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/pose_graph_trimmer.cc.o[0m
+[98.232s] [ 28%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/probability_values.cc.o[0m
+[98.757s] [ 28%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/range_data_inserter_interface.cc.o[0m
+[98.960s] [ 28%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/trajectory_builder_interface.cc.o[0m
+[99.078s] [ 28%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/trajectory_node.cc.o[0m
+[101.066s] [ 29%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/value_conversion_tables.cc.o[0m
+[101.344s] [ 29%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/metrics/counter.cc.o[0m
+[101.578s] [ 29%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/metrics/gauge.cc.o[0m
+[101.836s] [ 29%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/metrics/histogram.cc.o[0m
+[102.195s] [ 30%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/metrics/register.cc.o[0m
+[102.573s] [ 30%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/compressed_point_cloud.cc.o[0m
+[102.759s] [ 30%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/fixed_frame_pose_data.cc.o[0m
+[103.435s] [ 30%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/imu_data.cc.o[0m
+[103.857s] [ 31%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/internal/collator.cc.o[0m
+[103.944s] [ 31%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/internal/ordered_multi_queue.cc.o[0m
+[104.950s] [ 31%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/internal/trajectory_collator.cc.o[0m
+[107.694s] [ 32%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/internal/voxel_filter.cc.o[0m
+[107.834s] [ 32%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/landmark_data.cc.o[0m
+[108.761s] [ 32%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/odometry_data.cc.o[0m
+[108.900s] [ 32%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/point_cloud.cc.o[0m
+[110.001s] [ 33%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/range_data.cc.o[0m
+[110.029s] [ 33%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/timed_point_cloud_data.cc.o[0m
+[110.231s] [ 33%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/transform/rigid_transform.cc.o[0m
+[112.278s] [ 33%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/transform/timestamped_transform.cc.o[0m
+[112.528s] [ 34%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/transform/transform.cc.o[0m
+[113.227s] [ 34%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/transform/transform_interpolation_buffer.cc.o[0m
+[114.173s] [ 34%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/proto/ceres_solver_options.pb.cc.o[0m
+[114.500s] [ 34%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/ground_truth/proto/relations.pb.cc.o[0m
+[114.664s] [ 35%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/cell_limits_2d.pb.cc.o[0m
+[114.909s] [ 35%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/connected_components.pb.cc.o[0m
+[115.083s] [ 35%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/grid_2d.pb.cc.o[0m
+[115.870s] [ 35%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/grid_2d_options.pb.cc.o[0m
+[116.250s] [ 36%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/hybrid_grid.pb.cc.o[0m
+[116.424s] [ 36%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/local_trajectory_builder_options_2d.pb.cc.o[0m
+[116.765s] [ 36%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/local_trajectory_builder_options_3d.pb.cc.o[0m
+[117.150s] [ 36%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/map_builder_options.pb.cc.o[0m
+[117.264s] [ 37%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/map_limits.pb.cc.o[0m
+[117.484s] [ 37%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/motion_filter_options.pb.cc.o[0m
+[117.576s] [ 37%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/normal_estimation_options_2d.pb.cc.o[0m
+[117.897s] [ 37%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/pose_extrapolator_options.pb.cc.o[0m
+[117.961s] [ 38%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/pose_graph.pb.cc.o[0m
+[118.462s] [ 38%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/pose_graph/constraint_builder_options.pb.cc.o[0m
+[118.809s] [ 38%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/pose_graph/optimization_problem_options.pb.cc.o[0m
+[118.975s] [ 38%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/pose_graph_options.pb.cc.o[0m
+[119.087s] [ 39%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/probability_grid.pb.cc.o[0m
+[119.114s] [ 39%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/probability_grid_range_data_inserter_options_2d.pb.cc.o[0m
+[119.144s] [ 39%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/range_data_inserter_options.pb.cc.o[0m
+[119.932s] [ 39%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/range_data_inserter_options_3d.pb.cc.o[0m
+[120.277s] [ 40%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/scan_matching/ceres_scan_matcher_options_2d.pb.cc.o[0m
+[120.523s] [ 40%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/scan_matching/ceres_scan_matcher_options_3d.pb.cc.o[0m
+[120.594s] [ 40%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/scan_matching/fast_correlative_scan_matcher_options_2d.pb.cc.o[0m
+[120.703s] [ 40%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/scan_matching/fast_correlative_scan_matcher_options_3d.pb.cc.o[0m
+[120.804s] [ 41%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/scan_matching/real_time_correlative_scan_matcher_options.pb.cc.o[0m
+[120.829s] [ 41%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/serialization.pb.cc.o[0m
+[120.921s] [ 41%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/submap.pb.cc.o[0m
+[121.492s] [ 42%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/submap_visualization.pb.cc.o[0m
+[121.880s] [ 42%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/submaps_options_2d.pb.cc.o[0m
+[122.145s] [ 42%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/submaps_options_3d.pb.cc.o[0m
+[122.382s] [ 42%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/trajectory.pb.cc.o[0m
+[122.415s] [ 43%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/trajectory_builder_options.pb.cc.o[0m
+[122.477s] [ 43%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/trajectory_node_data.pb.cc.o[0m
+[122.971s] [ 43%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/tsdf_2d.pb.cc.o[0m
+[123.535s] [ 43%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/mapping/proto/tsdf_range_data_inserter_options_2d.pb.cc.o[0m
+[123.767s] [ 44%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/proto/adaptive_voxel_filter_options.pb.cc.o[0m
+[124.360s] [ 44%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/sensor/proto/sensor.pb.cc.o[0m
+[124.365s] [ 44%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/transform/proto/timestamped_transform.pb.cc.o[0m
+[124.556s] [ 44%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/transform/proto/transform.pb.cc.o[0m
+[126.712s] [ 45%] [32m[1mLinking CXX static library libcartographer.a[0m
+[127.043s] [ 55%] Built target cartographer
+[127.139s] [ 55%] [32mBuilding CXX object CMakeFiles/cartographer_pbstream.dir/cartographer/io/pbstream_main.cc.o[0m
+[127.146s] [ 55%] [32mBuilding CXX object CMakeFiles/cartographer_autogenerate_ground_truth.dir/cartographer/ground_truth/autogenerate_ground_truth_main.cc.o[0m
+[127.148s] [ 55%] [32mBuilding CXX object CMakeFiles/cartographer_compute_relations_metrics.dir/cartographer/ground_truth/compute_relations_metrics_main.cc.o[0m
+[128.189s] [ 56%] [32m[1mLinking CXX executable cartographer_pbstream[0m
+[128.970s] [ 56%] Built target cartographer_pbstream
+[129.040s] [ 56%] [32mBuilding CXX object CMakeFiles/cartographer_print_configuration.dir/cartographer/common/print_configuration_main.cc.o[0m
+[129.090s] [ 57%] [32mBuilding CXX object CMakeFiles/cartographer_test_library.dir/cartographer/io/fake_file_writer_test.cc.o[0m
+[129.091s] [ 57%] [32mBuilding CXX object CMakeFiles/cartographer_test_library.dir/cartographer/io/fake_file_writer.cc.o[0m
+[129.092s] [ 57%] [32mBuilding CXX object CMakeFiles/cartographer_test_library.dir/cartographer/io/internal/testing/test_helpers.cc.o[0m
+[129.096s] [ 57%] [32mBuilding CXX object CMakeFiles/cartographer_test_library.dir/cartographer/mapping/internal/testing/test_helpers.cc.o[0m
+[130.932s] [ 58%] [32m[1mLinking CXX executable cartographer_autogenerate_ground_truth[0m
+[131.171s] [ 58%] Built target cartographer_autogenerate_ground_truth
+[131.353s] [ 58%] [32m[1mLinking CXX executable cartographer_compute_relations_metrics[0m
+[131.590s] [ 58%] Built target cartographer_compute_relations_metrics
+[131.766s] [ 58%] [32m[1mLinking CXX executable cartographer_print_configuration[0m
+[131.895s] [ 58%] Built target cartographer_print_configuration
+[134.202s] [ 58%] [32m[1mLinking CXX static library libcartographer_test_library.a[0m
+[134.318s] [ 58%] Built target cartographer_test_library
+[134.403s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.fixed_ratio_sampler_test.dir/cartographer/common/fixed_ratio_sampler_test.cc.o[0m
+[134.403s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.configuration_files_test.dir/cartographer/common/configuration_files_test.cc.o[0m
+[134.408s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.lua_parameter_dictionary_test.dir/cartographer/common/lua_parameter_dictionary_test.cc.o[0m
+[134.408s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.internal.blocking_queue_test.dir/cartographer/common/internal/blocking_queue_test.cc.o[0m
+[134.408s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.math_test.dir/cartographer/common/math_test.cc.o[0m
+[134.409s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.internal.rate_timer_test.dir/cartographer/common/internal/rate_timer_test.cc.o[0m
+[135.453s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.task_test.dir/cartographer/common/task_test.cc.o[0m
+[135.453s] [ 58%] [32mBuilding CXX object CMakeFiles/cartographer.common.thread_pool_test.dir/cartographer/common/thread_pool_test.cc.o[0m
+[137.967s] [ 59%] [32m[1mLinking CXX executable cartographer.common.fixed_ratio_sampler_test[0m
+[138.221s] [ 59%] Built target cartographer.common.fixed_ratio_sampler_test
+[138.279s] [ 59%] [32mBuilding CXX object CMakeFiles/cartographer.io.fake_file_writer_test.dir/cartographer/io/fake_file_writer_test.cc.o[0m
+[138.677s] [ 60%] [32m[1mLinking CXX executable cartographer.common.math_test[0m
+[138.706s] [ 61%] [32m[1mLinking CXX executable cartographer.common.internal.rate_timer_test[0m
+[138.923s] [ 61%] Built target cartographer.common.math_test
+[138.945s] [ 61%] Built target cartographer.common.internal.rate_timer_test
+[138.977s] [ 61%] [32mBuilding CXX object CMakeFiles/cartographer.io.internal.in_memory_proto_stream_test.dir/cartographer/io/internal/in_memory_proto_stream_test.cc.o[0m
+[139.008s] [ 61%] [32mBuilding CXX object CMakeFiles/cartographer.io.points_processor_pipeline_builder_test.dir/cartographer/io/points_processor_pipeline_builder_test.cc.o[0m
+[139.312s] [ 62%] [32m[1mLinking CXX executable cartographer.common.thread_pool_test[0m
+[139.534s] [ 62%] Built target cartographer.common.thread_pool_test
+[139.596s] [ 62%] [32mBuilding CXX object CMakeFiles/cartographer.io.probability_grid_points_processor_test.dir/cartographer/io/probability_grid_points_processor_test.cc.o[0m
+[140.073s] [ 62%] [32m[1mLinking CXX executable cartographer.common.internal.blocking_queue_test[0m
+[140.335s] [ 62%] Built target cartographer.common.internal.blocking_queue_test
+[140.403s] [ 62%] [32mBuilding CXX object CMakeFiles/cartographer.io.proto_stream_deserializer_test.dir/cartographer/io/proto_stream_deserializer_test.cc.o[0m
+[140.575s] [ 62%] [32m[1mLinking CXX executable cartographer.common.lua_parameter_dictionary_test[0m
+[140.794s] [ 62%] [32m[1mLinking CXX executable cartographer.common.configuration_files_test[0m
+[140.826s] [ 62%] Built target cartographer.common.lua_parameter_dictionary_test
+[140.872s] [ 63%] [32mBuilding CXX object CMakeFiles/cartographer.io.proto_stream_test.dir/cartographer/io/proto_stream_test.cc.o[0m
+[141.322s] [ 63%] Built target cartographer.common.configuration_files_test
+[141.374s] [ 63%] [32mBuilding CXX object CMakeFiles/cartographer.io.serialization_format_migration_test.dir/cartographer/io/serialization_format_migration_test.cc.o[0m
+[141.591s] [ 63%] [32m[1mLinking CXX executable cartographer.common.task_test[0m
+[141.839s] [ 63%] Built target cartographer.common.task_test
+[141.891s] [ 64%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/cartographer/mapping/2d/map_limits_test.cc.o[0m
+[142.874s] [ 64%] [32m[1mLinking CXX executable cartographer.io.fake_file_writer_test[0m
+[143.142s] [ 64%] Built target cartographer.io.fake_file_writer_test
+[143.214s] [ 64%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/cartographer/mapping/2d/probability_grid_test.cc.o[0m
+[143.883s] [ 65%] [32m[1mLinking CXX executable cartographer.io.internal.in_memory_proto_stream_test[0m
+[144.237s] [ 65%] Built target cartographer.io.internal.in_memory_proto_stream_test
+[144.310s] [ 66%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/cartographer/mapping/2d/range_data_inserter_2d_test.cc.o[0m
+[145.041s] [ 66%] [32m[1mLinking CXX executable cartographer.io.proto_stream_test[0m
+[145.339s] [ 66%] Built target cartographer.io.proto_stream_test
+[145.408s] [ 66%] [32m[1mLinking CXX executable cartographer.io.points_processor_pipeline_builder_test[0m
+[145.408s] [ 66%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/cartographer/mapping/2d/submap_2d_test.cc.o[0m
+[145.780s] [ 66%] Built target cartographer.io.points_processor_pipeline_builder_test
+[145.826s] [ 67%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/cartographer/mapping/2d/xy_index_test.cc.o[0m
+[146.448s] [ 67%] [32m[1mLinking CXX executable cartographer.io.proto_stream_deserializer_test[0m
+[146.866s] [ 67%] Built target cartographer.io.proto_stream_deserializer_test
+[146.921s] [ 67%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.3d.hybrid_grid_test.dir/cartographer/mapping/3d/hybrid_grid_test.cc.o[0m
+[148.362s] [ 67%] [32m[1mLinking CXX executable cartographer.mapping.2d.map_limits_test[0m
+[148.658s] [ 67%] Built target cartographer.mapping.2d.map_limits_test
+[148.713s] [ 68%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.3d.range_data_inserter_3d_test.dir/cartographer/mapping/3d/range_data_inserter_3d_test.cc.o[0m
+[148.728s] [ 69%] [32m[1mLinking CXX executable cartographer.io.probability_grid_points_processor_test[0m
+[149.110s] [ 69%] Built target cartographer.io.probability_grid_points_processor_test
+[149.162s] [ 69%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.3d.submap_3d_test.dir/cartographer/mapping/3d/submap_3d_test.cc.o[0m
+[149.409s] [ 69%] [32m[1mLinking CXX executable cartographer.io.serialization_format_migration_test[0m
+[149.957s] [ 69%] Built target cartographer.io.serialization_format_migration_test
+[150.007s] [ 70%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.id_test.dir/cartographer/mapping/id_test.cc.o[0m
+[151.465s] [ 70%] [32m[1mLinking CXX executable cartographer.mapping.2d.range_data_inserter_2d_test[0m
+[151.514s] [ 70%] [32m[1mLinking CXX executable cartographer.mapping.2d.probability_grid_test[0m
+[151.579s] [ 70%] [32m[1mLinking CXX executable cartographer.mapping.2d.xy_index_test[0m
+[151.808s] [ 70%] Built target cartographer.mapping.2d.range_data_inserter_2d_test
+[151.864s] [ 70%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.imu_tracker_test.dir/cartographer/mapping/imu_tracker_test.cc.o[0m
+[151.878s] [ 70%] Built target cartographer.mapping.2d.probability_grid_test
+[151.884s] [ 70%] Built target cartographer.mapping.2d.xy_index_test
+[151.928s] [ 71%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.normal_estimation_2d_test.dir/cartographer/mapping/internal/2d/normal_estimation_2d_test.cc.o[0m
+[151.934s] [ 71%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.overlapping_submaps_trimmer_2d_test.dir/cartographer/mapping/internal/2d/overlapping_submaps_trimmer_2d_test.cc.o[0m
+[154.603s] [ 71%] [32m[1mLinking CXX executable cartographer.mapping.2d.submap_2d_test[0m
+[155.053s] [ 71%] Built target cartographer.mapping.2d.submap_2d_test
+[155.124s] [ 72%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.pose_graph_2d_test.dir/cartographer/mapping/internal/2d/pose_graph_2d_test.cc.o[0m
+[157.054s] [ 72%] [32m[1mLinking CXX executable cartographer.mapping.imu_tracker_test[0m
+[157.298s] [ 72%] Built target cartographer.mapping.imu_tracker_test
+[157.355s] [ 72%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.ray_to_pixel_mask_test.dir/cartographer/mapping/internal/2d/ray_to_pixel_mask_test.cc.o[0m
+[157.467s] [ 72%] [32m[1mLinking CXX executable cartographer.mapping.3d.range_data_inserter_3d_test[0m
+[157.756s] [ 72%] Built target cartographer.mapping.3d.range_data_inserter_3d_test
+[157.811s] [ 73%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.ceres_scan_matcher_2d_test.dir/cartographer/mapping/internal/2d/scan_matching/ceres_scan_matcher_2d_test.cc.o[0m
+[157.932s] [ 73%] [32m[1mLinking CXX executable cartographer.mapping.3d.submap_3d_test[0m
+[158.301s] [ 73%] Built target cartographer.mapping.3d.submap_3d_test
+[158.357s] [ 73%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.correlative_scan_matcher_test.dir/cartographer/mapping/internal/2d/scan_matching/correlative_scan_matcher_test.cc.o[0m
+[158.401s] [ 73%] [32m[1mLinking CXX executable cartographer.mapping.id_test[0m
+[158.468s] [ 73%] [32m[1mLinking CXX executable cartographer.mapping.3d.hybrid_grid_test[0m
+[158.655s] [ 73%] Built target cartographer.mapping.id_test
+[158.709s] [ 74%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.fast_correlative_scan_matcher_2d_test.dir/cartographer/mapping/internal/2d/scan_matching/fast_correlative_scan_matcher_2d_test.cc.o[0m
+[158.776s] [ 74%] Built target cartographer.mapping.3d.hybrid_grid_test
+[158.826s] [ 74%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.interpolated_tsdf_2d_test.dir/cartographer/mapping/internal/2d/scan_matching/interpolated_tsdf_2d_test.cc.o[0m
+[159.670s] [ 74%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.normal_estimation_2d_test[0m
+[159.960s] [ 74%] Built target cartographer.mapping.internal.2d.normal_estimation_2d_test
+[160.013s] [ 74%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.occupied_space_cost_function_2d_test.dir/cartographer/mapping/internal/2d/scan_matching/occupied_space_cost_function_2d_test.cc.o[0m
+[163.189s] [ 74%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.overlapping_submaps_trimmer_2d_test[0m
+[163.617s] [ 74%] Built target cartographer.mapping.internal.2d.overlapping_submaps_trimmer_2d_test
+[163.674s] [ 74%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.real_time_correlative_scan_matcher_2d_test.dir/cartographer/mapping/internal/2d/scan_matching/real_time_correlative_scan_matcher_2d_test.cc.o[0m
+[165.425s] [ 74%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.correlative_scan_matcher_test[0m
+[165.665s] [ 74%] Built target cartographer.mapping.internal.2d.scan_matching.correlative_scan_matcher_test
+[165.745s] [ 74%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.scan_matching.tsdf_match_cost_function_2d_test.dir/cartographer/mapping/internal/2d/scan_matching/tsdf_match_cost_function_2d_test.cc.o[0m
+[165.795s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.interpolated_tsdf_2d_test[0m
+[166.095s] [ 75%] Built target cartographer.mapping.internal.2d.scan_matching.interpolated_tsdf_2d_test
+[166.149s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.tsd_value_converter_test.dir/cartographer/mapping/internal/2d/tsd_value_converter_test.cc.o[0m
+[166.585s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.ceres_scan_matcher_2d_test[0m
+[166.701s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.ray_to_pixel_mask_test[0m
+[166.961s] [ 75%] Built target cartographer.mapping.internal.2d.ray_to_pixel_mask_test
+[166.994s] [ 75%] Built target cartographer.mapping.internal.2d.scan_matching.ceres_scan_matcher_2d_test
+[167.012s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.tsdf_2d_test.dir/cartographer/mapping/internal/2d/tsdf_2d_test.cc.o[0m
+[167.049s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.2d.tsdf_range_data_inserter_2d_test.dir/cartographer/mapping/internal/2d/tsdf_range_data_inserter_2d_test.cc.o[0m
+[167.771s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.occupied_space_cost_function_2d_test[0m
+[168.133s] [ 75%] Built target cartographer.mapping.internal.2d.scan_matching.occupied_space_cost_function_2d_test
+[168.206s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.local_trajectory_builder_3d_test.dir/cartographer/mapping/internal/3d/local_trajectory_builder_3d_test.cc.o[0m
+[169.639s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.fast_correlative_scan_matcher_2d_test[0m
+[169.970s] [ 75%] Built target cartographer.mapping.internal.2d.scan_matching.fast_correlative_scan_matcher_2d_test
+[170.046s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.pose_graph_3d_test.dir/cartographer/mapping/internal/3d/pose_graph_3d_test.cc.o[0m
+[170.107s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.pose_graph_2d_test[0m
+[170.676s] [ 75%] Built target cartographer.mapping.internal.2d.pose_graph_2d_test
+[170.721s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.rotation_parameterization_test.dir/cartographer/mapping/internal/3d/rotation_parameterization_test.cc.o[0m
+[170.752s] [ 75%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.rotation_parameterization_test[0m
+[170.974s] [ 75%] Built target cartographer.mapping.internal.3d.rotation_parameterization_test
+[171.030s] [ 75%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.ceres_scan_matcher_3d_test.dir/cartographer/mapping/internal/3d/scan_matching/ceres_scan_matcher_3d_test.cc.o[0m
+[171.488s] [ 76%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.real_time_correlative_scan_matcher_2d_test[0m
+[171.820s] [ 76%] Built target cartographer.mapping.internal.2d.scan_matching.real_time_correlative_scan_matcher_2d_test
+[171.873s] [ 76%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.fast_correlative_scan_matcher_3d_test.dir/cartographer/mapping/internal/3d/scan_matching/fast_correlative_scan_matcher_3d_test.cc.o[0m
+[172.071s] [ 77%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.tsd_value_converter_test[0m
+[172.326s] [ 77%] Built target cartographer.mapping.internal.2d.tsd_value_converter_test
+[172.383s] [ 77%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.intensity_cost_function_3d_test.dir/cartographer/mapping/internal/3d/scan_matching/intensity_cost_function_3d_test.cc.o[0m
+[174.683s] [ 77%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.tsdf_2d_test[0m
+[175.005s] [ 77%] Built target cartographer.mapping.internal.2d.tsdf_2d_test
+[175.060s] [ 77%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.interpolated_grid_test.dir/cartographer/mapping/internal/3d/scan_matching/interpolated_grid_test.cc.o[0m
+[175.595s] [ 77%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.scan_matching.tsdf_match_cost_function_2d_test[0m
+[175.965s] [ 77%] Built target cartographer.mapping.internal.2d.scan_matching.tsdf_match_cost_function_2d_test
+[176.052s] [ 77%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.precomputation_grid_3d_test.dir/cartographer/mapping/internal/3d/scan_matching/precomputation_grid_3d_test.cc.o[0m
+[176.842s] [ 78%] [32m[1mLinking CXX executable cartographer.mapping.internal.2d.tsdf_range_data_inserter_2d_test[0m
+[177.182s] [ 78%] Built target cartographer.mapping.internal.2d.tsdf_range_data_inserter_2d_test
+[177.244s] [ 78%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.real_time_correlative_scan_matcher_3d_test.dir/cartographer/mapping/internal/3d/scan_matching/real_time_correlative_scan_matcher_3d_test.cc.o[0m
+[180.365s] [ 78%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.local_trajectory_builder_3d_test[0m
+[180.874s] [ 78%] Built target cartographer.mapping.internal.3d.local_trajectory_builder_3d_test
+[180.923s] [ 78%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.rotation_delta_cost_functor_3d_test.dir/cartographer/mapping/internal/3d/scan_matching/rotation_delta_cost_functor_3d_test.cc.o[0m
+[181.516s] [ 79%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.intensity_cost_function_3d_test[0m
+[181.751s] [ 79%] Built target cartographer.mapping.internal.3d.scan_matching.intensity_cost_function_3d_test
+[181.805s] [ 79%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.3d.scan_matching.rotational_scan_matcher_test.dir/cartographer/mapping/internal/3d/scan_matching/rotational_scan_matcher_test.cc.o[0m
+[182.013s] [ 80%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.ceres_scan_matcher_3d_test[0m
+[182.338s] [ 80%] Built target cartographer.mapping.internal.3d.scan_matching.ceres_scan_matcher_3d_test
+[182.401s] [ 80%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.interpolated_grid_test[0m
+[182.416s] [ 80%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.connected_components_test.dir/cartographer/mapping/internal/connected_components_test.cc.o[0m
+[182.629s] [ 80%] Built target cartographer.mapping.internal.3d.scan_matching.interpolated_grid_test
+[182.704s] [ 80%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.constraints.constraint_builder_2d_test.dir/cartographer/mapping/internal/constraints/constraint_builder_2d_test.cc.o[0m
+[183.232s] [ 81%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.pose_graph_3d_test[0m
+[183.769s] [ 81%] Built target cartographer.mapping.internal.3d.pose_graph_3d_test
+[183.828s] [ 82%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.constraints.constraint_builder_3d_test.dir/cartographer/mapping/internal/constraints/constraint_builder_3d_test.cc.o[0m
+[184.066s] [ 83%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.precomputation_grid_3d_test[0m
+[184.202s] [ 83%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.fast_correlative_scan_matcher_3d_test[0m
+[184.335s] [ 83%] Built target cartographer.mapping.internal.3d.scan_matching.precomputation_grid_3d_test
+[184.404s] [ 83%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.motion_filter_test.dir/cartographer/mapping/internal/motion_filter_test.cc.o[0m
+[184.509s] [ 83%] Built target cartographer.mapping.internal.3d.scan_matching.fast_correlative_scan_matcher_3d_test
+[184.557s] [ 84%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_2d_test.dir/cartographer/mapping/internal/optimization/cost_functions/landmark_cost_function_2d_test.cc.o[0m
+[186.625s] [ 85%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.rotation_delta_cost_functor_3d_test[0m
+[186.851s] [ 85%] Built target cartographer.mapping.internal.3d.scan_matching.rotation_delta_cost_functor_3d_test
+[186.905s] [ 85%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_3d_test.dir/cartographer/mapping/internal/optimization/cost_functions/landmark_cost_function_3d_test.cc.o[0m
+[187.574s] [ 85%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.real_time_correlative_scan_matcher_3d_test[0m
+[187.866s] [ 85%] Built target cartographer.mapping.internal.3d.scan_matching.real_time_correlative_scan_matcher_3d_test
+[187.921s] [ 86%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.optimization.cost_functions.spa_cost_function_2d_test.dir/cartographer/mapping/internal/optimization/cost_functions/spa_cost_function_2d_test.cc.o[0m
+[188.198s] [ 86%] [32m[1mLinking CXX executable cartographer.mapping.internal.3d.scan_matching.rotational_scan_matcher_test[0m
+[188.431s] [ 86%] Built target cartographer.mapping.internal.3d.scan_matching.rotational_scan_matcher_test
+[188.507s] [ 86%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.optimization.optimization_problem_3d_test.dir/cartographer/mapping/internal/optimization/optimization_problem_3d_test.cc.o[0m
+[189.938s] [ 87%] [32m[1mLinking CXX executable cartographer.mapping.internal.connected_components_test[0m
+[190.228s] [ 87%] Built target cartographer.mapping.internal.connected_components_test
+[190.283s] [ 88%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.range_data_collator_test.dir/cartographer/mapping/internal/range_data_collator_test.cc.o[0m
+[191.315s] [ 88%] [32m[1mLinking CXX executable cartographer.mapping.internal.motion_filter_test[0m
+[191.639s] [ 88%] Built target cartographer.mapping.internal.motion_filter_test
+[191.729s] [ 88%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.internal.trajectory_connectivity_state_test.dir/cartographer/mapping/internal/trajectory_connectivity_state_test.cc.o[0m
+[193.991s] [ 88%] [32m[1mLinking CXX executable cartographer.mapping.internal.constraints.constraint_builder_2d_test[0m
+[194.567s] [ 88%] Built target cartographer.mapping.internal.constraints.constraint_builder_2d_test
+[194.622s] [ 89%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.map_builder_test.dir/cartographer/mapping/map_builder_test.cc.o[0m
+[195.931s] [ 89%] [32m[1mLinking CXX executable cartographer.mapping.internal.constraints.constraint_builder_3d_test[0m
+[196.494s] [ 89%] Built target cartographer.mapping.internal.constraints.constraint_builder_3d_test
+[196.563s] [ 89%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.pose_extrapolator_test.dir/cartographer/mapping/pose_extrapolator_test.cc.o[0m
+[197.009s] [ 89%] [32m[1mLinking CXX executable cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_2d_test[0m
+[197.255s] [ 89%] Built target cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_2d_test
+[197.310s] [ 90%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.pose_graph_test.dir/cartographer/mapping/pose_graph_test.cc.o[0m
+[198.478s] [ 90%] [32m[1mLinking CXX executable cartographer.mapping.internal.optimization.cost_functions.spa_cost_function_2d_test[0m
+[198.736s] [ 90%] Built target cartographer.mapping.internal.optimization.cost_functions.spa_cost_function_2d_test
+[198.793s] [ 90%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.pose_graph_trimmer_test.dir/cartographer/mapping/pose_graph_trimmer_test.cc.o[0m
+[198.829s] [ 90%] [32m[1mLinking CXX executable cartographer.mapping.internal.range_data_collator_test[0m
+[198.856s] [ 90%] [32m[1mLinking CXX executable cartographer.mapping.internal.optimization.optimization_problem_3d_test[0m
+[199.054s] [ 90%] Built target cartographer.mapping.internal.range_data_collator_test
+[199.107s] [ 91%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.probability_values_test.dir/cartographer/mapping/probability_values_test.cc.o[0m
+[199.146s] [ 91%] [32m[1mLinking CXX executable cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_3d_test[0m
+[199.164s] [ 91%] [32m[1mLinking CXX executable cartographer.mapping.internal.trajectory_connectivity_state_test[0m
+[199.208s] [ 91%] Built target cartographer.mapping.internal.optimization.optimization_problem_3d_test
+[199.267s] [ 91%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.submaps_test.dir/cartographer/mapping/submaps_test.cc.o[0m
+[199.381s] [ 91%] Built target cartographer.mapping.internal.optimization.cost_functions.landmark_cost_function_3d_test
+[199.430s] [ 92%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.trajectory_node_test.dir/cartographer/mapping/trajectory_node_test.cc.o[0m
+[199.438s] [ 92%] Built target cartographer.mapping.internal.trajectory_connectivity_state_test
+[199.484s] [ 92%] [32mBuilding CXX object CMakeFiles/cartographer.mapping.value_conversion_tables_test.dir/cartographer/mapping/value_conversion_tables_test.cc.o[0m
+[203.205s] [ 92%] [32m[1mLinking CXX executable cartographer.mapping.value_conversion_tables_test[0m
+[203.436s] [ 92%] Built target cartographer.mapping.value_conversion_tables_test
+[203.507s] [ 93%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.compressed_point_cloud_test.dir/cartographer/sensor/compressed_point_cloud_test.cc.o[0m
+[204.615s] [ 93%] [32m[1mLinking CXX executable cartographer.mapping.probability_values_test[0m
+[204.868s] [ 93%] Built target cartographer.mapping.probability_values_test
+[204.894s] [ 93%] [32m[1mLinking CXX executable cartographer.mapping.pose_graph_test[0m
+[204.963s] [ 93%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.internal.collator_test.dir/cartographer/sensor/internal/collator_test.cc.o[0m
+[205.388s] [ 93%] Built target cartographer.mapping.pose_graph_test
+[205.453s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.internal.ordered_multi_queue_test.dir/cartographer/sensor/internal/ordered_multi_queue_test.cc.o[0m
+[205.695s] [ 94%] [32m[1mLinking CXX executable cartographer.mapping.submaps_test[0m
+[205.919s] [ 94%] Built target cartographer.mapping.submaps_test
+[205.989s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.internal.trajectory_collator_test.dir/cartographer/sensor/internal/trajectory_collator_test.cc.o[0m
+[206.009s] [ 94%] [32m[1mLinking CXX executable cartographer.mapping.pose_graph_trimmer_test[0m
+[206.251s] [ 94%] Built target cartographer.mapping.pose_graph_trimmer_test
+[206.325s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.internal.voxel_filter_test.dir/cartographer/sensor/internal/voxel_filter_test.cc.o[0m
+[207.615s] [ 94%] [32m[1mLinking CXX executable cartographer.mapping.pose_extrapolator_test[0m
+[207.894s] [ 94%] Built target cartographer.mapping.pose_extrapolator_test
+[207.956s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.landmark_data_test.dir/cartographer/sensor/landmark_data_test.cc.o[0m
+[208.518s] [ 94%] [32m[1mLinking CXX executable cartographer.mapping.trajectory_node_test[0m
+[208.805s] [ 94%] Built target cartographer.mapping.trajectory_node_test
+[208.853s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.map_by_time_test.dir/cartographer/sensor/map_by_time_test.cc.o[0m
+[209.492s] [ 94%] [32m[1mLinking CXX executable cartographer.mapping.map_builder_test[0m
+[210.167s] [ 94%] Built target cartographer.mapping.map_builder_test
+[210.222s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.point_cloud_test.dir/cartographer/sensor/point_cloud_test.cc.o[0m
+[211.634s] [ 94%] [32m[1mLinking CXX executable cartographer.sensor.compressed_point_cloud_test[0m
+[211.949s] [ 94%] Built target cartographer.sensor.compressed_point_cloud_test
+[212.014s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.sensor.range_data_test.dir/cartographer/sensor/range_data_test.cc.o[0m
+[213.483s] [ 94%] [32m[1mLinking CXX executable cartographer.sensor.internal.ordered_multi_queue_test[0m
+[213.724s] [ 94%] Built target cartographer.sensor.internal.ordered_multi_queue_test
+[213.774s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.transform.rigid_transform_test.dir/cartographer/transform/rigid_transform_test.cc.o[0m
+[214.593s] [ 94%] [32m[1mLinking CXX executable cartographer.sensor.map_by_time_test[0m
+[214.598s] [ 94%] [32m[1mLinking CXX executable cartographer.sensor.internal.voxel_filter_test[0m
+[214.841s] [ 94%] Built target cartographer.sensor.map_by_time_test
+[214.902s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.transform.timestamped_transform_test.dir/cartographer/transform/timestamped_transform_test.cc.o[0m
+[214.918s] [ 94%] Built target cartographer.sensor.internal.voxel_filter_test
+[214.976s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.transform.transform_interpolation_buffer_test.dir/cartographer/transform/transform_interpolation_buffer_test.cc.o[0m
+[215.145s] [ 94%] [32m[1mLinking CXX executable cartographer.sensor.internal.collator_test[0m
+[215.401s] [ 94%] Built target cartographer.sensor.internal.collator_test
+[215.460s] [ 94%] [32mBuilding CXX object CMakeFiles/cartographer.transform.transform_test.dir/cartographer/transform/transform_test.cc.o[0m
+[215.594s] [ 95%] [32m[1mLinking CXX executable cartographer.sensor.internal.trajectory_collator_test[0m
+[215.812s] [ 95%] Built target cartographer.sensor.internal.trajectory_collator_test
+[218.324s] [ 95%] [32m[1mLinking CXX executable cartographer.sensor.range_data_test[0m
+[218.485s] [ 95%] Built target cartographer.sensor.range_data_test
+[219.679s] [ 96%] [32m[1mLinking CXX executable cartographer.sensor.landmark_data_test[0m
+[219.984s] [ 96%] Built target cartographer.sensor.landmark_data_test
+[220.212s] [ 97%] [32m[1mLinking CXX executable cartographer.sensor.point_cloud_test[0m
+[220.381s] [ 97%] Built target cartographer.sensor.point_cloud_test
+[221.853s] [ 97%] [32m[1mLinking CXX executable cartographer.transform.timestamped_transform_test[0m
+[222.052s] [ 97%] Built target cartographer.transform.timestamped_transform_test
+[222.257s] [ 98%] [32m[1mLinking CXX executable cartographer.transform.transform_interpolation_buffer_test[0m
+[222.439s] [ 98%] Built target cartographer.transform.transform_interpolation_buffer_test
+[222.870s] [ 98%] [32m[1mLinking CXX executable cartographer.transform.transform_test[0m
+[223.018s] [ 98%] Built target cartographer.transform.transform_test
+[225.204s] [100%] [32m[1mLinking CXX executable cartographer.transform.rigid_transform_test[0m
+[225.340s] [100%] Built target cartographer.transform.rigid_transform_test
+[225.353s] Invoked command in '/home/psdcd/work/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=/home/psdcd/work/chapt4_ws/install/example_parameters_rclpy:/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[225.404s] Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=/home/psdcd/work/chapt4_ws/install/example_parameters_rclpy:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer
+[225.427s] -- Install configuration: "Release"
+[225.428s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/package.xml
+[225.428s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files
+[225.429s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/map_builder.lua
+[225.429s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/pose_graph.lua
+[225.429s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/trajectory_builder_3d.lua
+[225.429s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/trajectory_builder.lua
+[225.430s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/map_builder_server.lua
+[225.430s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//configuration_files/trajectory_builder_2d.lua
+[225.430s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake
+[225.430s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules
+[225.430s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindLuaGoogle.cmake
+[225.430s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindEigen3.cmake
+[225.431s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindSphinx.cmake
+[225.431s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/modules/FindGMock.cmake
+[225.431s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer//cmake/functions.cmake
+[225.457s] -- Installing: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_autogenerate_ground_truth
+[225.480s] -- Installing: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_compute_relations_metrics
+[225.500s] -- Installing: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_pbstream
+[225.509s] -- Installing: /home/psdcd/work/learn_ws/install/cartographer/bin/cartographer_print_configuration
+[225.510s] -- Installing: /home/psdcd/work/learn_ws/install/cartographer/lib/libcartographer.a
+[225.531s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/configuration_file_resolver.h
+[225.531s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/fixed_ratio_sampler.h
+[225.531s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/histogram.h
+[225.531s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/lua.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/lua_parameter_dictionary.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/math.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/port.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/task.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/thread_pool.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/time.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/ground_truth/autogenerate_ground_truth.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/ground_truth/relations_text_file.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/color.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/coloring_points_processor.h
+[225.532s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/counting_points_processor.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/draw_trajectories.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/file_writer.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/fixed_ratio_sampling_points_processor.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/frame_id_filtering_points_processor.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/hybrid_grid_points_processor.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/image.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/intensity_to_color_points_processor.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/min_max_range_filtering_points_processor.h
+[225.533s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/null_points_processor.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/outlier_removing_points_processor.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/pcd_writing_points_processor.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/ply_writing_points_processor.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/points_batch.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/points_processor.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/points_processor_pipeline_builder.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/probability_grid_points_processor.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/proto_stream.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/proto_stream_deserializer.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/proto_stream_interface.h
+[225.534s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/serialization_format_migration.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/submap_painter.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/vertical_range_filtering_points_processor.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/xray_points_processor.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/xyz_writing_points_processor.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/grid_2d.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/map_limits.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/probability_grid.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/probability_grid_range_data_inserter_2d.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/submap_2d.h
+[225.535s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/2d/xy_index.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/3d/hybrid_grid.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/3d/range_data_inserter_3d.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/3d/submap_3d.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/detect_floors.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/grid_interface.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/id.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/imu_tracker.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/map_builder.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/map_builder_interface.h
+[225.536s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_extrapolator.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_extrapolator_interface.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_graph.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_graph_interface.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/pose_graph_trimmer.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/probability_values.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/range_data_inserter_interface.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/submaps.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/trajectory_builder_interface.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/trajectory_node.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/value_conversion_tables.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/counter.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/family_factory.h
+[225.537s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/gauge.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/histogram.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/metrics/register.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/collator_interface.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/compressed_point_cloud.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/data.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/fixed_frame_pose_data.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/imu_data.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/landmark_data.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/map_by_time.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/odometry_data.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/point_cloud.h
+[225.538s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/range_data.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/rangefinder_point.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/timed_point_cloud_data.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/rigid_transform.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/timestamped_transform.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/transform.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/transform_interpolation_buffer.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/io/fake_file_writer.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/rigid_transform_test_helpers.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/common/proto/ceres_solver_options.pb.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/ground_truth/proto/relations.pb.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/cell_limits_2d.pb.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/connected_components.pb.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/grid_2d.pb.h
+[225.539s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/grid_2d_options.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/hybrid_grid.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/local_trajectory_builder_options_2d.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/local_trajectory_builder_options_3d.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/map_builder_options.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/map_limits.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/motion_filter_options.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/normal_estimation_options_2d.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_extrapolator_options.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph.pb.h
+[225.540s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph/constraint_builder_options.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph/optimization_problem_options.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/pose_graph_options.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/probability_grid.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/probability_grid_range_data_inserter_options_2d.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/range_data_inserter_options.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/range_data_inserter_options_3d.pb.h
+[225.541s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/ceres_scan_matcher_options_2d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/ceres_scan_matcher_options_3d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/fast_correlative_scan_matcher_options_2d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/fast_correlative_scan_matcher_options_3d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/scan_matching/real_time_correlative_scan_matcher_options.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/serialization.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submap.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submap_visualization.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submaps_options_2d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/submaps_options_3d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/trajectory.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/trajectory_builder_options.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/trajectory_node_data.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/tsdf_2d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/mapping/proto/tsdf_range_data_inserter_options_2d.pb.h
+[225.542s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/proto/adaptive_voxel_filter_options.pb.h
+[225.543s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/sensor/proto/sensor.pb.h
+[225.543s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/proto/timestamped_transform.pb.h
+[225.543s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/include/cartographer/transform/proto/transform.pb.h
+[225.551s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/cmake/CartographerTargets.cmake
+[225.551s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/cmake/CartographerTargets-release.cmake
+[225.551s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer/share/cartographer/cartographer-config.cmake
+[225.553s] Invoked command in '/home/psdcd/work/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=/home/psdcd/work/chapt4_ws/install/example_parameters_rclpy:/opt/ros/humble /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/cartographer

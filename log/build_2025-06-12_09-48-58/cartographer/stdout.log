@@ -1,0 +1,26 @@
+[  1%] Built target gtest
+[  1%] [34m[1mBuilding documentation.[0m
+[  1%] Built target cartographer_detect_changes
+[  2%] Built target gmock
+[  2%] Built target gmock_main
+[ 55%] Built target cartographer
+[ 56%] Built target cartographer_autogenerate_ground_truth
+[ 57%] Built target cartographer_pbstream
+[ 57%] Built target cartographer_print_configuration
+[ 57%] Built target cartographer_compute_relations_metrics
+[ 58%] Built target cartographer_test_library
+[ 59%] Built target cartographer.common.fixed_ratio_sampler_test
+[ 59%] Built target cartographer.common.internal.blocking_queue_test
+[01mRunning Sphinx v4.3.2[39;49;00m
+[ 59%] Built target cartographer.common.configuration_files_test
+[ 60%] Built target cartographer.common.internal.rate_timer_test
+[ 60%] Built target cartographer.common.lua_parameter_dictionary_test
+[ 60%] Built target cartographer.common.task_test
+[ 61%] Built target cartographer.common.math_test
+[ 62%] Built target cartographer.common.thread_pool_test
+[ 62%] Built target cartographer.io.proto_stream_deserializer_test
+[ 62%] Built target cartographer.io.fake_file_writer_test
+[ 63%] Built target cartographer.io.internal.in_memory_proto_stream_test
+[ 63%] Built target cartographer.io.points_processor_pipeline_builder_test
+[ 64%] Built target cartographer.io.probability_grid_points_processor_test
+[ 65%] Built target cartographer.io.proto_stream_test

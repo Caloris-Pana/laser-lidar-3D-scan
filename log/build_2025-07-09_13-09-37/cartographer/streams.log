@@ -1,0 +1,31 @@
+[0.297s] Invoking command in '/home/psdcd/ros2/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/cartographer -- -j8 -l8
+[0.727s] [0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/cartographer/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/cartographer where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[3.391s] [  0%] [34m[1mBuilding documentation.[0m
+[3.567s] [  1%] [32mBuilding CXX object googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[3.934s] [  1%] Built target cartographer_detect_changes
+[8.016s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/configuration_file_resolver.cc.o[0m
+[8.019s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/fixed_ratio_sampler.cc.o[0m
+[8.312s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/histogram.cc.o[0m
+[8.602s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/internal/ceres_solver_options.cc.o[0m
+[8.711s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/internal/testing/thread_pool_for_testing.cc.o[0m
+[8.713s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/lua_parameter_dictionary.cc.o[0m
+[11.287s] [01mRunning Sphinx v4.3.2[39;49;00m
+[16.235s] [01mloading pickled environment... [39;49;00mdone
+[16.713s] [01mbuilding [mo]: [39;49;00mtargets for 0 po files that are out of date
+[16.813s] [01mbuilding [html]: [39;49;00mtargets for 0 source files that are out of date
+[16.814s] [01mupdating environment: [39;49;00m0 added, 0 changed, 0 removed
+[16.814s] [01mlooking for now-outdated files... [39;49;00mnone found
+[16.815s] [01mno targets are out of date.[39;49;00m
+[16.815s] [01mbuild succeeded.[39;49;00m
+[16.815s] 
+[16.815s] The HTML pages are in html.
+[17.237s] [  3%] Built target build_doc
+[17.286s] [  3%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/common/task.cc.o[0m
+[26.359s] [  4%] [32mBuilding CXX object CMakeFiles/cartographer.dir/cartographer/io/coloring_points_processor.cc.o[0m
+[30.796s] gmake[2]: *** [CMakeFiles/cartographer.dir/build.make:531: CMakeFiles/cartographer.dir/cartographer/io/coloring_points_processor.cc.o] 中断
+[30.796s] gmake[1]: *** [CMakeFiles/Makefile2:337: CMakeFiles/cartographer.dir/all] 中断
+[30.817s] gmake[2]: *** wait: 没有子进程。 停止。
+[30.817s] gmake[2]: *** 正在等待未完成的任务....
+[30.817s] gmake[2]: *** wait: 没有子进程。 停止。
+[30.817s] gmake[1]: *** [CMakeFiles/Makefile2:2976：googletest/CMakeFiles/gtest.dir/all] 错误 2
+[30.817s] gmake: *** [Makefile:146: all] 中断

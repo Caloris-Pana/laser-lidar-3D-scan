@@ -1,0 +1,10 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/nav2_msgs/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/nav2_msgs where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+gmake[2]: *** [CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/build.make:637: CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav2_msgs/srv/detail/set_initial_pose__type_support_c.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:239: CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_c.dir/all] 中断
+gmake[2]: *** [CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/build.make:581: CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav2_msgs/srv/detail/clear_entire_costmap__type_support.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:369: CMakeFiles/nav2_msgs__rosidl_typesupport_introspection_cpp.dir/all] 中断
+gmake[2]: *** [CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/build.make:609: CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav2_msgs/action/drive_on_heading__type_support.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:395: CMakeFiles/nav2_msgs__rosidl_typesupport_cpp.dir/all] 中断
+gmake[2]: *** [CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/build.make:595: CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav2_msgs/srv/detail/dds_fastrtps/manage_lifecycle_nodes__type_support.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:291: CMakeFiles/nav2_msgs__rosidl_typesupport_fastrtps_cpp.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

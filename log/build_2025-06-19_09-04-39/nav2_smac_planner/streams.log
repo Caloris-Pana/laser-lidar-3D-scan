@@ -1,0 +1,86 @@
+[0.458s] Invoking command in '/home/psdcd/ros2/learn_ws/build/nav2_smac_planner': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_core:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d:/home/psdcd/ros2/learn_ws/install/nav2_map_server:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/ros2/learn_ws/install/nav2_util:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid:/home/psdcd/ros2/learn_ws/install/nav2_msgs:/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/ros2/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/ros2/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:/home/psdcd/ros2/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/nav2_smac_planner -- -j8 -l8
+[0.689s] [0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/nav2_smac_planner/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/nav2_smac_planner where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[2.030s] [  3%] Built target gtest
+[2.035s] [  6%] Built target gtest_main
+[3.870s] [ 25%] Built target nav2_smac_planner_2d
+[3.870s] [ 44%] Built target nav2_smac_planner_lattice
+[3.874s] [ 62%] Built target nav2_smac_planner
+[4.287s] [ 66%] Built target test_node2d
+[4.287s] [ 69%] Built target test_nodebasic
+[4.287s] [ 72%] Built target test_a_star
+[4.296s] [ 76%] Built target test_nodehybrid
+[4.303s] [ 79%] Built target test_costmap_downsampler
+[4.317s] [ 83%] Built target test_smac_2d
+[4.323s] [ 86%] Built target test_smac_lattice
+[4.326s] [ 89%] Built target test_collision_checker
+[4.581s] [ 96%] Built target test_smac_hybrid
+[4.581s] [ 96%] Built target test_lattice_node
+[4.604s] [100%] Built target test_smoother
+[4.625s] Invoked command in '/home/psdcd/ros2/learn_ws/build/nav2_smac_planner' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_core:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d:/home/psdcd/ros2/learn_ws/install/nav2_map_server:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/ros2/learn_ws/install/nav2_util:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid:/home/psdcd/ros2/learn_ws/install/nav2_msgs:/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/ros2/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/ros2/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:/home/psdcd/ros2/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/nav2_smac_planner -- -j8 -l8
+[4.639s] Invoking command in '/home/psdcd/ros2/learn_ws/build/nav2_smac_planner': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_core:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d:/home/psdcd/ros2/learn_ws/install/nav2_map_server:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/ros2/learn_ws/install/nav2_util:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid:/home/psdcd/ros2/learn_ws/install/nav2_msgs:/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/ros2/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/ros2/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:/home/psdcd/ros2/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/nav2_smac_planner
+[4.732s] -- Install configuration: "Release"
+[4.765s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/smac_plugin_hybrid.xml
+[4.765s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/smac_plugin_2d.xml
+[4.765s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/smac_plugin_lattice.xml
+[4.852s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/lib/libnav2_smac_planner.so
+[4.873s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/lib/libnav2_smac_planner_2d.so
+[4.878s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/lib/libnav2_smac_planner_lattice.so
+[4.881s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include/
+[4.881s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner
+[4.881s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/node_basic.hpp
+[4.881s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/constants.hpp
+[4.882s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/utils.hpp
+[4.882s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/smoother.hpp
+[4.882s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/costmap_downsampler.hpp
+[4.882s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/analytic_expansion.hpp
+[4.883s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/thirdparty
+[4.891s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/thirdparty/robin_hood.h
+[4.891s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/a_star.hpp
+[4.892s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/types.hpp
+[4.892s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/collision_checker.hpp
+[4.892s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/node_hybrid.hpp
+[4.893s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/smac_planner_lattice.hpp
+[4.893s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/smac_planner_hybrid.hpp
+[4.893s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/node_2d.hpp
+[4.893s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/node_lattice.hpp
+[4.894s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/include//nav2_smac_planner/smac_planner_2d.hpp
+[4.916s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives
+[4.918s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution
+[4.919s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius
+[4.920s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/diff
+[4.921s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/diff/output.json
+[4.922s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/all_trajectories.png
+[4.922s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/ackermann
+[4.922s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/ackermann/output.json
+[4.923s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/omni
+[4.923s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/0.5m_turning_radius/omni/output.json
+[4.923s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius
+[4.923s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/diff
+[4.924s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/diff/output.json
+[4.924s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/all_trajectories.png
+[4.924s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/ackermann
+[4.924s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/ackermann/output.json
+[4.925s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/omni
+[4.927s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/sample_primitives/5cm_resolution/1m_turning_radius/omni/output.json
+[4.928s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/environment/library_path.sh
+[4.939s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/environment/library_path.dsv
+[4.968s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/ament_index/resource_index/package_run_dependencies/nav2_smac_planner
+[4.984s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/ament_index/resource_index/parent_prefix_path/nav2_smac_planner
+[4.985s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/environment/ament_prefix_path.sh
+[4.985s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/environment/ament_prefix_path.dsv
+[4.985s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/environment/path.sh
+[4.986s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/environment/path.dsv
+[4.986s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/local_setup.bash
+[4.987s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/local_setup.sh
+[4.987s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/local_setup.zsh
+[4.987s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/local_setup.dsv
+[4.988s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/package.dsv
+[5.042s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/ament_index/resource_index/packages/nav2_smac_planner
+[5.042s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_smac_planner
+[5.043s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.043s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/cmake/ament_cmake_export_libraries-extras.cmake
+[5.043s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.043s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/cmake/nav2_smac_plannerConfig.cmake
+[5.044s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/cmake/nav2_smac_plannerConfig-version.cmake
+[5.044s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_smac_planner/share/nav2_smac_planner/package.xml
+[5.344s] Invoked command in '/home/psdcd/ros2/learn_ws/build/nav2_smac_planner' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_core:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d:/home/psdcd/ros2/learn_ws/install/nav2_map_server:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/ros2/learn_ws/install/nav2_util:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid:/home/psdcd/ros2/learn_ws/install/nav2_msgs:/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/ros2/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/ros2/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/ros2/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/ros2/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/ros2/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:/home/psdcd/ros2/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/nav2_smac_planner

@@ -1,0 +1,27 @@
+[0.325s] Invoking command in '/home/psdcd/ros2/learn_ws/build/cartographer_learn': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/cartographer_learn -- -j8 -l8
+[0.721s] [0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/cartographer_learn/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/cartographer_learn where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[1.322s] Invoked command in '/home/psdcd/ros2/learn_ws/build/cartographer_learn' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/cartographer_learn -- -j8 -l8
+[1.358s] Invoking command in '/home/psdcd/ros2/learn_ws/build/cartographer_learn': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/cartographer_learn
+[1.827s] -- Install configuration: ""
+[2.180s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/lib/cartographer_learn/cartographer.launch.py
+[2.183s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/config
+[2.188s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/config/learn_3d.lua
+[2.188s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/launch
+[2.188s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/launch/cartographer.launch.py
+[2.188s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/rviz
+[2.265s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/ament_index/resource_index/package_run_dependencies/cartographer_learn
+[2.271s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/ament_index/resource_index/parent_prefix_path/cartographer_learn
+[2.272s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/environment/ament_prefix_path.sh
+[2.281s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/environment/ament_prefix_path.dsv
+[2.282s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/environment/path.sh
+[2.282s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/environment/path.dsv
+[2.282s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/local_setup.bash
+[2.283s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/local_setup.sh
+[2.283s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/local_setup.zsh
+[2.283s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/local_setup.dsv
+[2.284s] -- Installing: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.dsv
+[2.299s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/ament_index/resource_index/packages/cartographer_learn
+[2.316s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/cmake/cartographer_learnConfig.cmake
+[2.317s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/cmake/cartographer_learnConfig-version.cmake
+[2.317s] -- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_learn/share/cartographer_learn/package.xml
+[2.323s] Invoked command in '/home/psdcd/ros2/learn_ws/build/cartographer_learn' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/cartographer_learn

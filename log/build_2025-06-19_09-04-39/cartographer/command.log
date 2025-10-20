@@ -1,0 +1,4 @@
+Invoking command in '/home/psdcd/ros2/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/cartographer -- -j8 -l8
+Invoked command in '/home/psdcd/ros2/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/cartographer -- -j8 -l8
+Invoking command in '/home/psdcd/ros2/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/cartographer
+Invoked command in '/home/psdcd/ros2/learn_ws/build/cartographer' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/cartographer

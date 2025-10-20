@@ -1,0 +1,17 @@
+gmake[1]: *** [CMakeFiles/Makefile2:917: CMakeFiles/cartographer.io.serialization_format_migration_test.dir/all] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:1096: CMakeFiles/cartographer.mapping.3d.hybrid_grid_test.dir/all] 中断
+gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/depend] 中断
+gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/depend] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:976: CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/all] 中断
+gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/depend] 中断
+gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/depend] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:1036: CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/all] 中断
+
+gmake[1]: *** [CMakeFiles/Makefile2:1006: CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/all] 中断
+Interrupted!
+gmake[1]: *** [CMakeFiles/Makefile2:1066: CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/all] 中断
+gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/depend] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:946: CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/all] 中断
+gmake[2]: *** [docs/CMakeFiles/build_doc.dir/build.make:71: docs/CMakeFiles/build_doc] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:3028: docs/CMakeFiles/build_doc.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

@@ -1,0 +1,38 @@
+[0.204s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_lifecycle_manager': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_lifecycle_manager -- -j8 -l8
+[0.694s] [ 15%] Built target gtest_main
+[0.831s] [ 30%] Built target gtest
+[1.170s] [ 53%] Built target nav2_lifecycle_manager_core
+[1.256s] [ 69%] Built target test_lifecycle_gtest
+[1.308s] [ 84%] Built target test_bond_gtest
+[1.712s] [100%] Built target lifecycle_manager
+[1.727s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_lifecycle_manager' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_lifecycle_manager -- -j8 -l8
+[1.804s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_lifecycle_manager': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_lifecycle_manager
+[1.845s] -- Install configuration: "Release"
+[2.056s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib/libnav2_lifecycle_manager_core.so
+[2.069s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib/nav2_lifecycle_manager/lifecycle_manager
+[2.078s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/include/
+[2.078s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/include//nav2_lifecycle_manager
+[2.078s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/include//nav2_lifecycle_manager/lifecycle_manager.hpp
+[2.079s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/include//nav2_lifecycle_manager/lifecycle_manager_client.hpp
+[2.090s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/environment/library_path.sh
+[2.092s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/environment/library_path.dsv
+[2.093s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/ament_index/resource_index/package_run_dependencies/nav2_lifecycle_manager
+[2.096s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/ament_index/resource_index/parent_prefix_path/nav2_lifecycle_manager
+[2.096s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/environment/ament_prefix_path.sh
+[2.097s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/environment/ament_prefix_path.dsv
+[2.101s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/environment/path.sh
+[2.102s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/environment/path.dsv
+[2.103s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/local_setup.bash
+[2.103s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/local_setup.sh
+[2.105s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/local_setup.zsh
+[2.106s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/local_setup.dsv
+[2.106s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/package.dsv
+[2.106s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/ament_index/resource_index/packages/nav2_lifecycle_manager
+[2.106s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/ament_index/resource_index/rclcpp_components/nav2_lifecycle_manager
+[2.107s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.107s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/cmake/ament_cmake_export_libraries-extras.cmake
+[2.107s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.111s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/cmake/nav2_lifecycle_managerConfig.cmake
+[2.111s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/cmake/nav2_lifecycle_managerConfig-version.cmake
+[2.112s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/share/nav2_lifecycle_manager/package.xml
+[2.219s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_lifecycle_manager' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_lifecycle_manager

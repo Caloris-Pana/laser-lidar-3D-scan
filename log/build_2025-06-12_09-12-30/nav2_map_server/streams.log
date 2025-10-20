@@ -1,0 +1,55 @@
+[0.033s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_map_server': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_map_server -- -j8 -l8
+[0.172s] [  5%] Built target gtest
+[0.179s] [ 11%] Built target gtest_main
+[0.219s] [ 19%] Built target map_io
+[0.291s] [ 27%] Built target test_map_saver_cli
+[0.315s] [ 36%] Built target test_map_io
+[0.346s] [ 47%] Built target map_server_core
+[0.366s] [ 55%] Built target test_map_saver_publisher
+[0.460s] [ 61%] Built target test_costmap_filter_info_server
+[0.460s] [ 66%] Built target map_server
+[0.461s] [ 72%] Built target map_saver_cli
+[0.467s] [ 77%] Built target costmap_filter_info_server
+[0.487s] [ 86%] Built target test_map_server_node
+[0.488s] [ 91%] Built target map_saver_server
+[0.512s] [100%] Built target test_map_saver_node
+[0.598s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_map_server' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_map_server -- -j8 -l8
+[0.599s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_map_server': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_map_server
+[0.621s] -- Install configuration: "Release"
+[0.623s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/lib/libmap_server_core.so
+[0.623s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/lib/libmap_io.so
+[0.634s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/lib/nav2_map_server/map_server
+[0.636s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/lib/nav2_map_server/map_saver_cli
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/lib/nav2_map_server/map_saver_server
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/lib/nav2_map_server/costmap_filter_info_server
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include/
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include//nav2_map_server
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include//nav2_map_server/map_mode.hpp
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include//nav2_map_server/map_io.hpp
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include//nav2_map_server/map_server.hpp
+[0.637s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include//nav2_map_server/map_saver.hpp
+[0.638s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/include//nav2_map_server/costmap_filter_info_server.hpp
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/launch
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/launch/map_saver_server.launch.py
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/environment/library_path.sh
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/environment/library_path.dsv
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/ament_index/resource_index/package_run_dependencies/nav2_map_server
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/ament_index/resource_index/parent_prefix_path/nav2_map_server
+[0.639s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/environment/ament_prefix_path.sh
+[0.640s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/environment/ament_prefix_path.dsv
+[0.640s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/environment/path.sh
+[0.640s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/environment/path.dsv
+[0.640s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/local_setup.bash
+[0.641s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/local_setup.sh
+[0.641s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/local_setup.zsh
+[0.641s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/local_setup.dsv
+[0.641s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/package.dsv
+[0.641s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/ament_index/resource_index/packages/nav2_map_server
+[0.641s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/ament_index/resource_index/rclcpp_components/nav2_map_server
+[0.642s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.642s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/cmake/ament_cmake_export_libraries-extras.cmake
+[0.642s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.642s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/cmake/nav2_map_serverConfig.cmake
+[0.642s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/cmake/nav2_map_serverConfig-version.cmake
+[0.642s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_map_server/share/nav2_map_server/package.xml
+[0.680s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_map_server' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_map_server

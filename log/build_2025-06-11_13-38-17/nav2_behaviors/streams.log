@@ -1,0 +1,147 @@
+[0.048s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_behaviors': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/psdcd/work/learn_ws/src/navigation2/nav2_behaviors -DCMAKE_INSTALL_PREFIX=/home/psdcd/work/learn_ws/install/nav2_behaviors
+[0.152s] -- The C compiler identification is GNU 11.4.0
+[0.265s] -- The CXX compiler identification is GNU 11.4.0
+[0.295s] -- Detecting C compiler ABI info
+[0.542s] -- Detecting C compiler ABI info - done
+[0.578s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.578s] -- Detecting C compile features
+[0.580s] -- Detecting C compile features - done
+[0.584s] -- Detecting CXX compiler ABI info
+[0.764s] -- Detecting CXX compiler ABI info - done
+[0.792s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.792s] -- Detecting CXX compile features
+[0.798s] -- Detecting CXX compile features - done
+[0.813s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.233s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.646s] -- Found nav2_common: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_common/share/nav2_common/cmake)
+[1.662s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[1.893s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.922s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.967s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.024s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.103s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.231s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.243s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.465s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.541s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.630s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.674s] -- Looking for pthread.h
+[2.933s] -- Looking for pthread.h - found
+[2.937s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.220s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.222s] -- Found Threads: TRUE  
+[3.538s] -- Found rclcpp_action: 16.0.12 (/opt/ros/humble/share/rclcpp_action/cmake)
+[3.698s] -- Found rclcpp_lifecycle: 16.0.12 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[3.796s] -- Found rclcpp_components: 16.0.12 (/opt/ros/humble/share/rclcpp_components/cmake)
+[3.971s] -- Found nav2_behavior_tree: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake)
+[4.661s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[4.670s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[4.673s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.921s] -- Found nav2_costmap_2d: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_costmap_2d/share/nav2_costmap_2d/cmake)
+[5.434s] -- Found nav2_core: 1.1.18 (/home/psdcd/work/learn_ws/install/nav2_core/share/nav2_core/cmake)
+[5.507s] -- Setting build type to Release as none was specified.
+[9.468s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[10.117s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[10.918s] -- Added test 'copyright' to check source files copyright and LICENSE
+[10.928s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[10.948s] -- Configured cppcheck include dirs: /home/psdcd/work/learn_ws/src/navigation2/nav2_behaviors/include
+[10.955s] -- Configured cppcheck exclude dirs and/or files: 
+[10.961s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[10.965s] -- Configured cpplint exclude dirs and/or files: 
+[10.973s] -- Added test 'lint_cmake' to check CMake code style
+[10.983s] -- Added test 'uncrustify' to check C / C++ code style
+[10.984s] -- Configured uncrustify additional arguments: 
+[10.991s] -- Added test 'xmllint' to check XML markup files
+[11.007s] -- Configuring done
+[12.845s] -- Generating done
+[12.941s] -- Build files have been written to: /home/psdcd/work/learn_ws/build/nav2_behaviors
+[12.987s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_behaviors' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/psdcd/work/learn_ws/src/navigation2/nav2_behaviors -DCMAKE_INSTALL_PREFIX=/home/psdcd/work/learn_ws/install/nav2_behaviors
+[12.988s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_behaviors': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_behaviors -- -j8 -l8
+[56.185s] [  5%] [32mBuilding CXX object CMakeFiles/nav2_spin_behavior.dir/plugins/spin.cpp.o[0m
+[56.185s] [ 10%] [32m[1mLinking CXX shared library libnav2_spin_behavior.so[0m
+[56.185s] [ 10%] Built target nav2_spin_behavior
+[56.185s] [ 15%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[58.401s] [ 20%] [32m[1mLinking CXX static library libgtest.a[0m
+[58.520s] [ 20%] Built target gtest
+[58.558s] [ 25%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[60.387s] [ 30%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[60.496s] [ 30%] Built target gtest_main
+[60.541s] [ 35%] [32mBuilding CXX object CMakeFiles/behavior_server_core.dir/src/behavior_server.cpp.o[0m
+[78.600s] [ 40%] [32m[1mLinking CXX shared library libbehavior_server_core.so[0m
+[79.491s] [ 40%] Built target behavior_server_core
+[79.538s] [ 45%] [32mBuilding CXX object test/CMakeFiles/test_behaviors.dir/test_behaviors.cpp.o[0m
+[100.489s] [ 50%] [32m[1mLinking CXX executable test_behaviors[0m
+[101.406s] [ 50%] Built target test_behaviors
+[101.448s] [ 55%] [32mBuilding CXX object CMakeFiles/behavior_server.dir/src/main.cpp.o[0m
+[110.031s] [ 60%] [32m[1mLinking CXX executable behavior_server[0m
+[110.680s] [ 60%] Built target behavior_server
+[110.722s] [ 65%] [32mBuilding CXX object CMakeFiles/nav2_assisted_teleop_behavior.dir/plugins/assisted_teleop.cpp.o[0m
+[138.252s] [ 70%] [32m[1mLinking CXX shared library libnav2_assisted_teleop_behavior.so[0m
+[139.341s] [ 70%] Built target nav2_assisted_teleop_behavior
+[139.384s] [ 75%] [32mBuilding CXX object CMakeFiles/nav2_back_up_behavior.dir/plugins/back_up.cpp.o[0m
+[155.608s] [ 80%] [32m[1mLinking CXX shared library libnav2_back_up_behavior.so[0m
+[156.427s] [ 80%] Built target nav2_back_up_behavior
+[156.469s] [ 85%] [32mBuilding CXX object CMakeFiles/nav2_drive_on_heading_behavior.dir/plugins/drive_on_heading.cpp.o[0m
+[170.463s] [ 90%] [32m[1mLinking CXX shared library libnav2_drive_on_heading_behavior.so[0m
+[171.198s] [ 90%] Built target nav2_drive_on_heading_behavior
+[171.239s] [ 95%] [32mBuilding CXX object CMakeFiles/nav2_wait_behavior.dir/plugins/wait.cpp.o[0m
+[190.460s] [100%] [32m[1mLinking CXX shared library libnav2_wait_behavior.so[0m
+[191.269s] [100%] Built target nav2_wait_behavior
+[191.307s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_behaviors' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_behaviors -- -j8 -l8
+[191.319s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_behaviors': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_behaviors
+[191.321s] -- Install configuration: "Release"
+[191.321s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/behavior_plugin.xml
+[191.321s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libbehavior_server_core.so
+[191.326s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libbehavior_server_core.so" to ""
+[191.326s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_spin_behavior.so
+[191.326s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_spin_behavior.so" to ""
+[191.326s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_wait_behavior.so
+[191.326s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_wait_behavior.so" to ""
+[191.326s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_assisted_teleop_behavior.so
+[191.326s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_assisted_teleop_behavior.so" to ""
+[191.326s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_drive_on_heading_behavior.so
+[191.327s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_drive_on_heading_behavior.so" to ""
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_back_up_behavior.so
+[191.327s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/libnav2_back_up_behavior.so" to ""
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/lib/nav2_behaviors/behavior_server
+[191.327s] -- Set runtime path of "/home/psdcd/work/learn_ws/install/nav2_behaviors/lib/nav2_behaviors/behavior_server" to ""
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include/
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/behavior_server.hpp
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/timed_behavior.hpp
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/plugins
+[191.327s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/plugins/wait.hpp
+[191.328s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/plugins/drive_on_heading.hpp
+[191.328s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/plugins/spin.hpp
+[191.328s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/plugins/assisted_teleop.hpp
+[191.328s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/include//nav2_behaviors/plugins/back_up.hpp
+[191.328s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/behavior_plugin.xml
+[191.328s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/plugins/
+[191.328s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/plugins//back_up.cpp
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/plugins//spin.cpp
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/plugins//assisted_teleop.cpp
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/plugins//wait.cpp
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/plugins//drive_on_heading.cpp
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/environment/library_path.sh
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/environment/library_path.dsv
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/ament_index/resource_index/package_run_dependencies/nav2_behaviors
+[191.329s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/ament_index/resource_index/parent_prefix_path/nav2_behaviors
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/environment/ament_prefix_path.sh
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/environment/ament_prefix_path.dsv
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/environment/path.sh
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/environment/path.dsv
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/local_setup.bash
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/local_setup.sh
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/local_setup.zsh
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/local_setup.dsv
+[191.334s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/package.dsv
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/ament_index/resource_index/packages/nav2_behaviors
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_behaviors
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/ament_index/resource_index/rclcpp_components/nav2_behaviors
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/cmake/ament_cmake_export_include_directories-extras.cmake
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/cmake/ament_cmake_export_libraries-extras.cmake
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/cmake/ament_cmake_export_dependencies-extras.cmake
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/cmake/nav2_behaviorsConfig.cmake
+[191.335s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/cmake/nav2_behaviorsConfig-version.cmake
+[191.337s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behaviors/share/nav2_behaviors/package.xml
+[191.354s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_behaviors' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_behavior_tree:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/home/psdcd/ros2/action_ws/install/robot_control_interfaces:/home/psdcd/ros2/action_ws/install/action_rclpy:/home/psdcd/ros2/param_ws/install/param_rclpy:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_behaviors

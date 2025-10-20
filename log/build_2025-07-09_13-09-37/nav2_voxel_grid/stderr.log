@@ -1,0 +1,4 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/nav2_voxel_grid where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+gmake[2]: *** [gtest/CMakeFiles/gtest.dir/build.make:76: gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:256: gtest/CMakeFiles/gtest.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

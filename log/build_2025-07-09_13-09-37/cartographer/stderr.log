@@ -1,0 +1,8 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/cartographer/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/cartographer where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+gmake[2]: *** [CMakeFiles/cartographer.dir/build.make:531: CMakeFiles/cartographer.dir/cartographer/io/coloring_points_processor.cc.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:337: CMakeFiles/cartographer.dir/all] 中断
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[2]: *** 正在等待未完成的任务....
+gmake[2]: *** wait: 没有子进程。 停止。
+gmake[1]: *** [CMakeFiles/Makefile2:2976：googletest/CMakeFiles/gtest.dir/all] 错误 2
+gmake: *** [Makefile:146: all] 中断

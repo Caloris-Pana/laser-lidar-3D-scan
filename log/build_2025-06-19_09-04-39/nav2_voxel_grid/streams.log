@@ -1,0 +1,35 @@
+[0.145s] Invoking command in '/home/psdcd/ros2/learn_ws/build/nav2_voxel_grid': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid -- -j8 -l8
+[0.264s] [0mCMake Error: The current CMakeCache.txt directory /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid/CMakeCache.txt is different than the directory /home/psdcd/work/learn_ws/build/nav2_voxel_grid where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[1.575s] [ 20%] Built target gtest_main
+[1.575s] [ 40%] Built target gtest
+[3.557s] [ 60%] Built target voxel_grid
+[3.794s] [ 80%] Built target voxel_grid_bresenham_3d
+[3.803s] [100%] Built target voxel_grid_tests
+[3.818s] Invoked command in '/home/psdcd/ros2/learn_ws/build/nav2_voxel_grid' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid -- -j8 -l8
+[3.942s] Invoking command in '/home/psdcd/ros2/learn_ws/build/nav2_voxel_grid': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid
+[3.992s] -- Install configuration: "Release"
+[4.137s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib/libvoxel_grid.so
+[4.137s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/include
+[4.137s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/include/nav2_voxel_grid
+[4.137s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/include/nav2_voxel_grid/voxel_grid.hpp
+[4.151s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/environment/library_path.sh
+[4.151s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/environment/library_path.dsv
+[4.154s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/ament_index/resource_index/package_run_dependencies/nav2_voxel_grid
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/ament_index/resource_index/parent_prefix_path/nav2_voxel_grid
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/environment/ament_prefix_path.sh
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/environment/ament_prefix_path.dsv
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/environment/path.sh
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/environment/path.dsv
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/local_setup.bash
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/local_setup.sh
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/local_setup.zsh
+[4.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/local_setup.dsv
+[4.155s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/package.dsv
+[4.185s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/ament_index/resource_index/packages/nav2_voxel_grid
+[4.187s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.187s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.187s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/cmake/ament_cmake_export_libraries-extras.cmake
+[4.264s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/cmake/nav2_voxel_gridConfig.cmake
+[4.264s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/cmake/nav2_voxel_gridConfig-version.cmake
+[4.264s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_voxel_grid/share/nav2_voxel_grid/package.xml
+[4.276s] Invoked command in '/home/psdcd/ros2/learn_ws/build/nav2_voxel_grid' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/ros2/learn_ws/install/nav2_common:/opt/ros/humble PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/ros2/learn_ws/build/nav2_voxel_grid

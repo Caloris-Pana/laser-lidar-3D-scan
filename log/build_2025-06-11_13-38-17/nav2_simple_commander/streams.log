@@ -1,0 +1,91 @@
+[0.728s] Invoking command in '/home/psdcd/work/learn_ws/src/navigation2/nav2_simple_commander': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/build/nav2_simple_commander/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/nav2_simple_commander build --build-base /home/psdcd/work/learn_ws/build/nav2_simple_commander/build install --record /home/psdcd/work/learn_ws/build/nav2_simple_commander/install.log --single-version-externally-managed install_data
+[0.972s] running egg_info
+[0.972s] creating ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info
+[0.972s] writing ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/PKG-INFO
+[0.973s] writing dependency_links to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/dependency_links.txt
+[0.973s] writing entry points to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/entry_points.txt
+[0.973s] writing requirements to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/requires.txt
+[0.973s] writing top-level names to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/top_level.txt
+[0.974s] writing manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[0.975s] reading manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[0.976s] writing manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[0.976s] running build
+[0.976s] running build_py
+[0.977s] creating /home/psdcd/work/learn_ws/build/nav2_simple_commander/build
+[0.977s] creating /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib
+[0.977s] creating /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.977s] copying nav2_simple_commander/footprint_collision_checker.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.977s] copying nav2_simple_commander/demo_picking.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.977s] copying nav2_simple_commander/example_assisted_teleop.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.978s] copying nav2_simple_commander/robot_navigator.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.978s] copying nav2_simple_commander/example_nav_to_pose.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.978s] copying nav2_simple_commander/example_waypoint_follower.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.978s] copying nav2_simple_commander/example_follow_path.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.978s] copying nav2_simple_commander/demo_inspection.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.978s] copying nav2_simple_commander/example_nav_through_poses.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.979s] copying nav2_simple_commander/costmap_2d.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.979s] copying nav2_simple_commander/__init__.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.979s] copying nav2_simple_commander/demo_security.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.979s] copying nav2_simple_commander/demo_recoveries.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.979s] copying nav2_simple_commander/line_iterator.py -> /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.980s] running install
+[0.980s] running install_lib
+[0.981s] creating /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.981s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/footprint_collision_checker.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.981s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_picking.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.982s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_assisted_teleop.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.982s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/robot_navigator.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.982s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_nav_to_pose.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.982s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_waypoint_follower.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.982s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_follow_path.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.982s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_inspection.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.983s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_nav_through_poses.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.983s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/costmap_2d.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.983s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/__init__.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.983s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_security.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.983s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_recoveries.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.983s] copying /home/psdcd/work/learn_ws/build/nav2_simple_commander/build/lib/nav2_simple_commander/line_iterator.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.984s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/footprint_collision_checker.py to footprint_collision_checker.cpython-310.pyc
+[0.985s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_picking.py to demo_picking.cpython-310.pyc
+[0.986s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_assisted_teleop.py to example_assisted_teleop.cpython-310.pyc
+[0.986s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/robot_navigator.py to robot_navigator.cpython-310.pyc
+[0.990s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_nav_to_pose.py to example_nav_to_pose.cpython-310.pyc
+[0.991s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_waypoint_follower.py to example_waypoint_follower.cpython-310.pyc
+[0.992s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_follow_path.py to example_follow_path.cpython-310.pyc
+[0.992s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_inspection.py to demo_inspection.cpython-310.pyc
+[0.993s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_nav_through_poses.py to example_nav_through_poses.cpython-310.pyc
+[0.994s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/costmap_2d.py to costmap_2d.cpython-310.pyc
+[0.994s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/__init__.py to __init__.cpython-310.pyc
+[0.994s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_security.py to demo_security.cpython-310.pyc
+[0.995s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_recoveries.py to demo_recoveries.cpython-310.pyc
+[0.995s] byte-compiling /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/line_iterator.py to line_iterator.cpython-310.pyc
+[0.996s] running install_data
+[0.996s] creating /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/ament_index
+[0.996s] creating /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/ament_index/resource_index
+[0.996s] creating /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/ament_index/resource_index/packages
+[0.997s] copying resource/nav2_simple_commander -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/ament_index/resource_index/packages
+[0.997s] copying package.xml -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/picking_demo_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/recoveries_example_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/warehouse.world -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/inspection_demo_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/follow_path_example_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/security_demo_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/nav_through_poses_example_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.997s] copying launch/nav_to_pose_example_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.998s] copying launch/assisted_teleop_example_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.998s] copying launch/waypoint_follower_example_launch.py -> /home/psdcd/work/learn_ws/install/nav2_simple_commander/share/nav2_simple_commander
+[0.998s] running install_egg_info
+[1.000s] Copying ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info
+[1.001s] running install_scripts
+[1.019s] Installing demo_inspection script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing demo_picking script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing demo_recoveries script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing demo_security script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing example_assisted_teleop script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing example_follow_path script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing example_nav_through_poses script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing example_nav_to_pose script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.020s] Installing example_waypoint_follower script to /home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/nav2_simple_commander
+[1.021s] writing list of installed files to '/home/psdcd/work/learn_ws/build/nav2_simple_commander/install.log'
+[1.044s] Invoked command in '/home/psdcd/work/learn_ws/src/navigation2/nav2_simple_commander' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/build/nav2_simple_commander/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/nav2_simple_commander build --build-base /home/psdcd/work/learn_ws/build/nav2_simple_commander/build install --record /home/psdcd/work/learn_ws/build/nav2_simple_commander/install.log --single-version-externally-managed install_data

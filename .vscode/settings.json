@@ -1,0 +1,22 @@
+{
+    "cmake.sourceDirectory": "/home/psdcd/work/learn_ws/src/cartographer",
+    "ros.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/psdcd/ros2/learn_ws/install/robot_description/lib/python3.10/site-packages",
+        "/home/psdcd/ros2/learn_ws/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages",
+        "/home/psdcd/ros2/action_ws/install/action_rclpy/lib/python3.10/site-packages",
+        "/home/psdcd/ros2/action_ws/install/robot_control_interfaces/local/lib/python3.10/dist-packages",
+        "/home/psdcd/ros2/param_ws/install/param_rclpy/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/psdcd/ros2/learn_ws/install/robot_description/lib/python3.10/site-packages",
+        "/home/psdcd/ros2/learn_ws/install/cartographer_ros_msgs/local/lib/python3.10/dist-packages",
+        "/home/psdcd/ros2/action_ws/install/action_rclpy/lib/python3.10/site-packages",
+        "/home/psdcd/ros2/action_ws/install/robot_control_interfaces/local/lib/python3.10/dist-packages",
+        "/home/psdcd/ros2/param_ws/install/param_rclpy/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

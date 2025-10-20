@@ -1,0 +1,44 @@
+[0.027s] Invoking command in '/home/psdcd/work/learn_ws/build/cartographer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer -- -j8 -l8
+[0.158s] [  1%] Built target gtest
+[0.167s] [  1%] [34m[1mBuilding documentation.[0m
+[0.198s] [  1%] Built target cartographer_detect_changes
+[0.224s] [  2%] Built target gmock
+[0.295s] [  2%] Built target gmock_main
+[0.648s] [ 55%] Built target cartographer
+[0.751s] [ 56%] Built target cartographer_autogenerate_ground_truth
+[0.826s] [ 57%] Built target cartographer_pbstream
+[0.843s] [ 57%] Built target cartographer_print_configuration
+[0.868s] [ 57%] Built target cartographer_compute_relations_metrics
+[0.869s] [ 58%] Built target cartographer_test_library
+[0.879s] [ 59%] Built target cartographer.common.fixed_ratio_sampler_test
+[0.881s] [ 59%] Built target cartographer.common.internal.blocking_queue_test
+[0.888s] [01mRunning Sphinx v4.3.2[39;49;00m
+[0.893s] [ 59%] Built target cartographer.common.configuration_files_test
+[0.903s] [ 60%] Built target cartographer.common.internal.rate_timer_test
+[0.912s] [ 60%] Built target cartographer.common.lua_parameter_dictionary_test
+[0.913s] [ 60%] Built target cartographer.common.task_test
+[0.913s] [ 61%] Built target cartographer.common.math_test
+[0.921s] [ 62%] Built target cartographer.common.thread_pool_test
+[0.922s] [ 62%] Built target cartographer.io.proto_stream_deserializer_test
+[0.922s] [ 62%] Built target cartographer.io.fake_file_writer_test
+[0.923s] [ 63%] Built target cartographer.io.internal.in_memory_proto_stream_test
+[0.923s] [ 63%] Built target cartographer.io.points_processor_pipeline_builder_test
+[0.923s] [ 64%] Built target cartographer.io.probability_grid_points_processor_test
+[0.925s] [ 65%] Built target cartographer.io.proto_stream_test
+[0.926s] gmake[1]: *** [CMakeFiles/Makefile2:917: CMakeFiles/cartographer.io.serialization_format_migration_test.dir/all] 中断
+[0.926s] gmake[1]: *** [CMakeFiles/Makefile2:1096: CMakeFiles/cartographer.mapping.3d.hybrid_grid_test.dir/all] 中断
+[0.927s] gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/depend] 中断
+[0.927s] gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/depend] 中断
+[0.927s] gmake[1]: *** [CMakeFiles/Makefile2:976: CMakeFiles/cartographer.mapping.2d.probability_grid_test.dir/all] 中断
+[0.927s] gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/depend] 中断
+[0.928s] gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/depend] 中断
+[0.928s] gmake[1]: *** [CMakeFiles/Makefile2:1036: CMakeFiles/cartographer.mapping.2d.submap_2d_test.dir/all] 中断
+[0.928s] 
+[0.928s] gmake[1]: *** [CMakeFiles/Makefile2:1006: CMakeFiles/cartographer.mapping.2d.range_data_inserter_2d_test.dir/all] 中断
+[0.928s] Interrupted!
+[0.928s] gmake[1]: *** [CMakeFiles/Makefile2:1066: CMakeFiles/cartographer.mapping.2d.xy_index_test.dir/all] 中断
+[0.928s] gmake[2]: *** [CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/build.make:151: CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/depend] 中断
+[0.929s] gmake[1]: *** [CMakeFiles/Makefile2:946: CMakeFiles/cartographer.mapping.2d.map_limits_test.dir/all] 中断
+[0.997s] gmake[2]: *** [docs/CMakeFiles/build_doc.dir/build.make:71: docs/CMakeFiles/build_doc] 中断
+[0.997s] gmake[1]: *** [CMakeFiles/Makefile2:3028: docs/CMakeFiles/build_doc.dir/all] 中断
+[0.998s] gmake: *** [Makefile:146: all] 中断

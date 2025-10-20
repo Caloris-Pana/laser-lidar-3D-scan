@@ -1,0 +1,114 @@
+[0.019s] Invoking command in '/home/psdcd/work/learn_ws/build/cartographer_ros': CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs:/home/psdcd/work/learn_ws/install/cartographer:/home/psdcd/work/learn_ws/install/cartographer_rviz:/home/psdcd/work/learn_ws/install/cartographer_ros:/home/psdcd/work/learn_ws/install/cartographer_learn:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib:/home/psdcd/work/learn_ws/install/cartographer_rviz/lib:/home/psdcd/work/learn_ws/install/cartographer_ros/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_ros -- -j8 -l8
+[0.165s] [  2%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/map_builder_bridge.cpp.o[0m
+[0.172s] [  5%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/node.cpp.o[0m
+[0.173s] [  8%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/offline_node.cpp.o[0m
+[7.438s] In file included from [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/offline_node.cpp:28[m[K:
+[7.438s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+[7.438s]   175 |   void PublishPointCloudMap(const ::[01;31m[Kros[m[K::WallTimerEvent& timer_event);
+[7.438s]       |                                     [01;31m[K^~~[m[K
+[7.438s]       |                                     [32m[Kcos[m[K
+[7.438s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:56:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[7.439s]   175 |   void PublishPointCloudMap(const ::ros::WallTimerEvent[01;31m[K&[m[K timer_event);
+[7.439s]       |                                                        [01;31m[K^[m[K
+[7.439s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:56:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[7.439s]   175 |   void PublishPointCloudMap[34m[K([m[Kconst ::ros::WallTimerEvent[01;31m[K&[m[K timer_event);
+[7.439s]       |                            [34m[K~[m[K                           [01;31m[K^[m[K
+[7.439s]       |                                                        [32m[K)[m[K
+[7.439s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:56:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[7.439s]   175 |   void PublishPointCloudMap(const ::ros::WallTimerEvent[01;31m[K&[m[K timer_event);
+[7.440s]       |                                                        [01;31m[K^[m[K
+[7.440s]       |                                                         [32m[K;[m[K
+[7.444s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:58:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_event[m[K’ does not name a type; did you mean ‘[01m[Ktimer_t[m[K’?
+[7.444s]   175 |   void PublishPointCloudMap(const ::ros::WallTimerEvent& [01;31m[Ktimer_event[m[K);
+[7.444s]       |                                                          [01;31m[K^~~~~~~~~~~[m[K
+[7.444s]       |                                                          [32m[Ktimer_t[m[K
+[7.641s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:248:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+[7.641s]   248 |   ::[01;31m[Kros[m[K::Publisher point_cloud_map_publisher_;
+[7.641s]       |     [01;31m[K^~~[m[K
+[7.641s]       |     [32m[Kcos[m[K
+[7.641s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:252:16:[m[K [01;31m[Kerror: [m[K‘[01m[KPointCloud2[m[K’ in namespace ‘[01m[Ksensor_msgs[m[K’ does not name a type
+[7.641s]   252 |   sensor_msgs::[01;31m[KPointCloud2[m[K ros_point_cloud_map_;
+[7.641s]       |                [01;31m[K^~~~~~~~~~~[m[K
+[8.280s] In file included from [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:17[m[K:
+[8.280s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+[8.280s]   175 |   void PublishPointCloudMap(const ::[01;31m[Kros[m[K::WallTimerEvent& timer_event);
+[8.280s]       |                                     [01;31m[K^~~[m[K
+[8.280s]       |                                     [32m[Kcos[m[K
+[8.281s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:56:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[8.281s]   175 |   void PublishPointCloudMap(const ::ros::WallTimerEvent[01;31m[K&[m[K timer_event);
+[8.281s]       |                                                        [01;31m[K^[m[K
+[8.281s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:56:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[8.281s]   175 |   void PublishPointCloudMap[34m[K([m[Kconst ::ros::WallTimerEvent[01;31m[K&[m[K timer_event);
+[8.281s]       |                            [34m[K~[m[K                           [01;31m[K^[m[K
+[8.281s]       |                                                        [32m[K)[m[K
+[8.282s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:56:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[8.282s]   175 |   void PublishPointCloudMap(const ::ros::WallTimerEvent[01;31m[K&[m[K timer_event);
+[8.282s]       |                                                        [01;31m[K^[m[K
+[8.282s]       |                                                         [32m[K;[m[K
+[8.286s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:175:58:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_event[m[K’ does not name a type; did you mean ‘[01m[Ktimer_t[m[K’?
+[8.286s]   175 |   void PublishPointCloudMap(const ::ros::WallTimerEvent& [01;31m[Ktimer_event[m[K);
+[8.286s]       |                                                          [01;31m[K^~~~~~~~~~~[m[K
+[8.286s]       |                                                          [32m[Ktimer_t[m[K
+[8.521s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:248:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+[8.521s]   248 |   ::[01;31m[Kros[m[K::Publisher point_cloud_map_publisher_;
+[8.522s]       |     [01;31m[K^~~[m[K
+[8.522s]       |     [32m[Kcos[m[K
+[8.522s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:252:16:[m[K [01;31m[Kerror: [m[K‘[01m[KPointCloud2[m[K’ in namespace ‘[01m[Ksensor_msgs[m[K’ does not name a type
+[8.522s]   252 |   sensor_msgs::[01;31m[KPointCloud2[m[K ros_point_cloud_map_;
+[8.522s]       |                [01;31m[K^~~~~~~~~~~[m[K
+[10.324s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:[m[K In constructor ‘[01m[Kcartographer_ros::Node::Node(const cartographer_ros::NodeOptions&, std::unique_ptr<cartographer::mapping::MapBuilderInterface>, std::shared_ptr<tf2_ros::Buffer>, rclcpp::Node::SharedPtr, bool)[m[K’:
+[10.325s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:142:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpoint_cloud_map_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kpoint_cloud_map_mutex_[m[K’?
+[10.325s]   142 |     [01;31m[Kpoint_cloud_map_publisher_[m[K =
+[10.325s]       |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[10.325s]       |     [32m[Kpoint_cloud_map_mutex_[m[K
+[10.338s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:143:9:[m[K [01;31m[Kerror: [m[K‘[01m[Knode_handle_[m[K’ was not declared in this scope; did you mean ‘[01m[Kfile_handle[m[K’?
+[10.338s]   143 |         [01;31m[Knode_handle_[m[K.advertise<sensor_msgs::PointCloud2>(
+[10.338s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[10.338s]       |         [32m[Kfile_handle[m[K
+[10.339s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:143:45:[m[K [01;31m[Kerror: [m[K‘[01m[KPointCloud2[m[K’ is not a member of ‘[01m[Ksensor_msgs[m[K’; did you mean ‘[01m[Ksensor_msgs::msg::PointCloud2[m[K’?
+[10.339s]   143 |         node_handle_.advertise<sensor_msgs::[01;31m[KPointCloud2[m[K>(
+[10.339s]       |                                             [01;31m[K^~~~~~~~~~~[m[K
+[10.339s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/point_cloud2.hpp:7[m[K,
+[10.340s]                  from [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/sensor_bridge.h:38[m[K,
+[10.340s]                  from [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/map_builder_bridge.h:31[m[K,
+[10.340s]                  from [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/include/cartographer_ros/node.h:31[m[K,
+[10.340s]                  from [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:17[m[K:
+[10.340s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/point_cloud2__struct.hpp:235:7:[m[K [01;36m[Knote: [m[K‘[01m[Ksensor_msgs::msg::PointCloud2[m[K’ declared here
+[10.340s]   235 | using [01;36m[KPointCloud2[m[K =
+[10.340s]       |       [01;36m[K^~~~~~~~~~~[m[K
+[10.356s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:144:13:[m[K [01;31m[Kerror: [m[K‘[01m[KkPointCloudMapTopic[m[K’ was not declared in this scope; did you mean ‘[01m[KkPointCloud2Topic[m[K’?
+[10.356s]   144 |             [01;31m[KkPointCloudMapTopic[m[K, kLatestOnlyPublisherQueueSize, true);
+[10.357s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[10.357s]       |             [32m[KkPointCloud2Topic[m[K
+[10.411s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:210:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kwall_timers_[m[K’ was not declared in this scope; did you mean ‘[01m[Krcl_timer_s[m[K’?
+[10.411s]   210 |     [01;31m[Kwall_timers_[m[K.push_back(node_handle_.createWallTimer(
+[10.411s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[10.411s]       |     [32m[Krcl_timer_s[m[K
+[10.428s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:210:28:[m[K [01;31m[Kerror: [m[K‘[01m[Knode_handle_[m[K’ was not declared in this scope; did you mean ‘[01m[Kfile_handle[m[K’?
+[10.428s]   210 |     wall_timers_.push_back([01;31m[Knode_handle_[m[K.createWallTimer(
+[10.428s]       |                            [01;31m[K^~~~~~~~~~~~[m[K
+[10.428s]       |                            [32m[Kfile_handle[m[K
+[10.428s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:211:11:[m[K [01;31m[Kerror: [m[K‘[01m[K::ros[m[K’ has not been declared
+[10.428s]   211 |         ::[01;31m[Kros[m[K::WallDuration(10),  // 10s
+[10.428s]       |           [01;31m[K^~~[m[K
+[10.614s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:[m[K At global scope:
+[10.614s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:944:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kros[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type; did you mean ‘[01m[Kcos[m[K’?
+[10.614s]   944 | void Node::PublishPointCloudMap(const ::[01;31m[Kros[m[K::WallTimerEvent& timer_event) {
+[10.614s]       |                                         [01;31m[K^~~[m[K
+[10.614s]       |                                         [32m[Kcos[m[K
+[10.614s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:944:60:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K&[m[K’ token
+[10.615s]   944 | void Node::PublishPointCloudMap(const ::ros::WallTimerEvent[01;31m[K&[m[K timer_event) {
+[10.615s]       |                                                            [01;31m[K^[m[K
+[10.615s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:944:60:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K&[m[K’ token
+[10.615s]   944 | void Node::PublishPointCloudMap[34m[K([m[Kconst ::ros::WallTimerEvent[01;31m[K&[m[K timer_event) {
+[10.615s]       |                                [34m[K~[m[K                           [01;31m[K^[m[K
+[10.615s]       |                                                            [32m[K)[m[K
+[10.615s] [01m[K/home/psdcd/work/learn_ws/src/cartographer_ros/cartographer_ros/src/node.cpp:944:62:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Ktimer_event[m[K’
+[10.615s]   944 | void Node::PublishPointCloudMap(const ::ros::WallTimerEvent& [01;31m[Ktimer_event[m[K) {
+[10.615s]       |                                                              [01;31m[K^~~~~~~~~~~[m[K
+[11.594s] gmake[2]: *** [CMakeFiles/cartographer_ros.dir/build.make:160：CMakeFiles/cartographer_ros.dir/src/offline_node.cpp.o] 错误 1
+[11.594s] gmake[2]: *** 正在等待未完成的任务....
+[23.628s] gmake[2]: *** [CMakeFiles/cartographer_ros.dir/build.make:132：CMakeFiles/cartographer_ros.dir/src/node.cpp.o] 错误 1
+[23.628s] gmake[1]: *** [CMakeFiles/Makefile2:151：CMakeFiles/cartographer_ros.dir/all] 错误 2
+[23.628s] gmake: *** [Makefile:146：all] 错误 2
+[23.631s] Invoked command in '/home/psdcd/work/learn_ws/build/cartographer_ros' returned '2': CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs:/home/psdcd/work/learn_ws/install/cartographer:/home/psdcd/work/learn_ws/install/cartographer_rviz:/home/psdcd/work/learn_ws/install/cartographer_ros:/home/psdcd/work/learn_ws/install/cartographer_learn:/home/psdcd/work/learn_ws/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/cartographer_ros_msgs/lib:/home/psdcd/work/learn_ws/install/cartographer_rviz/lib:/home/psdcd/work/learn_ws/install/cartographer_ros/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/cartographer_ros -- -j8 -l8

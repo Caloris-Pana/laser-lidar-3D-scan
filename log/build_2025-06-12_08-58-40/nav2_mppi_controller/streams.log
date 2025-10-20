@@ -1,0 +1,81 @@
+[0.140s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_mppi_controller': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_mppi_controller -- -j8 -l8
+[2.230s] [  4%] Built target gtest_main
+[2.237s] [  8%] Built target gtest
+[3.288s] [ 30%] Built target mppi_controller
+[3.288s] [ 51%] Built target mppi_critics
+[3.475s] [ 55%] Built target optimizer_smoke_test
+[3.496s] [ 59%] Built target parameter_handler_test
+[3.534s] [ 67%] Built target motion_model_tests
+[3.534s] [ 67%] Built target models_test
+[3.559s] [ 71%] Built target trajectory_visualizer_tests
+[3.587s] [ 75%] Built target utils_test
+[3.594s] [ 79%] Built target controller_state_transition_test
+[3.651s] [ 83%] Built target noise_generator_test
+[3.654s] [ 87%] Built target critic_manager_test
+[3.685s] [ 91%] Built target path_handler_test
+[3.741s] [100%] Built target optimizer_unit_tests
+[3.741s] [100%] Built target critics_tests
+[4.167s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_mppi_controller' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_mppi_controller -- -j8 -l8
+[4.299s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_mppi_controller': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_mppi_controller
+[4.333s] -- Install configuration: "Release"
+[4.355s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/lib/libmppi_controller.so
+[4.415s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/lib/libmppi_critics.so
+[4.415s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include/
+[4.416s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller
+[4.416s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models
+[4.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models/trajectories.hpp
+[4.418s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models/control_sequence.hpp
+[4.418s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models/constraints.hpp
+[4.418s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models/path.hpp
+[4.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models/optimizer_settings.hpp
+[4.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/models/state.hpp
+[4.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/tools
+[4.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/noise_generator.hpp
+[4.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/utils.hpp
+[4.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/parameters_handler.hpp
+[4.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/path_handler.hpp
+[4.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/tools/trajectory_visualizer.hpp
+[4.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics
+[4.443s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_follow_critic.hpp
+[4.444s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/velocity_deadband_critic.hpp
+[4.444s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_angle_critic.hpp
+[4.444s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/goal_critic.hpp
+[4.445s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/twirling_critic.hpp
+[4.445s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_align_legacy_critic.hpp
+[4.445s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/goal_angle_critic.hpp
+[4.445s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/cost_critic.hpp
+[4.445s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/prefer_forward_critic.hpp
+[4.445s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/path_align_critic.hpp
+[4.446s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/obstacles_critic.hpp
+[4.446s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critics/constraint_critic.hpp
+[4.446s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critic_function.hpp
+[4.446s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critic_data.hpp
+[4.446s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/critic_manager.hpp
+[4.447s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/motion_models.hpp
+[4.447s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/optimizer.hpp
+[4.447s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/include//nav2_mppi_controller/controller.hpp
+[4.448s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/library_path.sh
+[4.448s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/library_path.dsv
+[4.449s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/mppic.xml
+[4.449s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/critics.xml
+[4.462s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/ament_index/resource_index/package_run_dependencies/nav2_mppi_controller
+[4.463s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/ament_index/resource_index/parent_prefix_path/nav2_mppi_controller
+[4.464s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/ament_prefix_path.sh
+[4.465s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/ament_prefix_path.dsv
+[4.465s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/path.sh
+[4.466s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/environment/path.dsv
+[4.466s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.bash
+[4.467s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.sh
+[4.467s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.zsh
+[4.468s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/local_setup.dsv
+[4.468s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/package.dsv
+[4.490s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/ament_index/resource_index/packages/nav2_mppi_controller
+[4.490s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_mppi_controller
+[4.492s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/ament_index/resource_index/nav2_mppi_controller__pluginlib__plugin/nav2_mppi_controller
+[4.493s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/ament_cmake_export_libraries-extras.cmake
+[4.493s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.494s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.494s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/nav2_mppi_controllerConfig.cmake
+[4.495s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/cmake/nav2_mppi_controllerConfig-version.cmake
+[4.495s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_mppi_controller/share/nav2_mppi_controller/package.xml
+[4.934s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_mppi_controller' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_core:/home/psdcd/work/learn_ws/install/nav2_costmap_2d:/home/psdcd/work/learn_ws/install/nav2_map_server:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager:/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_voxel_grid:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_costmap_2d/lib:/home/psdcd/work/learn_ws/install/nav2_map_server/lib:/home/psdcd/work/learn_ws/install/nav2_lifecycle_manager/lib:/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_voxel_grid/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_mppi_controller

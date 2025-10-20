@@ -1,0 +1,145 @@
+[  2%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/assets_writer.cpp.o[0m
+[  5%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/node_constants.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/msg_conversion.cpp.o[0m
+[ 11%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/node_options.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/ros_map.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/ros_map_writing_points_processor.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/playable_bag.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/sensor_bridge.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/ros_log_sink.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/submap.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/tf_bridge.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/time_conversion.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/trajectory_options.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/urdf_reader.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/metrics/family_factory.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/metrics/internal/family.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/metrics/internal/histogram.cpp.o[0m
+[ 51%] [32m[1mLinking CXX static library libcartographer_ros.a[0m
+[ 60%] Built target cartographer_ros
+[ 62%] [32mBuilding CXX object CMakeFiles/cartographer_occupancy_grid_node.dir/src/occupancy_grid_node_main.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/cartographer_assets_writer.dir/src/assets_writer_main.cpp.o[0m
+[ 68%] [32m[1mLinking CXX executable cartographer_node[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/cartographer_offline_node.dir/src/offline_node_main.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/cartographer_pbstream_map_publisher.dir/src/pbstream_map_publisher_main.cpp.o[0m
+[ 77%] Built target cartographer_node
+[ 80%] [32mBuilding CXX object CMakeFiles/cartographer_rosbag_validate.dir/src/rosbag_validate_main.cpp.o[0m
+[ 82%] [32mBuilding CXX object CMakeFiles/cartographer_pbstream_to_ros_map.dir/src/pbstream_to_ros_map_main.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable cartographer_offline_node[0m
+[ 88%] [32m[1mLinking CXX executable cartographer_pbstream_map_publisher[0m
+[ 91%] [32m[1mLinking CXX executable cartographer_assets_writer[0m
+[ 91%] Built target cartographer_pbstream_map_publisher
+[ 91%] Built target cartographer_assets_writer
+[ 91%] Built target cartographer_offline_node
+[ 94%] [32m[1mLinking CXX executable cartographer_occupancy_grid_node[0m
+[ 97%] [32m[1mLinking CXX executable cartographer_pbstream_to_ros_map[0m
+[ 97%] Built target cartographer_pbstream_to_ros_map
+[ 97%] Built target cartographer_occupancy_grid_node
+[100%] [32m[1mLinking CXX executable cartographer_rosbag_validate[0m
+[100%] Built target cartographer_rosbag_validate
+-- Install configuration: ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/libcartographer_ros.a
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_node
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_node" to ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_occupancy_grid_node
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_occupancy_grid_node" to ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_offline_node
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_offline_node" to ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_assets_writer
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_assets_writer" to ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_pbstream_map_publisher
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_pbstream_map_publisher" to ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_pbstream_to_ros_map
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_pbstream_to_ros_map" to ""
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_rosbag_validate
+-- Set runtime path of "/home/psdcd/work/learn_ws/install/cartographer_ros/lib/cartographer_ros/cartographer_rosbag_validate" to ""
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include/
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/urdf_reader.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/offline_node.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/node_options.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/trajectory_options.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/assets_writer.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/playable_bag.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/sensor_bridge.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/msg_conversion.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/submap.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/node_constants.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/map_builder_bridge.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/node.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/ros_map.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/ros_map_writing_points_processor.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/tf_bridge.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/ros_log_sink.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/time_conversion.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics/family_factory.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics/internal
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics/internal/counter.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics/internal/gauge.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics/internal/family.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/include//cartographer_ros/metrics/internal/histogram.h
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_3d_localization.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/taurob_tracker.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/visualize_pbstream.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/demo_3d.rviz
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d_localization_evaluation.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_3d.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_ros_map.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/demo_2d.rviz
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/revo_lds.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d_server.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_backpack_2d_ci.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/mir-100-mapping.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/transform.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_backpack_3d.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/assets_writer_backpack_2d.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/pr2.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//configuration_files/backpack_2d_localization.lua
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//urdf
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//urdf/mir-100.urdf
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//urdf/backpack_2d.urdf
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//urdf/backpack_3d.urdf
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_taurob_tracker.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/offline_backpack_2d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/offline_backpack_3d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_pr2.launch
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/backpack_3d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/assets_writer_backpack_3d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_3d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/grpc_demo_backpack_2d_localization.launch
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/grpc_demo_backpack_2d.launch
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/taurob_tracker.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_revo_lds.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/backpack_2d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/offline_node.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/assets_writer_backpack_2d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_3d_localization.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/offline_mir_100_rviz.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_2d_localization.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/visualize_pbstream.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/assets_writer_ros_map.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros//launch/demo_backpack_2d.launch.py
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/environment/library_path.sh
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/environment/library_path.dsv
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/ament_index/resource_index/package_run_dependencies/cartographer_ros
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/ament_index/resource_index/parent_prefix_path/cartographer_ros
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/environment/ament_prefix_path.sh
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/environment/path.sh
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/environment/path.dsv
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/local_setup.bash
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/local_setup.sh
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/local_setup.zsh
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/local_setup.dsv
+-- Installing: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.dsv
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/ament_index/resource_index/packages/cartographer_ros
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/cmake/cartographer_rosConfig.cmake
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/cmake/cartographer_rosConfig-version.cmake
+-- Up-to-date: /home/psdcd/work/learn_ws/install/cartographer_ros/share/cartographer_ros/package.xml

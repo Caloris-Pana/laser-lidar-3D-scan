@@ -1,0 +1,247 @@
+[0.046s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_behavior_tree': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_behavior_tree -- -j8 -l8
+[0.222s] [  1%] Built target nav2_wait_cancel_bt_node
+[0.245s] [  2%] Built target nav2_behavior_tree
+[0.279s] [  3%] Built target nav2_compute_path_to_pose_action_bt_node
+[0.280s] [  4%] Built target nav2_assisted_teleop_cancel_bt_node
+[0.287s] [  5%] Built target nav2_spin_cancel_bt_node
+[0.290s] [  6%] Built target nav2_back_up_cancel_bt_node
+[0.291s] [  7%] Built target nav2_controller_cancel_bt_node
+[0.296s] [  8%] Built target nav2_compute_path_through_poses_action_bt_node
+[0.340s] [  9%] Built target nav2_drive_on_heading_cancel_bt_node
+[0.373s] [  9%] Built target nav2_smooth_path_action_bt_node
+[0.391s] [ 10%] Built target nav2_back_up_action_bt_node
+[0.392s] [ 11%] Built target nav2_follow_path_action_bt_node
+[0.392s] [ 12%] Built target nav2_wait_action_bt_node
+[0.405s] [ 13%] Built target nav2_assisted_teleop_action_bt_node
+[0.410s] [ 14%] Built target nav2_spin_action_bt_node
+[0.426s] [ 15%] Built target nav2_drive_on_heading_bt_node
+[0.473s] [ 16%] Built target nav2_clear_costmap_service_bt_node
+[0.473s] [ 17%] Built target nav2_is_stuck_condition_bt_node
+[0.501s] [ 17%] Built target nav2_goal_updated_condition_bt_node
+[0.509s] [ 18%] Built target nav2_time_expired_condition_bt_node
+[0.509s] [ 19%] Built target nav2_goal_reached_condition_bt_node
+[0.510s] [ 20%] Built target nav2_transform_available_condition_bt_node
+[0.510s] [ 21%] Built target nav2_globally_updated_goal_condition_bt_node
+[0.510s] [ 22%] Built target nav2_is_path_valid_condition_bt_node
+[0.548s] [ 23%] Built target nav2_path_expiring_timer_condition
+[0.548s] [ 24%] Built target nav2_distance_traveled_condition_bt_node
+[0.556s] [ 25%] Built target nav2_initial_pose_received_condition_bt_node
+[0.563s] [ 26%] Built target nav2_reinitialize_global_localization_service_bt_node
+[0.566s] [ 27%] Built target nav2_rate_controller_bt_node
+[0.569s] [ 28%] Built target nav2_is_battery_low_condition_bt_node
+[0.577s] [ 29%] Built target nav2_is_battery_charging_condition_bt_node
+[0.580s] [ 30%] Built target nav2_distance_controller_bt_node
+[0.613s] [ 31%] Built target nav2_truncate_path_action_bt_node
+[0.626s] [ 32%] Built target nav2_truncate_path_local_action_bt_node
+[0.626s] [ 33%] Built target nav2_speed_controller_bt_node
+[0.632s] [ 34%] Built target nav2_navigate_to_pose_action_bt_node
+[0.633s] [ 35%] Built target nav2_path_longer_on_approach_bt_node
+[0.633s] [ 36%] Built target nav2_recovery_node_bt_node
+[0.637s] [ 37%] Built target nav2_goal_updater_node_bt_node
+[0.651s] [ 38%] Built target nav2_navigate_through_poses_action_bt_node
+[0.684s] [ 39%] Built target nav2_remove_passed_goals_action_bt_node
+[0.687s] [ 40%] Built target nav2_pipeline_sequence_bt_node
+[0.687s] [ 41%] Built target nav2_get_pose_from_path_action_bt_node
+[0.706s] [ 42%] Built target nav2_single_trigger_bt_node
+[0.711s] [ 43%] Built target nav2_round_robin_node_bt_node
+[0.711s] [ 44%] Built target nav2_planner_selector_bt_node
+[0.716s] [ 45%] Built target nav2_controller_selector_bt_node
+[0.723s] [ 46%] Built target nav2_smoother_selector_bt_node
+[0.725s] [ 47%] Built target nav2_goal_checker_selector_bt_node
+[0.743s] [ 48%] Built target nav2_goal_updated_controller_bt_node
+[0.743s] [ 49%] Built target nav2_progress_checker_selector_bt_node
+[0.747s] [ 49%] Built target gtest
+[0.750s] [ 50%] Built target gtest_main
+[0.807s] [ 51%] Built target test_condition_path_expiring_timer
+[0.810s] [ 52%] Built target test_bt_conversions
+[0.811s] [ 53%] Built target test_condition_distance_traveled
+[0.811s] [ 53%] Built target test_condition_time_expired
+[0.820s] [ 55%] Built target test_condition_goal_updated
+[0.821s] [ 55%] Built target test_condition_goal_reached
+[0.822s] [ 56%] Built target test_condition_initial_pose_received
+[0.838s] [ 57%] Built target test_condition_globally_updated_goal
+[0.879s] [ 58%] Built target test_condition_transform_available
+[0.880s] [ 59%] Built target test_condition_is_battery_low
+[0.893s] [ 60%] Built target test_condition_is_battery_charging
+[0.903s] [ 61%] Built target test_condition_is_path_valid
+[0.905s] [ 62%] Built target test_condition_is_stuck
+[0.908s] [ 63%] Built target test_decorator_distance_controller
+[0.916s] [ 64%] Built target test_decorator_speed_controller
+[0.923s] [ 65%] Built target test_decorator_rate_controller
+[0.953s] [ 66%] Built target test_single_trigger_node
+[0.958s] [ 67%] Built target test_goal_updater_node
+[0.963s] [ 68%] Built target test_goal_updated_controller
+[0.973s] [ 69%] Built target test_control_recovery_node
+[0.990s] [ 70%] Built target test_control_pipeline_sequence
+[0.993s] [ 71%] Built target test_bt_action_node
+[0.998s] [ 72%] Built target test_decorator_path_longer_on_approach
+[1.004s] [ 73%] Built target test_control_round_robin_node
+[1.057s] [ 74%] Built target test_action_spin_action
+[1.066s] [ 75%] Built target test_action_drive_on_heading
+[1.082s] [ 76%] Built target test_action_back_up_action
+[1.099s] [ 77%] Built target test_action_wait_action
+[1.103s] [ 78%] Built target test_action_assisted_teleop_action
+[1.108s] [ 79%] Built target test_action_controller_cancel_action
+[1.119s] [ 80%] Built target test_action_spin_cancel_action
+[1.134s] [ 81%] Built target test_action_wait_cancel_action
+[1.146s] [ 82%] Built target test_action_back_up_cancel_action
+[1.155s] [ 83%] Built target test_action_assisted_teleop_cancel_action
+[1.169s] [ 84%] Built target test_action_drive_on_heading_cancel_action
+[1.198s] [ 85%] Built target test_action_clear_costmap_service
+[1.219s] [ 86%] Built target test_action_reinitialize_global_localization_service
+[1.221s] [ 87%] Built target test_action_compute_path_through_poses_action
+[1.224s] [ 88%] Built target test_action_compute_path_to_pose_action
+[1.247s] [ 89%] Built target test_action_smooth_path_action
+[1.248s] [ 90%] Built target test_action_navigate_to_pose_action
+[1.251s] [ 90%] Built target test_action_follow_path_action
+[1.267s] [ 91%] Built target test_action_navigate_through_poses_action
+[1.305s] [ 92%] Built target test_truncate_path_action
+[1.313s] [ 93%] Built target test_remove_passed_goals_action
+[1.321s] [ 94%] Built target test_get_pose_from_path_action
+[1.322s] [ 95%] Built target test_truncate_path_local_action
+[1.328s] [ 96%] Built target test_planner_selector_node
+[1.334s] [ 98%] Built target test_goal_checker_selector_node
+[1.334s] [ 98%] Built target test_smoother_selector_node
+[1.338s] [ 99%] Built target test_controller_selector_node
+[1.354s] [100%] Built target test_progress_checker_selector_node
+[1.368s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_behavior_tree' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_behavior_tree -- -j8 -l8
+[1.374s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_behavior_tree': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_behavior_tree
+[1.388s] -- Install configuration: "Release"
+[1.388s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_behavior_tree.so
+[1.388s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_compute_path_to_pose_action_bt_node.so
+[1.390s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_compute_path_through_poses_action_bt_node.so
+[1.390s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_controller_cancel_bt_node.so
+[1.390s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_wait_cancel_bt_node.so
+[1.391s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_spin_cancel_bt_node.so
+[1.391s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_back_up_cancel_bt_node.so
+[1.391s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_cancel_bt_node.so
+[1.391s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_cancel_bt_node.so
+[1.392s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_smooth_path_action_bt_node.so
+[1.392s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_follow_path_action_bt_node.so
+[1.393s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_back_up_action_bt_node.so
+[1.393s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_drive_on_heading_bt_node.so
+[1.393s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_spin_action_bt_node.so
+[1.394s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_wait_action_bt_node.so
+[1.395s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_assisted_teleop_action_bt_node.so
+[1.395s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_clear_costmap_service_bt_node.so
+[1.395s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_is_stuck_condition_bt_node.so
+[1.396s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_transform_available_condition_bt_node.so
+[1.397s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_goal_reached_condition_bt_node.so
+[1.397s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_globally_updated_goal_condition_bt_node.so
+[1.398s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_goal_updated_condition_bt_node.so
+[1.398s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_is_path_valid_condition_bt_node.so
+[1.399s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_time_expired_condition_bt_node.so
+[1.400s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_path_expiring_timer_condition.so
+[1.400s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_distance_traveled_condition_bt_node.so
+[1.400s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_initial_pose_received_condition_bt_node.so
+[1.401s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_is_battery_charging_condition_bt_node.so
+[1.402s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_is_battery_low_condition_bt_node.so
+[1.403s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_reinitialize_global_localization_service_bt_node.so
+[1.403s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_rate_controller_bt_node.so
+[1.404s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_distance_controller_bt_node.so
+[1.404s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_speed_controller_bt_node.so
+[1.404s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_truncate_path_action_bt_node.so
+[1.405s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_truncate_path_local_action_bt_node.so
+[1.405s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_goal_updater_node_bt_node.so
+[1.406s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_path_longer_on_approach_bt_node.so
+[1.406s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_recovery_node_bt_node.so
+[1.409s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_navigate_to_pose_action_bt_node.so
+[1.409s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_navigate_through_poses_action_bt_node.so
+[1.409s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_remove_passed_goals_action_bt_node.so
+[1.409s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_get_pose_from_path_action_bt_node.so
+[1.409s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_pipeline_sequence_bt_node.so
+[1.410s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_round_robin_node_bt_node.so
+[1.410s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_single_trigger_bt_node.so
+[1.411s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_planner_selector_bt_node.so
+[1.411s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_controller_selector_bt_node.so
+[1.412s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_smoother_selector_bt_node.so
+[1.412s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_goal_checker_selector_bt_node.so
+[1.413s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_progress_checker_selector_bt_node.so
+[1.413s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/lib/libnav2_goal_updated_controller_bt_node.so
+[1.414s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include/
+[1.414s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree
+[1.416s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_server.hpp
+[1.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_cancel_action_node.hpp
+[1.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/behavior_tree_engine.hpp
+[1.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins
+[1.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action
+[1.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/back_up_action.hpp
+[1.417s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/follow_path_action.hpp
+[1.418s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/navigate_through_poses_action.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/wait_action.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/drive_on_heading_cancel_node.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/back_up_cancel_node.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/controller_selector_node.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/controller_cancel_node.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/reinitialize_global_localization_service.hpp
+[1.419s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/smooth_path_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/navigate_to_pose_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/compute_path_to_pose_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/assisted_teleop_cancel_node.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/truncate_path_local_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/assisted_teleop_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/drive_on_heading_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/goal_checker_selector_node.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/remove_passed_goals_action.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/progress_checker_selector_node.hpp
+[1.420s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/planner_selector_node.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/spin_cancel_node.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/get_pose_from_path_action.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/compute_path_through_poses_action.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/smoother_selector_node.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/spin_action.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/clear_costmap_service.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/truncate_path_action.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/action/wait_cancel_node.hpp
+[1.421s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/rate_controller.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/path_longer_on_approach.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/single_trigger_node.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/distance_controller.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/speed_controller.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/goal_updated_controller.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/decorator/goal_updater_node.hpp
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control
+[1.422s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/pipeline_sequence.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/recovery_node.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/control/round_robin_node.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/time_expired_condition.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_stuck_condition.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/path_expiring_timer_condition.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/distance_traveled_condition.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_battery_low_condition.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_path_valid_condition.hpp
+[1.423s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/goal_updated_condition.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/transform_available_condition.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/goal_reached_condition.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/is_battery_charging_condition.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/globally_updated_goal_condition.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/plugins/condition/initial_pose_received_condition.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_conversions.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_node.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/ros_topic_logger.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_action_server_impl.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/include//nav2_behavior_tree/bt_service_node.hpp
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/nav2_tree_nodes.xml
+[1.424s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/library_path.sh
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/library_path.dsv
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/ament_index/resource_index/package_run_dependencies/nav2_behavior_tree
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/ament_index/resource_index/parent_prefix_path/nav2_behavior_tree
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/ament_prefix_path.sh
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/ament_prefix_path.dsv
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/path.sh
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/environment/path.dsv
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.bash
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.sh
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.zsh
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/local_setup.dsv
+[1.425s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/package.dsv
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/ament_index/resource_index/packages/nav2_behavior_tree
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.425s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_libraries-extras.cmake
+[1.426s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.426s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/nav2_behavior_treeConfig.cmake
+[1.426s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/cmake/nav2_behavior_treeConfig-version.cmake
+[1.426s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_behavior_tree/share/nav2_behavior_tree/package.xml
+[1.443s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_behavior_tree' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_util:/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_util/lib:/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_behavior_tree

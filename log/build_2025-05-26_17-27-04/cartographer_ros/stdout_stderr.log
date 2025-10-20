@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target cartographer_ros[0m
+[  2%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/map_builder_bridge.cpp.o[0m
+[  5%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/node.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/cartographer_ros.dir/src/offline_node.cpp.o[0m
+gmake[2]: *** [CMakeFiles/cartographer_ros.dir/build.make:90: CMakeFiles/cartographer_ros.dir/src/map_builder_bridge.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/cartographer_ros.dir/build.make:160: CMakeFiles/cartographer_ros.dir/src/offline_node.cpp.o] 中断
+gmake[2]: *** [CMakeFiles/cartographer_ros.dir/build.make:132: CMakeFiles/cartographer_ros.dir/src/node.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:151: CMakeFiles/cartographer_ros.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

@@ -1,0 +1,62 @@
+[0.506s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_util': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_util -- -j8 -l8
+[1.513s] [  5%] Built target gtest_main
+[1.515s] [ 10%] Built target gtest
+[1.628s] [ 15%] Built target test_execution_timer
+[1.733s] [ 40%] Built target nav2_util_core
+[1.807s] [ 45%] Built target test_string_utils
+[1.827s] [ 50%] Built target lifecycle_bringup
+[1.829s] [ 55%] Built target test_node_utils
+[1.887s] [ 60%] Built target test_lifecycle_utils
+[1.891s] [ 65%] Built target test_lifecycle_node
+[1.892s] [ 70%] Built target test_lifecycle_cli_node
+[1.901s] [ 75%] Built target test_service_client
+[1.938s] [ 80%] Built target test_robot_utils
+[1.956s] [ 85%] Built target test_actions
+[1.971s] [ 90%] Built target test_geometry_utils
+[1.996s] [ 95%] Built target test_odometry_utils
+[2.056s] [100%] Built target test_validation_messages
+[2.087s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_util' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/psdcd/work/learn_ws/build/nav2_util -- -j8 -l8
+[2.135s] Invoking command in '/home/psdcd/work/learn_ws/build/nav2_util': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_util
+[2.150s] -- Install configuration: "Release"
+[2.151s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include/
+[2.152s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util
+[2.152s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/lifecycle_service_client.hpp
+[2.153s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/lifecycle_node.hpp
+[2.153s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/simple_action_server.hpp
+[2.153s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/node_utils.hpp
+[2.154s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/validate_messages.hpp
+[2.154s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/node_thread.hpp
+[2.154s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/occ_grid_values.hpp
+[2.154s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/odometry_utils.hpp
+[2.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/geometry_utils.hpp
+[2.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/string_utils.hpp
+[2.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/robot_utils.hpp
+[2.155s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/execution_timer.hpp
+[2.156s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/line_iterator.hpp
+[2.156s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/service_client.hpp
+[2.156s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/clear_entirely_costmap_service_client.hpp
+[2.157s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/lifecycle_utils.hpp
+[2.157s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/include//nav2_util/costmap.hpp
+[2.157s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/environment/library_path.sh
+[2.158s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/environment/library_path.dsv
+[2.158s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/ament_index/resource_index/package_run_dependencies/nav2_util
+[2.158s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/ament_index/resource_index/parent_prefix_path/nav2_util
+[2.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/environment/ament_prefix_path.sh
+[2.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/environment/ament_prefix_path.dsv
+[2.159s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/environment/path.sh
+[2.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/environment/path.dsv
+[2.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/local_setup.bash
+[2.160s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/local_setup.sh
+[2.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/local_setup.zsh
+[2.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/local_setup.dsv
+[2.161s] -- Installing: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/package.dsv
+[2.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/ament_index/resource_index/packages/nav2_util
+[2.161s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/cmake/ament_cmake_export_libraries-extras.cmake
+[2.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/cmake/nav2_utilConfig.cmake
+[2.162s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/cmake/nav2_utilConfig-version.cmake
+[2.163s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/share/nav2_util/package.xml
+[2.192s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/lib/libnav2_util_core.so
+[2.224s] -- Up-to-date: /home/psdcd/work/learn_ws/install/nav2_util/lib/nav2_util/lifecycle_bringup
+[2.234s] Invoked command in '/home/psdcd/work/learn_ws/build/nav2_util' returned '0': AMENT_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs:/home/psdcd/work/learn_ws/install/nav2_common:/opt/ros/humble LD_LIBRARY_PATH=/home/psdcd/work/learn_ws/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/psdcd/work/learn_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/psdcd/work/learn_ws/install/nav2_common/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/psdcd/work/learn_ws/build/nav2_util

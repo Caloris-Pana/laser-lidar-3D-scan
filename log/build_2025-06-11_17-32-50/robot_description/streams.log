@@ -1,0 +1,20 @@
+[3.333s] Invoking command in '/home/psdcd/work/learn_ws/src/robot_description': PYTHONPATH=/home/psdcd/work/learn_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/psdcd/work/learn_ws/build/robot_description/build install --record /home/psdcd/work/learn_ws/build/robot_description/install.log --single-version-externally-managed install_data
+[5.409s] running egg_info
+[5.409s] writing ../../build/robot_description/robot_description.egg-info/PKG-INFO
+[5.413s] writing dependency_links to ../../build/robot_description/robot_description.egg-info/dependency_links.txt
+[5.413s] writing entry points to ../../build/robot_description/robot_description.egg-info/entry_points.txt
+[5.414s] writing requirements to ../../build/robot_description/robot_description.egg-info/requires.txt
+[5.414s] writing top-level names to ../../build/robot_description/robot_description.egg-info/top_level.txt
+[5.414s] reading manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[5.414s] writing manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[5.414s] running build
+[5.414s] running build_py
+[5.415s] running install
+[5.415s] running install_lib
+[5.415s] running install_data
+[5.415s] running install_egg_info
+[5.421s] removing '/home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info' (and everything under it)
+[5.421s] Copying ../../build/robot_description/robot_description.egg-info to /home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info
+[5.422s] running install_scripts
+[5.479s] writing list of installed files to '/home/psdcd/work/learn_ws/build/robot_description/install.log'
+[5.521s] Invoked command in '/home/psdcd/work/learn_ws/src/robot_description' returned '0': PYTHONPATH=/home/psdcd/work/learn_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/psdcd/work/learn_ws/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/psdcd/work/learn_ws/build/robot_description/build install --record /home/psdcd/work/learn_ws/build/robot_description/install.log --single-version-externally-managed install_data
